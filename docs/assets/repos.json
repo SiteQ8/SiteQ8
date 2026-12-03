@@ -1,9 +1,9 @@
 {
- "at": "2026-12-01T10:49:03.660Z",
+ "at": "2026-12-03T11:26:17.203Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
-  "followers": 26,
+  "followers": 28,
   "following": 13,
   "avatar": "https://avatars.githubusercontent.com/u/311682?v=4",
   "name": "Ali AlEnezi",
@@ -19,7 +19,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-01T10:28:30Z",
+   "pushed": "2026-12-03T10:28:42Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -27,23 +27,6 @@
     "secure",
     "security",
     "security-audit"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "KWTCyberWatch",
-   "description": "Kuwait phishing detection & brand protection: live Certificate Transparency monitoring, IDN/Arabic-aware typosquat and brand-impersonation detection for 26 Kuwaiti banks, telecoms and government services, alert triage, threat-intel enrichment and a fully client-side analyst console.",
-   "url": "https://github.com/SiteQ8/KWTCyberWatch",
-   "homepage": "http://kwtcyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-01T07:31:40Z",
-   "topics": [
-    "cybersecurity",
-    "phishing"
    ],
    "fork": false,
    "archived": false
@@ -57,7 +40,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-01T02:01:06Z",
+   "pushed": "2026-12-03T07:10:31Z",
    "topics": [
     "anti-fraud",
     "arabic",
@@ -65,27 +48,6 @@
     "certificate-transparency",
     "kuwait",
     "open-data"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "QACyberWatch",
-   "description": "Phishing detection and brand protection for the State of Qatar: live Certificate Transparency monitoring, look-alike domain hunting and brand impersonation alerts for Qatari banks, payments, telecoms and government services.",
-   "url": "https://github.com/SiteQ8/QACyberWatch",
-   "homepage": "https://qacyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-01T00:40:58Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "domain-monitoring",
-    "javascript",
-    "phishing-detection"
    ],
    "fork": false,
    "archived": false
@@ -99,7 +61,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-11-30T18:40:09Z",
+   "pushed": "2026-12-03T06:32:31Z",
    "topics": [
     "azure-security",
     "certification",
@@ -107,6 +69,61 @@
     "defender",
     "exam-prep",
     "mct"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWTCyberWatch",
+   "description": "Kuwait phishing detection & brand protection: live Certificate Transparency monitoring, IDN/Arabic-aware typosquat and brand-impersonation detection for 26 Kuwaiti banks, telecoms and government services, alert triage, threat-intel enrichment and a fully client-side analyst console.",
+   "url": "https://github.com/SiteQ8/KWTCyberWatch",
+   "homepage": "http://kwtcyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2024-11-06T12:50:11Z",
+   "pushed": "2026-12-03T04:51:12Z",
+   "topics": [
+    "cybersecurity",
+    "phishing"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "QACyberWatch",
+   "description": "Phishing detection and brand protection for the State of Qatar: live Certificate Transparency monitoring, look-alike domain hunting and brand impersonation alerts for Qatari banks, payments, telecoms and government services.",
+   "url": "https://github.com/SiteQ8/QACyberWatch",
+   "homepage": "https://qacyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-10-03T12:18:56Z",
+   "pushed": "2026-12-02T14:28:05Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "domain-monitoring",
+    "javascript",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "PhishBOT",
+   "description": "Real-time phishing detection engine with REST API, React dashboard, and Telegram bot.",
+   "url": "https://github.com/SiteQ8/PhishBOT",
+   "homepage": "https://siteq8.github.io/PhishBOT/frontend/public",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-03-08T19:31:43Z",
+   "pushed": "2026-12-02T05:23:52Z",
+   "topics": [
+    "bot",
+    "phising"
    ],
    "fork": false,
    "archived": false
@@ -120,8 +137,38 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-10-15T23:34:21Z",
-   "pushed": "2026-11-30T13:10:37Z",
+   "pushed": "2026-12-02T00:48:47Z",
    "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "scam-game",
+   "description": "A free swipe game that trains people to spot scams in texts, calls, emails, chats and QR codes, in Arabic and English",
+   "url": "https://github.com/SiteQ8/scam-game",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "created": "2026-10-23T12:44:14Z",
+   "pushed": "2026-12-01T16:39:26Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SiteQ8",
+   "description": "Hi there! 👋 I am Ali AlEnezi, Cybersecurity Expert from 🇰🇼",
+   "url": "https://github.com/SiteQ8/SiteQ8",
+   "homepage": "https://siteq8.github.io/SiteQ8/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-09T05:31:07Z",
+   "pushed": "2026-12-01T10:49:05Z",
+   "topics": [
+    "kuwait"
+   ],
    "fork": false,
    "archived": false
   },
@@ -142,22 +189,6 @@
     "catalog",
     "cis",
     "ciso"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SiteQ8",
-   "description": "Hi there! 👋 I am Ali AlEnezi, Cybersecurity Expert from 🇰🇼",
-   "url": "https://github.com/SiteQ8/SiteQ8",
-   "homepage": "https://siteq8.github.io/SiteQ8/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-11-30T08:04:54Z",
-   "topics": [
-    "kuwait"
    ],
    "fork": false,
    "archived": false
@@ -207,20 +238,6 @@
    "language": "JavaScript",
    "created": "2026-11-12T16:18:17Z",
    "pushed": "2026-11-12T16:41:19Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "scam-game",
-   "description": "A free swipe game that trains people to spot scams in texts, calls, emails, chats and QR codes, in Arabic and English",
-   "url": "https://github.com/SiteQ8/scam-game",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "language": "TypeScript",
-   "created": "2026-10-23T12:44:14Z",
-   "pushed": "2026-11-11T12:35:36Z",
    "topics": [],
    "fork": false,
    "archived": false
@@ -1087,23 +1104,6 @@
    "archived": false
   },
   {
-   "name": "PhishBOT",
-   "description": "Real-time phishing detection engine with REST API, React dashboard, and Telegram bot.",
-   "url": "https://github.com/SiteQ8/PhishBOT",
-   "homepage": "https://siteq8.github.io/PhishBOT/frontend/public",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-08T19:31:43Z",
-   "pushed": "2026-11-11T12:32:35Z",
-   "topics": [
-    "bot",
-    "phising"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "PhishHunter",
    "description": "Python tool for detecting phishing websites that combines multiple detection methods for high accuracy.",
    "url": "https://github.com/SiteQ8/PhishHunter",
@@ -1485,8 +1485,8 @@
    "description": "Forensic artifact taxonomy, triage script, and incident response playbooks for AI/LLM/MCP/Copilot artifacts on Windows, macOS, Linux",
    "url": "https://github.com/SiteQ8/LLM-DFIR",
    "homepage": null,
-   "stars": 0,
-   "forks": 0,
+   "stars": 11,
+   "forks": 1,
    "language": "Python",
    "created": "2026-04-07T12:40:00Z",
    "pushed": "2026-11-11T12:31:31Z",
@@ -2533,7 +2533,7 @@
    "description": "Complete, free student resource for the AZ-900: Microsoft Azure Fundamentals exam. Domain notes, cheat sheet, hands on labs, glossary, an interactive practice quiz, and official resources.",
    "url": "https://github.com/SiteQ8/AZ-900-Azure-Fundamentals",
    "homepage": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
-   "stars": 2,
+   "stars": 3,
    "forks": 0,
    "language": "HTML",
    "created": "2026-09-01T15:22:45Z",
