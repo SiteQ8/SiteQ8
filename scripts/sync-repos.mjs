@@ -27,9 +27,12 @@ async function gh(p) {
   return r.json();
 }
 
+/* Kuwaiti commercial brands never reach the site; a description that names one is mapped to generic wording. */
+export const scrub = s => s && s.replace(/\bK-?NET\b/gi, 'debit card').replace(/كي نت/g, 'بطاقة السحب الآلي');
+
 export const minRepo = r => ({
   name: r.name,
-  description: r.description || null,
+  description: scrub(r.description) || null,
   url: r.html_url,
   homepage: r.homepage || null,
   stars: r.stargazers_count || 0,

@@ -33,3 +33,7 @@ test('the published snapshot, when present, is well formed', async () => {
   assert.ok(Array.isArray(s.repos) && s.repos.length > 0);
   for (const r of s.repos) assert.deepEqual(Object.keys(r).sort(), Object.keys(minRepo(repo('x'))).sort());
 });
+
+test('descriptions that name the card network are mapped to generic wording', () => {
+  assert.equal(minRepo(repo('M', { description: 'Points · KNET/Apple Pay' })).description, 'Points · debit card/Apple Pay');
+});
