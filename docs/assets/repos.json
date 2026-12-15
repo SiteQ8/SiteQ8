@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T17:29:13.155Z",
+ "at": "2026-12-15T04:59:18.130Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
@@ -19,7 +19,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-13T17:28:08Z",
+   "pushed": "2026-12-15T04:28:08Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -27,6 +27,27 @@
     "secure",
     "security",
     "security-audit"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SC-100",
+   "description": "SC-100 Microsoft Cybersecurity Architect course material. Built from the skills measured as of 28 July 2026, with agenda coverage and every reference link verified on each build.",
+   "url": "https://github.com/SiteQ8/SC-100",
+   "homepage": "https://siteq8.github.io/SC-100/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-08T06:16:42Z",
+   "pushed": "2026-12-15T00:54:32Z",
+   "topics": [
+    "azure-security",
+    "certification",
+    "cybersecurity-architect",
+    "defender",
+    "exam-prep",
+    "mct"
    ],
    "fork": false,
    "archived": false
@@ -40,7 +61,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-13T14:33:50Z",
+   "pushed": "2026-12-14T23:33:52Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -61,110 +82,10 @@
    "forks": 1,
    "language": "Python",
    "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-13T14:22:22Z",
+   "pushed": "2026-12-14T22:11:42Z",
    "topics": [
     "cybersecurity",
     "phishing"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Cybersecurity-in-the-Gulf",
-   "description": "Companion to the book Cybersecurity in the Gulf: Foundations, Regulation, and Practice for the GCC States. Course map, exercise templates, errata and tool links. The book is sold on Amazon; all rights reserved.",
-   "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
-   "homepage": "https://siteq8.github.io/Cybersecurity-in-the-Gulf/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-10-03T16:42:52Z",
-   "pushed": "2026-12-13T13:45:34Z",
-   "topics": [
-    "bahrain",
-    "course-materials",
-    "critical-infrastructure",
-    "cybersecurity",
-    "gcc",
-    "gulf"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Asli",
-   "description": "مشروع درع الكويت المفتوح ضد الاحتيال | Kuwait's open scam shield: a verified registry of genuine official channels and a reviewed feed of scam links and numbers.",
-   "url": "https://github.com/SiteQ8/Asli",
-   "homepage": "https://asli.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-13T13:19:01Z",
-   "topics": [
-    "anti-fraud",
-    "arabic",
-    "bilingual",
-    "certificate-transparency",
-    "kuwait",
-    "open-data"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Quran_Sunna",
-   "description": "سُنّتي | تطبيق إسلامي شامل — القرآن · أوقات الصلاة · ١٦ قسم أذكار · السنن · الأحاديث · الرقية · الأدعية · المسبحة · القبلة | Sunnati Islamic App",
-   "url": "https://github.com/SiteQ8/Quran_Sunna",
-   "homepage": "https://sunnati.3li.info",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-09T12:03:14Z",
-   "pushed": "2026-12-13T09:48:18Z",
-   "topics": [
-    "arabic",
-    "asma-ul-husna",
-    "azkar",
-    "dhikr",
-    "dua",
-    "hadith"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SC-100",
-   "description": "SC-100 Microsoft Cybersecurity Architect course material. Built from the skills measured as of 28 July 2026, with agenda coverage and every reference link verified on each build.",
-   "url": "https://github.com/SiteQ8/SC-100",
-   "homepage": "https://siteq8.github.io/SC-100/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-12T21:45:17Z",
-   "topics": [
-    "azure-security",
-    "certification",
-    "cybersecurity-architect",
-    "defender",
-    "exam-prep",
-    "mct"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SiteQ8",
-   "description": "Hi there! 👋 I am Ali AlEnezi, Cybersecurity Expert from 🇰🇼",
-   "url": "https://github.com/SiteQ8/SiteQ8",
-   "homepage": "https://siteq8.github.io/SiteQ8/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-12T11:00:38Z",
-   "topics": [
-    "kuwait"
    ],
    "fork": false,
    "archived": false
@@ -178,7 +99,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-10-15T23:34:21Z",
-   "pushed": "2026-12-07T13:21:50Z",
+   "pushed": "2026-12-14T19:13:40Z",
    "topics": [],
    "fork": false,
    "archived": false
@@ -192,7 +113,7 @@
    "forks": 0,
    "language": null,
    "created": "2026-03-09T00:31:06Z",
-   "pushed": "2026-12-07T12:21:33Z",
+   "pushed": "2026-12-14T18:11:06Z",
    "topics": [
     "arabic",
     "awesome-list",
@@ -200,6 +121,85 @@
     "catalog",
     "cis",
     "ciso"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Quran_Sunna",
+   "description": "سُنّتي | تطبيق إسلامي شامل — القرآن · أوقات الصلاة · ١٦ قسم أذكار · السنن · الأحاديث · الرقية · الأدعية · المسبحة · القبلة | Sunnati Islamic App",
+   "url": "https://github.com/SiteQ8/Quran_Sunna",
+   "homepage": "https://sunnati.3li.info",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-03-09T12:03:14Z",
+   "pushed": "2026-12-14T08:11:34Z",
+   "topics": [
+    "arabic",
+    "asma-ul-husna",
+    "azkar",
+    "dhikr",
+    "dua",
+    "hadith"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Asli",
+   "description": "مشروع درع الكويت المفتوح ضد الاحتيال | Kuwait's open scam shield: a verified registry of genuine official channels and a reviewed feed of scam links and numbers.",
+   "url": "https://github.com/SiteQ8/Asli",
+   "homepage": "https://asli.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-23T13:30:26Z",
+   "pushed": "2026-12-14T07:54:17Z",
+   "topics": [
+    "anti-fraud",
+    "arabic",
+    "bilingual",
+    "certificate-transparency",
+    "kuwait",
+    "open-data"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Cybersecurity-in-the-Gulf",
+   "description": "Companion to the book Cybersecurity in the Gulf: Foundations, Regulation, and Practice for the GCC States. Course map, exercise templates, errata and tool links. The book is sold on Amazon; all rights reserved.",
+   "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
+   "homepage": "https://siteq8.github.io/Cybersecurity-in-the-Gulf/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-10-03T16:42:52Z",
+   "pushed": "2026-12-14T04:05:28Z",
+   "topics": [
+    "bahrain",
+    "course-materials",
+    "critical-infrastructure",
+    "cybersecurity",
+    "gcc",
+    "gulf"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SiteQ8",
+   "description": "Hi there! 👋 I am Ali AlEnezi, Cybersecurity Expert from 🇰🇼",
+   "url": "https://github.com/SiteQ8/SiteQ8",
+   "homepage": "https://siteq8.github.io/SiteQ8/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-09T05:31:07Z",
+   "pushed": "2026-12-13T17:29:14Z",
+   "topics": [
+    "kuwait"
    ],
    "fork": false,
    "archived": false
@@ -361,7 +361,7 @@
    "description": "ICS IoT OT Hardening Framework, Industrial Cybersecurity Platform featuring an asset discovery scanner, SNMP monitor, incident timeline, vulnerability scanner, compliant with IEC 62443, NIST 800-82, NERC CIP, and MITRE ATT&CK ICS, includes 20 demo devices and a settings panel",
    "url": "https://github.com/SiteQ8/ics-iot-ot-hardening",
    "homepage": "https://siteq8.github.io/ics-iot-ot-hardening/gui/",
-   "stars": 18,
+   "stars": 17,
    "forks": 3,
    "language": "Python",
    "created": "2025-10-01T04:59:23Z",
@@ -3022,6 +3022,166 @@
  "events": [
   {
    "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-14T08:11:26Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Cybersecurity-in-the-Gulf",
+   "at": "2026-12-14T04:02:35Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-14T06:48:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-14T06:37:32Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Cybersecurity-in-the-Gulf",
+   "at": "2026-12-13T13:45:34Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-14T08:11:35Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-14T07:38:22Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T08:11:46Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-14T07:17:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T06:54:02Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T06:18:28Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T09:48:19Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Cybersecurity-in-the-Gulf",
+   "at": "2026-12-14T04:05:29Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T09:47:19Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T09:41:22Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T05:45:07Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T08:52:00Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T09:17:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T08:49:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T08:36:39Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T09:20:41Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T05:31:15Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T06:24:00Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T04:25:36Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-12T19:27:58Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T08:49:34Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T04:23:28Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T05:44:16Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/QACyberWatch",
+   "at": "2026-12-13T03:07:21Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-13T05:33:02Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-12T16:43:26Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-12T15:50:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-12-12T19:50:08Z",
    "n": 1
   },
@@ -3348,36 +3508,6 @@
   {
    "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-11-18T19:37:32Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-13T17:12:58Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-13T16:46:07Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-13T09:12:32Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-13T08:39:58Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-13T08:00:25Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/digital-inventory",
-   "at": "2026-11-12T16:19:28Z",
    "n": 1
   }
  ]
