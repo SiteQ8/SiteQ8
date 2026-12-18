@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:29:43.955Z",
+ "at": "2026-12-18T18:50:47.343Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
@@ -19,7 +19,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-17T16:28:07Z",
+   "pushed": "2026-12-18T18:28:05Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -27,27 +27,6 @@
     "secure",
     "security",
     "security-audit"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Kuwait-NBCC",
-   "description": "Understand, assess and evidence compliance with the Kuwait National Basic Cybersecurity Controls (NBCC), Annex 1 to NCSC Decision No. 2 of 2026. 44 controls, 329 checks, due 5 October 2027.",
-   "url": "https://github.com/SiteQ8/Kuwait-NBCC",
-   "homepage": "https://knbcc.3li.info",
-   "stars": 1,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-03T10:09:55Z",
-   "pushed": "2026-12-17T15:58:32Z",
-   "topics": [
-    "arabic",
-    "cis-controls",
-    "compliance",
-    "cybersecurity",
-    "grc",
-    "iso27001"
    ],
    "fork": false,
    "archived": false
@@ -61,7 +40,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-17T14:23:51Z",
+   "pushed": "2026-12-18T15:06:32Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -82,25 +61,11 @@
    "forks": 1,
    "language": "Python",
    "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-17T13:58:36Z",
+   "pushed": "2026-12-18T14:35:13Z",
    "topics": [
     "cybersecurity",
     "phishing"
    ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "gbaseline",
-   "description": null,
-   "url": "https://github.com/SiteQ8/gbaseline",
-   "homepage": "http://gbaseline.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-10-15T23:34:21Z",
-   "pushed": "2026-12-17T13:28:43Z",
-   "topics": [],
    "fork": false,
    "archived": false
   },
@@ -113,7 +78,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-17T13:02:01Z",
+   "pushed": "2026-12-18T12:41:41Z",
    "topics": [
     "anti-fraud",
     "arabic",
@@ -134,7 +99,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-17T12:35:33Z",
+   "pushed": "2026-12-18T12:11:02Z",
    "topics": [
     "azure-security",
     "certification",
@@ -142,6 +107,27 @@
     "defender",
     "exam-prep",
     "mct"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Kuwait-NBCC",
+   "description": "Understand, assess and evidence compliance with the Kuwait National Basic Cybersecurity Controls (NBCC), Annex 1 to NCSC Decision No. 2 of 2026. 44 controls, 329 checks, due 5 October 2027.",
+   "url": "https://github.com/SiteQ8/Kuwait-NBCC",
+   "homepage": "https://knbcc.3li.info",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-03T10:09:55Z",
+   "pushed": "2026-12-17T18:04:14Z",
+   "topics": [
+    "arabic",
+    "cis-controls",
+    "compliance",
+    "cybersecurity",
+    "grc",
+    "iso27001"
    ],
    "fork": false,
    "archived": false
@@ -155,10 +141,24 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-16T12:19:32Z",
+   "pushed": "2026-12-17T16:29:46Z",
    "topics": [
     "kuwait"
    ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "gbaseline",
+   "description": null,
+   "url": "https://github.com/SiteQ8/gbaseline",
+   "homepage": "http://gbaseline.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-10-15T23:34:21Z",
+   "pushed": "2026-12-17T13:28:43Z",
+   "topics": [],
    "fork": false,
    "archived": false
   },
@@ -272,7 +272,7 @@
    "description": "Forensic artifact taxonomy, triage script, and incident response playbooks for AI/LLM/MCP/Copilot artifacts on Windows, macOS, Linux",
    "url": "https://github.com/SiteQ8/LLM-DFIR",
    "homepage": null,
-   "stars": 13,
+   "stars": 14,
    "forks": 1,
    "language": "Python",
    "created": "2026-04-07T12:40:00Z",
@@ -3021,6 +3021,96 @@
  ],
  "events": [
   {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T17:56:42Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T11:15:54Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T18:04:15Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T17:18:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T13:28:43Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T11:47:46Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T12:02:32Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T10:22:52Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T17:59:14Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T18:00:04Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T11:44:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T11:46:27Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T11:16:27Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T13:07:28Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T11:45:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T11:42:06Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T11:08:18Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T10:46:47Z",
+   "n": 1
+  },
+  {
    "repo": "SiteQ8/gbaseline",
    "at": "2026-12-17T13:02:55Z",
    "n": 1
@@ -3423,96 +3513,6 @@
   {
    "repo": "SiteQ8/PhishWatch",
    "at": "2026-12-06T09:26:48Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ConduitShield",
-   "at": "2026-12-06T09:26:22Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/MAI",
-   "at": "2026-12-06T09:24:51Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-06T09:34:29Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishBOT",
-   "at": "2026-12-06T09:27:06Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/NetHawk",
-   "at": "2026-12-06T09:26:45Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/domain-squatting",
-   "at": "2026-12-06T09:27:10Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PowerShield",
-   "at": "2026-12-06T09:26:51Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-PCI-Kuwait-Scanner",
-   "at": "2026-12-06T09:24:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/OpenICS-Atlas",
-   "at": "2026-12-06T09:26:59Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/osint",
-   "at": "2026-12-06T09:24:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-04T18:47:16Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-04T18:59:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-29T02:48:59Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-29T02:50:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-25T03:14:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-25T02:52:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-20T07:59:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-11-20T08:45:50Z",
    "n": 1
   }
  ]
