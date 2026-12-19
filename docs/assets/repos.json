@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T18:50:47.343Z",
+ "at": "2026-12-19T22:03:50.700Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
@@ -19,7 +19,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-18T18:28:05Z",
+   "pushed": "2026-12-19T21:24:03Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -27,44 +27,6 @@
     "secure",
     "security",
     "security-audit"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "QACyberWatch",
-   "description": "Phishing detection and brand protection for the State of Qatar: live Certificate Transparency monitoring, look-alike domain hunting and brand impersonation alerts for Qatari banks, payments, telecoms and government services.",
-   "url": "https://github.com/SiteQ8/QACyberWatch",
-   "homepage": "https://qacyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-18T15:06:32Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "domain-monitoring",
-    "javascript",
-    "phishing-detection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "KWTCyberWatch",
-   "description": "Kuwait phishing detection & brand protection: live Certificate Transparency monitoring, IDN/Arabic-aware typosquat and brand-impersonation detection for 26 Kuwaiti banks, telecoms and government services, alert triage, threat-intel enrichment and a fully client-side analyst console.",
-   "url": "https://github.com/SiteQ8/KWTCyberWatch",
-   "homepage": "http://kwtcyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-18T14:35:13Z",
-   "topics": [
-    "cybersecurity",
-    "phishing"
    ],
    "fork": false,
    "archived": false
@@ -78,7 +40,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-18T12:41:41Z",
+   "pushed": "2026-12-19T21:20:48Z",
    "topics": [
     "anti-fraud",
     "arabic",
@@ -86,6 +48,128 @@
     "certificate-transparency",
     "kuwait",
     "open-data"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWTCyberWatch",
+   "description": "Kuwait phishing detection & brand protection: live Certificate Transparency monitoring, IDN/Arabic-aware typosquat and brand-impersonation detection for 26 Kuwaiti banks, telecoms and government services, alert triage, threat-intel enrichment and a fully client-side analyst console.",
+   "url": "https://github.com/SiteQ8/KWTCyberWatch",
+   "homepage": "http://kwtcyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2024-11-06T12:50:11Z",
+   "pushed": "2026-12-19T21:03:49Z",
+   "topics": [
+    "cybersecurity",
+    "phishing"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "QACyberWatch",
+   "description": "Phishing detection and brand protection for the State of Qatar: live Certificate Transparency monitoring, look-alike domain hunting and brand impersonation alerts for Qatari banks, payments, telecoms and government services.",
+   "url": "https://github.com/SiteQ8/QACyberWatch",
+   "homepage": "https://qacyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-10-03T12:18:56Z",
+   "pushed": "2026-12-19T19:06:43Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "domain-monitoring",
+    "javascript",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "NCA-ECC-Crosswalk",
+   "description": "🇸🇦 Interactive crosswalk mapping Saudi NCA ECC-2:2024 to NIST CSF 2.0, NIST SP 800-53 R5, CIS v8.1, ISO/IEC 27001:2022 & PCI DSS v4.0 — bilingual EN/AR, live search, CSV/JSON export",
+   "url": "https://github.com/SiteQ8/NCA-ECC-Crosswalk",
+   "homepage": "https://siteq8.github.io/NCA-ECC-Crosswalk/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-07-02T11:14:06Z",
+   "pushed": "2026-12-19T13:13:46Z",
+   "topics": [
+    "arabic",
+    "cis-controls",
+    "compliance",
+    "controls-mapping",
+    "crosswalk",
+    "cybersecurity"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Dir",
+   "description": "An open source seawater desalination plant cyber range for Saudi Arabia, aligned to the NCA OTCC, with a live process simulation, MITRE ATT&CK for ICS scenarios and an MCP server.",
+   "url": "https://github.com/SiteQ8/Dir",
+   "homepage": "https://dir.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-27T15:33:41Z",
+   "pushed": "2026-12-19T13:13:44Z",
+   "topics": [
+    "bilingual",
+    "cyber-range",
+    "desalination",
+    "ics-security",
+    "iec-62443",
+    "industrial-control-systems"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Rawshan",
+   "description": "A working register for Saudi Arabia's NCA Essential Cybersecurity Controls (ECC-2:2024): 108 controls in Arabic and English, readiness scoring, ISO 27001 and NIST CSF 2.0 crosswalk, PDPL obligations, and an MCP server.",
+   "url": "https://github.com/SiteQ8/Rawshan",
+   "homepage": "https://rawshan.3li.info",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-27T14:14:21Z",
+   "pushed": "2026-12-19T13:13:41Z",
+   "topics": [
+    "arabic",
+    "compliance",
+    "cybersecurity",
+    "ecc",
+    "essential-cybersecurity-controls",
+    "grc"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Najjab",
+   "description": "نجّاب | The first hours of a cyber incident in the Gulf: who to notify and by when, with the official source of every deadline, plus playbooks, a bilingual notice draft, tabletop exercises and an MCP server.",
+   "url": "https://github.com/SiteQ8/Najjab",
+   "homepage": "https://najjab.3li.info",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-10-02T15:28:13Z",
+   "pushed": "2026-12-19T13:10:19Z",
+   "topics": [
+    "arabic",
+    "bahrain",
+    "breach-notification",
+    "cybersecurity",
+    "gcc",
+    "incident-response"
    ],
    "fork": false,
    "archived": false
@@ -99,7 +183,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-18T12:11:02Z",
+   "pushed": "2026-12-19T11:38:24Z",
    "topics": [
     "azure-security",
     "certification",
@@ -107,6 +191,22 @@
     "defender",
     "exam-prep",
     "mct"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SiteQ8",
+   "description": "Hi there! 👋 I am Ali AlEnezi, Cybersecurity Expert from 🇰🇼",
+   "url": "https://github.com/SiteQ8/SiteQ8",
+   "homepage": "https://siteq8.github.io/SiteQ8/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-09T05:31:07Z",
+   "pushed": "2026-12-18T18:50:48Z",
+   "topics": [
+    "kuwait"
    ],
    "fork": false,
    "archived": false
@@ -128,22 +228,6 @@
     "cybersecurity",
     "grc",
     "iso27001"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SiteQ8",
-   "description": "Hi there! 👋 I am Ali AlEnezi, Cybersecurity Expert from 🇰🇼",
-   "url": "https://github.com/SiteQ8/SiteQ8",
-   "homepage": "https://siteq8.github.io/SiteQ8/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-17T16:29:46Z",
-   "topics": [
-    "kuwait"
    ],
    "fork": false,
    "archived": false
@@ -1719,27 +1803,6 @@
    "archived": false
   },
   {
-   "name": "NCA-ECC-Crosswalk",
-   "description": "🇸🇦 Interactive crosswalk mapping Saudi NCA ECC-2:2024 to NIST CSF 2.0, NIST SP 800-53 R5, CIS v8.1, ISO/IEC 27001:2022 & PCI DSS v4.0 — bilingual EN/AR, live search, CSV/JSON export",
-   "url": "https://github.com/SiteQ8/NCA-ECC-Crosswalk",
-   "homepage": "https://siteq8.github.io/NCA-ECC-Crosswalk/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-07-02T11:14:06Z",
-   "pushed": "2026-11-11T12:32:02Z",
-   "topics": [
-    "arabic",
-    "cis-controls",
-    "compliance",
-    "controls-mapping",
-    "crosswalk",
-    "cybersecurity"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Miyar",
    "description": "Miyar | معيار: bilingual security architecture checklists for applications, cloud services and vendors against banking regulation, jurisdiction by jurisdiction, with a cover page that scores regulatory coverage. Kuwait CBK CORF first.",
    "url": "https://github.com/SiteQ8/Miyar",
@@ -1791,27 +1854,6 @@
     "home-network",
     "ios",
     "iot-security"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Najjab",
-   "description": "نجّاب | The first hours of a cyber incident in the Gulf: who to notify and by when, with the official source of every deadline, plus playbooks, a bilingual notice draft, tabletop exercises and an MCP server.",
-   "url": "https://github.com/SiteQ8/Najjab",
-   "homepage": "https://najjab.3li.info",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-10-02T15:28:13Z",
-   "pushed": "2026-11-11T12:31:40Z",
-   "topics": [
-    "arabic",
-    "bahrain",
-    "breach-notification",
-    "cybersecurity",
-    "gcc",
-    "incident-response"
    ],
    "fork": false,
    "archived": false
@@ -2148,27 +2190,6 @@
    "archived": false
   },
   {
-   "name": "Dir",
-   "description": "An open source seawater desalination plant cyber range for Saudi Arabia, aligned to the NCA OTCC, with a live process simulation, MITRE ATT&CK for ICS scenarios and an MCP server.",
-   "url": "https://github.com/SiteQ8/Dir",
-   "homepage": "https://dir.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T15:33:41Z",
-   "pushed": "2026-10-15T09:10:01Z",
-   "topics": [
-    "bilingual",
-    "cyber-range",
-    "desalination",
-    "ics-security",
-    "iec-62443",
-    "industrial-control-systems"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Mirqab",
    "description": "Open source LNG plant cyber range for Qatar: live process simulation, IEC 62443 controls, MITRE ATT&CK for ICS attack paths, NCSA incident playbooks and an MCP server.",
    "url": "https://github.com/SiteQ8/Mirqab",
@@ -2185,27 +2206,6 @@
     "industrial-control-systems",
     "lng",
     "mcp"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Rawshan",
-   "description": "A working register for Saudi Arabia's NCA Essential Cybersecurity Controls (ECC-2:2024): 108 controls in Arabic and English, readiness scoring, ISO 27001 and NIST CSF 2.0 crosswalk, PDPL obligations, and an MCP server.",
-   "url": "https://github.com/SiteQ8/Rawshan",
-   "homepage": "https://rawshan.3li.info",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T14:14:21Z",
-   "pushed": "2026-10-15T09:09:54Z",
-   "topics": [
-    "arabic",
-    "compliance",
-    "cybersecurity",
-    "ecc",
-    "essential-cybersecurity-controls",
-    "grc"
    ],
    "fork": false,
    "archived": false
@@ -3022,6 +3022,21 @@
  "events": [
   {
    "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T15:58:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/gbaseline",
+   "at": "2026-12-17T13:16:22Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-17T17:51:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
    "at": "2026-12-17T17:56:42Z",
    "n": 1
   },
@@ -3498,21 +3513,6 @@
   {
    "repo": "SiteQ8/Asli",
    "at": "2026-12-06T09:23:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KaliMCP",
-   "at": "2026-12-06T09:31:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-Defender-Hunting",
-   "at": "2026-12-06T09:24:24Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-06T09:26:48Z",
    "n": 1
   }
  ]
