@@ -2529,27 +2529,6 @@
    "archived": false
   },
   {
-   "name": "claude-recommendations",
-   "description": "A practical, opinionated guide to getting real work done with claude.ai. Projects, models, artifacts, prompting, and a collection for cybersecurity and GRC.",
-   "url": "https://github.com/SiteQ8/claude-recommendations",
-   "homepage": "https://siteq8.github.io/claude-recommendations/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-01T08:08:34Z",
-   "pushed": "2026-09-03T21:25:32Z",
-   "topics": [
-    "ai",
-    "anthropic",
-    "claude",
-    "claude-ai",
-    "cybersecurity",
-    "documentation"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "nodebestpractices",
    "description": "✅ The Node.js best practices list (July 2026)",
    "url": "https://github.com/SiteQ8/nodebestpractices",

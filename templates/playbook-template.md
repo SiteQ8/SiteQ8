@@ -1,26 +1,18 @@
 # [ID]: [Playbook Title]
 
-<div align="center">
-
 | Field | Value |
-|:---:|:---:|
-| **Severity** | 🔴 Critical / 🟠 High / 🟡 Medium |
+|---|---|
+| **Severity** | Critical / High / Medium |
 | **MITRE ATT&CK** | TXXXX (Technique Name) |
 | **NIST Phase** | SP 800-61 Rev 2 |
 | **Last Updated** | Month YYYY |
 | **Author** | Name (@handle) |
 
-</div>
-
----
-
-## 🎯 Objective
+## Objective
 
 [Describe what this playbook addresses and when it should be activated]
 
----
-
-## 🔍 Phase 1: Detection & Identification
+## Phase 1: Detection & Identification
 
 ### Indicators of Compromise
 
@@ -44,9 +36,7 @@
 |----------|---------------|
 | [Condition] | [Severity] |
 
----
-
-## 🚧 Phase 2: Containment
+## Phase 2: Containment
 
 ### Immediate Actions
 
@@ -59,25 +49,19 @@
 4. [Action 4]
 5. [Action 5]
 
----
-
-## 🧹 Phase 3: Eradication
+## Phase 3: Eradication
 
 1. [Remove root cause]
 2. [Eliminate persistence]
 3. [Validate clean state]
 
----
-
-## 🔄 Phase 4: Recovery
+## Phase 4: Recovery
 
 1. [Restore systems]
 2. [Monitor for re-infection]
 3. [Return to production]
 
----
-
-## 📝 Phase 5: Post-Incident
+## Phase 5: Post-Incident
 
 ### Metrics
 
@@ -90,13 +74,9 @@
 
 [Regulatory and internal reporting requirements]
 
----
+## References
 
-## 📎 References
-
-- [MITRE ATT&CK — TXXXX](https://attack.mitre.org/techniques/TXXXX/)
+- [MITRE ATT&CK, TXXXX](https://attack.mitre.org/techniques/TXXXX/)
 - [Relevant standard or guide]
-
----
 
 **Related Playbooks:** [Link 1] | [Link 2]

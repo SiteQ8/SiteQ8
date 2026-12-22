@@ -1,0 +1,34 @@
+name: About boxes
+
+# Writes the description, website and topics of every repository from docs/assets/tools.json. Needs the ABOUT_TOKEN
+# secret, a token that can edit the repositories; without it the job says so and stops.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - docs/assets/tools.json
+      - scripts/about.mjs
+
+permissions:
+  contents: read
+
+concurrency:
+  group: about
+  cancel-in-progress: false
+
+jobs:
+  about:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Write the About boxes
+        env:
+          GH_TOKEN: ${{ secrets.ABOUT_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "ABOUT_TOKEN is not set, nothing written"; exit 0; fi
+          node scripts/about.mjs

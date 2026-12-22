@@ -1,26 +1,18 @@
 # TH-001: Lateral Movement Detection
 
-<div align="center">
-
 | Field | Value |
-|:---:|:---:|
+|---|---|
 | **Focus** | Network & Endpoint |
 | **MITRE ATT&CK** | T1021 (Remote Services), T1076 (RDP), T1028 (WinRM), T1077 (Windows Admin Shares) |
 | **Data Sources** | Microsoft Sentinel, EDR, Windows Event Logs, Zeek |
 | **Last Updated** | March 2026 |
 | **Author** | Ali AlEnezi (@SiteQ8) |
 
-</div>
-
----
-
-## 🎯 Objective
+## Objective
 
 Proactively detect lateral movement activity within enterprise networks using hypothesis-driven hunting. Focuses on identifying attackers moving between systems after initial foothold, using both known and novel techniques.
 
----
-
-## 🧠 Hunting Hypotheses
+## Hunting Hypotheses
 
 | # | Hypothesis | Data Source | Confidence |
 |---|-----------|-------------|------------|
@@ -30,9 +22,7 @@ Proactively detect lateral movement activity within enterprise networks using hy
 | H4 | SMB admin shares (C$, ADMIN$) are being accessed anomalously | Windows Security Logs (5140, 5145) | High |
 | H5 | PsExec or similar tools are creating remote services | System Event Log (7045) + Sysmon (Event 1) | High |
 
----
-
-## 🔍 Hunting Queries
+## Hunting Queries
 
 ### H1: Pass-the-Hash Detection
 
@@ -93,9 +83,7 @@ Event
 | project TimeGenerated, Computer, EventData
 ```
 
----
-
-## 📊 Analysis Workflow
+## Analysis Workflow
 
 ```
      ┌──────────────┐
@@ -122,9 +110,7 @@ Event
      └──────────────┘
 ```
 
----
-
-## 📋 Hunt Checklist
+## Hunt Checklist
 
 - [ ] Define hunting window (recommended: 30 days)
 - [ ] Validate data source availability and quality
@@ -135,14 +121,10 @@ Event
 - [ ] Create new detection rules for confirmed techniques
 - [ ] Update baseline of normal lateral movement patterns
 
----
+## References
 
-## 📎 References
-
-- [MITRE ATT&CK — Lateral Movement](https://attack.mitre.org/tactics/TA0008/)
-- [SANS — Threat Hunting Techniques](https://www.sans.org/white-papers/)
-- [Microsoft — Advanced Hunting](https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-overview)
-
----
+- [MITRE ATT&CK, Lateral Movement](https://attack.mitre.org/tactics/TA0008/)
+- [SANS, Threat Hunting Techniques](https://www.sans.org/white-papers/)
+- [Microsoft, Advanced Hunting](https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-overview)
 
 **Related Playbooks:** [IR-001 Ransomware](../incident-response/IR-001-ransomware.md) | [TH-003 Credential Access](TH-003-credential-access.md) | [TH-004 LOLBins](TH-004-lolbins.md)

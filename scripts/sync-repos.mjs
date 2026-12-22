@@ -19,6 +19,13 @@ const USER = process.env.GH_USER || 'SiteQ8';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 const DAY = 24 * 3600 * 1000;
 
+/* The list a person keeps. What was left out of it on purpose stays out of the snapshot too: only a repository made
+   after the list was printed is new. */
+export const listed = (list) => {
+  const names = new Set(list.tools.map(t => t.repo));
+  return r => r.fork || names.has(r.name) || r.name === USER || r.created_at.slice(0, 10) > list.at;
+};
+
 async function gh(p) {
   const headers = { Accept: 'application/vnd.github+json', 'User-Agent': USER + '-site-sync', 'X-GitHub-Api-Version': '2022-11-28' };
   if (TOKEN) headers.Authorization = 'Bearer ' + TOKEN;
@@ -75,21 +82,22 @@ async function collect() {
   return { user, repos, events };
 }
 
-export function build({ user, repos, events }, now = new Date()) {
-  const list = repos.filter(r => !r.private).map(minRepo).sort((a, b) => (b.pushed || '').localeCompare(a.pushed || ''));
+export function build({ user, repos, events }, now = new Date(), keep = () => true) {
+  const list = repos.filter(r => !r.private && keep(r)).map(minRepo).sort((a, b) => (b.pushed || '').localeCompare(a.pushed || ''));
   return {
     at: now.toISOString(),
     source: 'snapshot',
     user: { public_repos: user.public_repos, followers: user.followers, following: user.following, avatar: user.avatar_url, name: user.name, bio: user.bio },
     repos: list,
-    events
+    events: events.filter(e => !e.repo || list.some(r => e.repo.endsWith('/' + r.name)))
   };
 }
 
 async function main() {
   const fx = process.argv.indexOf('--fixture');
   const raw = fx > -1 ? JSON.parse(await readFile(process.argv[fx + 1], 'utf8')) : await collect();
-  const next = build(raw);
+  const tools = JSON.parse(await readFile(path.join(root, 'docs', 'assets', 'tools.json'), 'utf8'));
+  const next = build(raw, new Date(), listed(tools));
   let prev = null;
   try { prev = JSON.parse(await readFile(OUT, 'utf8')); } catch (e) { }
   const why = decide(prev, next);

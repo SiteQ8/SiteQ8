@@ -1,43 +1,11 @@
-# Contributing to SecOps Playbooks
+# Contributing
 
-Thank you for your interest in contributing to SecOps Playbooks! This project thrives on community collaboration.
+Corrections and additions to the playbooks are welcome.
 
-## How to Contribute
+1. Fork the repository and start a branch, for example `playbook/TH-005-dns-tunnelling`.
+2. Start from [the template](templates/playbook-template.md) and put the file in the folder of its subject.
+3. Open a pull request that says what the playbook covers and how you checked its queries.
 
-### Submitting a New Playbook
+A playbook carries its severity and ATT&CK techniques, detection queries, the response phases of NIST SP 800-61, what to measure, and its references. Keep every query general: no indicators from an open investigation and nothing confidential.
 
-1. Fork the repository
-2. Create a new branch (`git checkout -b playbook/IR-XXX-description`)
-3. Use the [playbook template](templates/playbook-template.md) as your starting point
-4. Place your playbook in the appropriate category folder
-5. Ensure MITRE ATT&CK mapping is included
-6. Submit a Pull Request with a clear description
-
-### Playbook Requirements
-
-Every playbook must include:
-
-- **Metadata table** — Severity, MITRE techniques, author, date
-- **Detection section** — IoCs, KQL/SPL queries, alert rules
-- **Response phases** — Following NIST SP 800-61 lifecycle
-- **Metrics** — MTTD, MTTR, escalation targets
-- **References** — MITRE ATT&CK links, vendor documentation
-
-### Improving Existing Playbooks
-
-- Add detection queries for additional SIEM platforms
-- Update MITRE ATT&CK mappings
-- Add real-world case study references
-- Translate playbooks to Arabic or other languages
-- Fix typos, broken links, or outdated references
-
-### Code of Conduct
-
-- Be respectful and constructive
-- Do not include proprietary or classified information
-- Do not include actual IoCs from active investigations
-- Ensure all queries are generic and safe to share publicly
-
-## Questions?
-
-Open an issue or reach out to [@SiteQ8](https://github.com/SiteQ8).
+A fault in one of the tools goes to the issues of that tool's own repository.

@@ -1,26 +1,18 @@
 # IR-001: Ransomware Incident Response Playbook
 
-<div align="center">
-
 | Field | Value |
-|:---:|:---:|
-| **Severity** | 🔴 Critical |
+|---|---|
+| **Severity** | Critical |
 | **MITRE ATT&CK** | T1486 (Data Encrypted for Impact), T1490 (Inhibit System Recovery), T1027 (Obfuscated Files) |
-| **NIST Phase** | SP 800-61 Rev 2 — Full Lifecycle |
+| **NIST Phase** | SP 800-61 Rev 2, Full Lifecycle |
 | **Last Updated** | March 2026 |
 | **Author** | Ali AlEnezi (@SiteQ8) |
 
-</div>
-
----
-
-## 🎯 Objective
+## Objective
 
 Provide a structured, repeatable process for responding to ransomware attacks across enterprise environments. This playbook covers the full incident lifecycle from initial detection through recovery and lessons learned, with specific guidance for financial sector environments.
 
----
-
-## 🔍 Phase 1: Detection & Identification
+## Phase 1: Detection & Identification
 
 ### Indicators of Compromise (IoCs)
 
@@ -81,18 +73,16 @@ index=endpoint sourcetype=sysmon EventCode=11
 
 | Criteria | Classification |
 |----------|---------------|
-| Single endpoint, no lateral movement | 🟡 Medium |
-| Multiple endpoints, same subnet | 🟠 High |
-| Cross-subnet propagation or domain controller affected | 🔴 Critical |
-| Production systems / financial data affected | 🔴 Critical — Executive escalation |
+| Single endpoint, no lateral movement | Medium |
+| Multiple endpoints, same subnet | High |
+| Cross-subnet propagation or domain controller affected | Critical |
+| Production systems / financial data affected | Critical, Executive escalation |
 
----
-
-## 🚧 Phase 2: Containment
+## Phase 2: Containment
 
 ### Immediate Actions (First 30 minutes)
 
-> ⚠️ **Do NOT shut down infected machines** — this may destroy forensic evidence and encryption keys in memory.
+> **Do NOT shut down infected machines**: this may destroy forensic evidence and encryption keys in memory.
 
 1. **Network Isolation**
    - Isolate affected endpoints from the network via EDR or switch port shutdown
@@ -118,7 +108,7 @@ index=endpoint sourcetype=sysmon EventCode=11
    - Identify Patient Zero and initial infection vector
    - Map all affected systems and data
    - Determine ransomware variant (check [ID Ransomware](https://id-ransomware.malwarehunterteam.com/))
-   - Assess backup integrity — are backups affected?
+   - Assess backup integrity, are backups affected?
 
 5. **Prevent Further Spread**
    - Deploy emergency GPO to block execution of ransomware binary (hash-based)
@@ -126,9 +116,7 @@ index=endpoint sourcetype=sysmon EventCode=11
    - Block lateral movement protocols if feasible (SMB, RDP, WinRM)
    - Reset passwords for all privileged accounts
 
----
-
-## 🧹 Phase 3: Eradication
+## Phase 3: Eradication
 
 1. **Root Cause Removal**
    - Identify and eliminate initial access vector (phishing email, RDP exposure, VPN vulnerability)
@@ -147,9 +135,7 @@ index=endpoint sourcetype=sysmon EventCode=11
    - Conduct threat hunt for residual indicators
    - Validate clean state of all affected systems
 
----
-
-## 🔄 Phase 4: Recovery
+## Phase 4: Recovery
 
 1. **System Restoration**
    - Restore from verified clean backups (test backup integrity first)
@@ -168,9 +154,7 @@ index=endpoint sourcetype=sysmon EventCode=11
    - Document any data loss
    - Engage with customers/partners as required
 
----
-
-## 📝 Phase 5: Post-Incident Activities
+## Phase 5: Post-Incident Activities
 
 1. **Lessons Learned**
    - Conduct post-incident review within 5 business days
@@ -192,15 +176,11 @@ index=endpoint sourcetype=sysmon EventCode=11
    - Data protection authority notification if personal data affected
    - Law enforcement engagement as required
 
----
+## References
 
-## 📎 References
-
-- [MITRE ATT&CK — T1486](https://attack.mitre.org/techniques/T1486/)
-- [NIST SP 800-61 Rev 2 — Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final)
+- [MITRE ATT&CK, T1486](https://attack.mitre.org/techniques/T1486/)
+- [NIST SP 800-61 Rev 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final)
 - [CISA Ransomware Guide](https://www.cisa.gov/stopransomware)
 - [No More Ransom Project](https://www.nomoreransom.org/)
-
----
 
 **Related Playbooks:** [IR-003 Data Exfiltration](IR-003-data-exfiltration.md) | [IR-006 Supply Chain Compromise](IR-006-supply-chain.md) | [TH-002 C2 Detection](../threat-hunting/TH-002-c2-detection.md)

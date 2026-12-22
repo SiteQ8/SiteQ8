@@ -1,26 +1,18 @@
 # IR-002: Business Email Compromise (BEC) Response Playbook
 
-<div align="center">
-
 | Field | Value |
-|:---:|:---:|
-| **Severity** | 🔴 Critical |
+|---|---|
+| **Severity** | Critical |
 | **MITRE ATT&CK** | T1566.001 (Spearphishing Attachment), T1534 (Internal Spearphishing), T1114 (Email Collection) |
-| **NIST Phase** | SP 800-61 Rev 2 — Full Lifecycle |
+| **NIST Phase** | SP 800-61 Rev 2, Full Lifecycle |
 | **Last Updated** | March 2026 |
 | **Author** | Ali AlEnezi (@SiteQ8) |
 
-</div>
-
----
-
-## 🎯 Objective
+## Objective
 
 Detect, contain, and remediate Business Email Compromise attacks targeting financial transactions, executive impersonation, and vendor fraud schemes. Tailored for financial sector operations with emphasis on wire transfer fraud prevention.
 
----
-
-## 🔍 Phase 1: Detection & Identification
+## Phase 1: Detection & Identification
 
 ### Indicators of Compromise
 
@@ -75,9 +67,7 @@ AuditLogs
           CorrelationId, OperationName
 ```
 
----
-
-## 🚧 Phase 2: Containment
+## Phase 2: Containment
 
 ### Immediate Actions (First 15 minutes)
 
@@ -107,9 +97,7 @@ AuditLogs
    - Identify all accounts targeted by internal phishing from compromised account
    - Review Azure AD sign-in logs for lateral movement to other cloud apps
 
----
-
-## 🧹 Phase 3: Eradication
+## Phase 3: Eradication
 
 1. Remove all attacker persistence (inbox rules, app consents, delegations)
 2. Rotate credentials for all potentially exposed service accounts
@@ -117,9 +105,7 @@ AuditLogs
 4. Block identified attacker infrastructure in email gateway and firewall
 5. Deploy anti-phishing policies and enhanced mail flow rules
 
----
-
-## 🔄 Phase 4: Recovery
+## Phase 4: Recovery
 
 1. Restore legitimate inbox rules and mailbox settings
 2. Notify recipients of any fraudulent emails sent from compromised account
@@ -127,9 +113,7 @@ AuditLogs
 4. Re-enable account with enhanced security controls
 5. Monitor account for 30 days with enhanced logging
 
----
-
-## 📝 Phase 5: Post-Incident
+## Phase 5: Post-Incident
 
 ### Metrics
 
@@ -144,14 +128,10 @@ AuditLogs
 - Law enforcement if financial loss confirmed
 - IC3 report (www.ic3.gov) for international wire fraud
 
----
+## References
 
-## 📎 References
-
-- [MITRE ATT&CK — T1566.001](https://attack.mitre.org/techniques/T1566/001/)
-- [FBI IC3 — BEC Guidance](https://www.ic3.gov/Home/BEC)
-- [Microsoft — Responding to BEC](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app)
-
----
+- [MITRE ATT&CK, T1566.001](https://attack.mitre.org/techniques/T1566/001/)
+- [FBI IC3, BEC Guidance](https://www.ic3.gov/Home/BEC)
+- [Microsoft, Responding to BEC](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app)
 
 **Related Playbooks:** [IR-001 Ransomware](IR-001-ransomware.md) | [IR-004 Insider Threat](IR-004-insider-threat.md) | [TH-003 Credential Access](../threat-hunting/TH-003-credential-access.md)

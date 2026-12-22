@@ -1,26 +1,18 @@
 # CS-001: Azure AD / Entra ID Compromise Response
 
-<div align="center">
-
 | Field | Value |
-|:---:|:---:|
-| **Severity** | 🔴 Critical |
+|---|---|
+| **Severity** | Critical |
 | **MITRE ATT&CK** | T1078.004 (Cloud Accounts), T1136.003 (Cloud Account Creation), T1098 (Account Manipulation) |
 | **Platform** | Microsoft Azure / Entra ID |
 | **Last Updated** | March 2026 |
 | **Author** | Ali AlEnezi (@SiteQ8) |
 
-</div>
-
----
-
-## 🎯 Objective
+## Objective
 
 Respond to confirmed or suspected compromise of Azure Active Directory / Microsoft Entra ID tenant, including unauthorized access to cloud identities, privilege escalation, and persistence establishment.
 
----
-
-## 🔍 Phase 1: Detection
+## Phase 1: Detection
 
 ### Indicators of Compromise
 
@@ -66,9 +58,7 @@ AuditLogs
 | project TimeGenerated, Actor, DomainName, OperationName
 ```
 
----
-
-## 🚧 Phase 2: Containment
+## Phase 2: Containment
 
 ### Immediate Actions
 
@@ -91,9 +81,7 @@ AuditLogs
    - Check for unauthorized federated domains
    - Review Conditional Access policy changes
 
----
-
-## 🧹 Phase 3: Eradication
+## Phase 3: Eradication
 
 1. Remove unauthorized federated domains
 2. Remove malicious OAuth applications and service principals
@@ -103,9 +91,7 @@ AuditLogs
 6. Rotate SAML token signing certificates if Golden SAML suspected
 7. Invalidate all active sessions tenant-wide if scope warrants
 
----
-
-## 🔄 Phase 4: Recovery
+## Phase 4: Recovery
 
 1. Re-enable accounts with enforced phishing-resistant MFA
 2. Implement Privileged Identity Management (PIM) for admin roles
@@ -113,9 +99,7 @@ AuditLogs
 4. Enable continuous access evaluation (CAE)
 5. Monitor sign-in and audit logs with enhanced alerting for 30 days
 
----
-
-## 📊 Metrics
+## Metrics
 
 | Metric | Target |
 |--------|--------|
@@ -124,14 +108,10 @@ AuditLogs
 | Full containment | < 4 hours |
 | Tenant recovery | < 24 hours |
 
----
+## References
 
-## 📎 References
-
-- [Microsoft — Incident Response for Azure AD](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app)
-- [MITRE ATT&CK — T1078.004](https://attack.mitre.org/techniques/T1078/004/)
-- [CISA — Detecting Post-Compromise Threat Activity in Microsoft Cloud](https://www.cisa.gov/news-events/cybersecurity-advisories)
-
----
+- [Microsoft, Incident Response for Azure AD](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app)
+- [MITRE ATT&CK, T1078.004](https://attack.mitre.org/techniques/T1078/004/)
+- [CISA, Detecting Post-Compromise Threat Activity in Microsoft Cloud](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 **Related Playbooks:** [IR-002 BEC](../incident-response/IR-002-bec.md) | [TH-003 Credential Access](../threat-hunting/TH-003-credential-access.md)
