@@ -265,4 +265,10 @@ mkdirSync(join(root, 'docs/ar'), { recursive: true });
 writeFileSync(join(root, 'readme.md'), readme());
 writeFileSync(join(root, 'docs/index.html'), page('en'));
 writeFileSync(join(root, 'docs/ar/index.html'), page('ar'));
+const { at } = read('docs/assets/tools.json');
+writeFileSync(join(root, 'docs/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${['', 'ar/'].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${at}</lastmod><xhtml:link rel="alternate" hreflang="en" href="${SITE}"/><xhtml:link rel="alternate" hreflang="ar" href="${SITE}ar/"/></url>`).join('\n')}
+</urlset>
+`);
 console.log(`${tools.length} tools, ${own} for security, both pages and the README printed`);
