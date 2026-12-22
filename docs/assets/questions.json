@@ -1,0 +1,132 @@
+[
+ {
+  "tool": "Asli",
+  "ar": "وصلتني مخالفة مرورية في رسالة، هل هي صحيحة؟",
+  "en": "A text says I have a traffic fine. Is it real?",
+  "file": {
+   "ar": "asli-ar",
+   "en": "asli-en"
+  },
+  "size": [
+   1504,
+   992
+  ]
+ },
+ {
+  "tool": "Najjab",
+  "ar": "وقع اختراق، فمن نبلغ ومتى؟",
+  "en": "We have been breached. Who do we notify, and when?",
+  "file": {
+   "ar": "najjab-ar",
+   "en": "najjab-en"
+  },
+  "size": [
+   1664,
+   1040
+  ]
+ },
+ {
+  "tool": "KWTCyberWatch",
+  "ar": "من سجل اسما يشبه اسمنا؟",
+  "en": "Who has registered a name like ours?",
+  "file": {
+   "ar": "kwtcyberwatch",
+   "en": "kwtcyberwatch"
+  },
+  "size": [
+   1696,
+   1088
+  ]
+ },
+ {
+  "tool": "Kuwait-NBCC",
+  "ar": "ماذا بقي علينا من الضوابط الوطنية الأساسية؟",
+  "en": "What is left of the National Basic Controls?",
+  "file": {
+   "ar": "kuwait-nbcc-ar",
+   "en": "kuwait-nbcc-en"
+  },
+  "size": [
+   1600,
+   1088
+  ]
+ },
+ {
+  "tool": "Dir",
+  "ar": "ماذا يحدث لو هوجمت محطة تحلية؟",
+  "en": "What happens when a desalination plant is attacked?",
+  "file": {
+   "ar": "dir-ar",
+   "en": "dir-en"
+  },
+  "size": [
+   1536,
+   1056
+  ]
+ },
+ {
+  "tool": "Raed",
+  "ar": "ما الثغرات الجديدة في أجهزتنا؟",
+  "en": "What is newly vulnerable in our equipment?",
+  "file": {
+   "ar": "raed",
+   "en": "raed"
+  },
+  "size": [
+   1600,
+   1056
+  ]
+ },
+ {
+  "tool": "Sadu",
+  "ar": "أين يقف بنكنا من إطار المرونة السيبرانية؟",
+  "en": "Where does our bank stand on CORF?",
+  "file": {
+   "ar": "sadu-ar",
+   "en": "sadu-en"
+  },
+  "size": [
+   1664,
+   1040
+  ]
+ },
+ {
+  "tool": "miftah",
+  "ar": "متى يقرأ الحاسوب الكمي بياناتنا؟",
+  "en": "When could a quantum computer read our data?",
+  "file": {
+   "ar": "miftah",
+   "en": "miftah"
+  },
+  "size": [
+   1600,
+   1168
+  ]
+ },
+ {
+  "tool": "Soor",
+  "ar": "ما الأجهزة التي على شبكة بيتي؟",
+  "en": "What is on my home network?",
+  "file": {
+   "ar": "soor-ar",
+   "en": "soor-en"
+  },
+  "size": [
+   1600,
+   1152
+  ]
+ },
+ {
+  "tool": "LeakHound",
+  "ar": "هل بقي مفتاح سري في شيفرتنا؟",
+  "en": "Is there still a key in our code?",
+  "file": {
+   "ar": "leakhound",
+   "en": "leakhound"
+  },
+  "size": [
+   1426,
+   812
+  ]
+ }
+]

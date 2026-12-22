@@ -1,218 +1,266 @@
-<p align="center"><a href="https://github.3li.info/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
-<img src="docs/assets/banner.svg" width="100%" alt="Ali AlEnezi, علي العنزي: cybersecurity tools for the Arabian Gulf, and the two books they keep up to date">
-</picture></a></p>
+# Ali AlEnezi | علي العنزي
 
-I am a senior security architect in Kuwait. I build security tools for the Arabian Gulf, and what they measure and record keeps my two textbooks up to date.
+[![Five of the tools at work: a fake traffic fine is caught, the bodies to notify after a breach are listed, new names are scored, an attack on a desalination plant is stopped and a quantum deadline is moved](docs/films/profile.gif)](https://github.3li.info/)
+
+I build cybersecurity tools for the Arabian Gulf. Each one answers a question, and **[github.3li.info](https://github.3li.info/)** shows them at work.
+
+| The question | The tool that answers it |
+| --- | --- |
+| A text says I have a traffic fine. Is it real? | [Asli](https://asli.3li.info/) |
+| We have been breached. Who do we notify, and when? | [Najjab](https://najjab.3li.info/) |
+| Who has registered a name like ours? | [KWTCyberWatch](https://kwtcyberwatch.3li.info/) |
+| What is left of the National Basic Controls? | [Kuwait NBCC](https://knbcc.3li.info/) |
+| What happens when a desalination plant is attacked? | [Dir'](https://dir.3li.info/) |
+| What is newly vulnerable in our equipment? | [Raed](https://cve.3li.info/) |
+| Where does our bank stand on CORF? | [Sadu](https://sadu.3li.info/) |
+| When could a quantum computer read our data? | [Miftah](https://siteq8.github.io/miftah/) |
+| What is on my home network? | [Soor](https://soor.3li.info/) |
+| Is there still a key in our code? | [LeakHound](https://github.3li.info/leakhound/) |
 
 <div dir="rtl">
 
-مهندس وقيادي في أمن المعلومات في الكويت، أبني أدوات في الأمن السيبراني لدول الخليج العربي، وما تقيسه وتجمعه يحدث به كتاباي.
+أبني أدوات أمن سيبراني للخليج العربي، وكل أداة تجيب عن سؤال، وتجدها كلها بالعربية في **[github.3li.info/ar](https://github.3li.info/ar/)**&rlm;.
 
 </div>
 
-[All the tools](https://github.3li.info/) | [الأدوات بالعربية](https://github.3li.info/ar/)&lrm; | [3li.info](https://3li.info) | [LinkedIn](https://www.linkedin.com/in/alenizi/) | [site@hotmail.com](mailto:site@hotmail.com)
+## All the tools
 
-## Where to start
+<details>
+<summary><b>Laws and frameworks</b></summary>
 
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/gbaseline.svg" width="40" height="40" alt=""><br><a href="https://gbaseline.3li.info/"><b>Gulf Cybersecurity Baseline</b></a> خط الأساس الخليجي للأمن السيبراني<br>A weekly measurement of the security settings of domains in the Arabian Gulf states.</td><td width="33%" valign="top"><img src="docs/assets/marks/Raed.svg" width="40" height="40" alt=""><br><a href="https://cve.3li.info/"><b>Raed</b></a> رائد<br>Raed is an Arabic register of published vulnerabilities. It reads what the CVE Program publishes within the hour and writes a summary in Arabic for the people who manage vulnerabilities.</td><td width="33%" valign="top"><img src="docs/assets/marks/Sadu.svg" width="40" height="40" alt=""><br><a href="https://sadu.3li.info/"><b>Sadu</b></a> سدو<br>Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Najjab.svg" width="40" height="40" alt=""><br><a href="https://najjab.3li.info/"><b>Najjab</b></a> نجاب<br>Najjab is a guide to the first hours of a cyber incident in the Gulf. It tells you who to notify, by when, and what to do before and after.</td><td width="33%" valign="top"><img src="docs/assets/marks/Asli.svg" width="40" height="40" alt=""><br><a href="https://asli.3li.info/"><b>Asli</b></a> أصلي<br>Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.</td><td width="33%" valign="top"><img src="docs/assets/marks/KWTCyberWatch.svg" width="40" height="40" alt=""><br><a href="https://kwtcyberwatch.3li.info/"><b>KWTCyberWatch</b></a><br>KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/miftah.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/miftah/"><b>Miftah</b></a> مفتاح<br>Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.</td><td width="33%" valign="top"><img src="docs/assets/marks/Dir.svg" width="40" height="40" alt=""><br><a href="https://dir.3li.info/"><b>Dir'</b></a> درع<br>Dir' is a cyber range for a fictional desalination plant in Saudi Arabia, where people who protect industrial control systems practise stopping attacks without touching a real plant.</td><td width="33%" valign="top"><img src="docs/assets/marks/Bunyan.svg" width="40" height="40" alt=""><br><a href="https://bunyan.3li.info/"><b>Bunyan</b></a> بنيان<br>Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture, for people who design systems, review them or are learning to.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Shabakah.svg" width="40" height="40" alt=""><br><a href="https://shabakah.3li.info/"><b>Shabakah</b></a> شبكة<br>Shabakah is a practice lab for students of network security. It runs on their own machine, they enter it over SSH, and a guide takes them through the lessons and checks their answers.</td><td width="33%" valign="top"><img src="docs/assets/marks/Kuwait-NBCC.svg" width="40" height="40" alt=""><br><a href="https://knbcc.3li.info/"><b>Kuwait NBCC</b></a> أدوات الضوابط الوطنية الأساسية<br>A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.</td><td width="33%" valign="top"><img src="docs/assets/marks/Rawshan.svg" width="40" height="40" alt=""><br><a href="https://rawshan.3li.info/"><b>Rawshan</b></a> روشن<br>Rawshan is a working register for Saudi Arabia’s Essential Cybersecurity Controls. You assess each control and see what is left to do.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Senyar.svg" width="40" height="40" alt=""><br><a href="https://senyar.3li.info/"><b>Senyar</b></a> سنيار<br>Senyar is a working register for organisations that apply Qatar’s National Information Assurance Standard. It holds every control in Arabic and English.</td><td width="33%" valign="top"><img src="docs/assets/marks/Miyar.svg" width="40" height="40" alt=""><br><a href="https://miyar.3li.info/"><b>Miyar</b></a> معيار<br>Miyar is a set of checklists in Arabic and English. With them a security architect assesses one application or one vendor against the controls of the Central Bank of Kuwait, and ends with a cover page for the people who sign it off.</td><td width="33%" valign="top"><img src="docs/assets/marks/QACyberWatch.svg" width="40" height="40" alt=""><br><a href="https://qacyberwatch.3li.info/"><b>QACyberWatch</b></a><br>QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Tawash.svg" width="40" height="40" alt=""><br><a href="https://tawash.3li.info/"><b>Tawash</b></a> طواش<br>Tawash is a threat intelligence tool that searches for the registered domains that imitate one you name, for people in Kuwait who protect an organisation’s name and its customers.</td><td width="33%" valign="top"><img src="docs/assets/marks/Tayyar.svg" width="40" height="40" alt=""><br><a href="https://tayyar.3li.info/"><b>Tayyar</b></a> تيار<br>Tayyar runs on your own machine, reads the public Certificate Transparency logs and shows a security team each new domain that imitates its brands.</td><td width="33%" valign="top"><img src="docs/assets/marks/Mirqab.svg" width="40" height="40" alt=""><br><a href="https://mirqab.3li.info/"><b>Mirqab</b></a> مرقاب<br>Mirqab is a cyber range for a fictional liquefied natural gas plant in Qatar. The trainee picks the defences, then sees whether they stop the attack before it reaches the gas.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Qassas.svg" width="40" height="40" alt=""><br><a href="https://qassas.3li.info/"><b>Qassas</b></a> قصاص<br>Qassas is a course in digital forensics for students, new analysts and IT teams in Kuwait and the Gulf, with labs, a practice case and a toolkit.</td><td width="33%" valign="top"><img src="docs/assets/marks/Soor.svg" width="40" height="40" alt=""><br><a href="https://soor.3li.info/"><b>Soor</b></a> سور<br>An app that scans a home network. It finds the devices, reads their open ports, shows what is exposed to the internet and explains each fix in Arabic and English.</td><td width="33%" valign="top"><img src="docs/assets/marks/0xPlant.svg" width="40" height="40" alt=""><br><a href="https://0xplant.3li.info/"><b>0xPlant</b></a><br>A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems.</td></tr>
-</table>
+- **[Sadu](https://sadu.3li.info/)**: Assess your bank against the Central Bank of Kuwait’s resilience framework, control by control, through to the report. [How it works](https://sadu.3li.info/about/en/).
+- **[Najjab](https://najjab.3li.info/)**: There has been a breach. Who to notify in the six Gulf states, and how long you have left. [How it works](https://najjab.3li.info/about/en/).
+- **[Kuwait NBCC](https://knbcc.3li.info/)**: See which of Kuwait’s National Basic Cybersecurity Controls you still lack, and plan the work before 5 October 2027. [How it works](https://knbcc.3li.info/about/en/).
+- **[Rawshan](https://rawshan.3li.info/)**: Assess Saudi Arabia’s Essential Cybersecurity Controls and see what is left. [How it works](https://rawshan.3li.info/about/en/).
+- **[Senyar](https://senyar.3li.info/)**: Qatar’s National Information Assurance Standard in full, with your own status beside every control. [How it works](https://senyar.3li.info/about/en/).
+- **[Miyar](https://miyar.3li.info/)**: The security questions to put to an application or a vendor before a bank approves it. [How it works](https://miyar.3li.info/about/en/).
+- **[Markaz](https://siteq8.github.io/Markaz/)**: Search Kuwait’s cybersecurity controls and copy any of them with its number. [How it works](https://siteq8.github.io/Markaz/about/).
+- **[Arabic CIS Controls](https://github.com/SiteQ8/arabic-cis-controls-repo)**: Two of the CIS Controls explained in Arabic, with a glossary.
+- **[Arabic InfoSec Policies](https://siteq8.github.io/arabic-infosec-policies/)**: Four information security policies in Arabic, ready to adapt. [How it works](https://siteq8.github.io/arabic-infosec-policies/about/en/).
+- **[CBK Compliance Toolkit](https://siteq8.github.io/CBK-Compliance-Toolkit/)**: An example of how to show management a bank’s result against the 2020 CBK framework. [How it works](https://siteq8.github.io/CBK-Compliance-Toolkit/about/).
+- **[CBK CORF Toolkit](https://siteq8.github.io/cbk-corf-toolkit/)**: Thirty questions for a first idea of where you stand on CORF, before the full assessment. [How it works](https://siteq8.github.io/cbk-corf-toolkit/about/).
+- **[CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/)**: Go through the CIS safeguards one at a time and take the result away in a file. [How it works](https://siteq8.github.io/CIS-Audit-Tool/about/).
+- **[CIS Benchmark Compliance Checker](https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/)**: Checks five settings of an Ubuntu server with one command. [How it works](https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/about/).
+- **[CIS Controls Platform](https://siteq8.github.io/cis-controls-platform/)**: What each CIS Control asks for, and the free tools to start with. [How it works](https://siteq8.github.io/cis-controls-platform/about/).
+- **[CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/)**: Mark how far you have come on the CIS Controls and get a plan with phases and dates. [How it works](https://siteq8.github.io/cis-controls-tool/about/).
+- **[CIS Controls Education Tool](https://siteq8.github.io/cis-edu-tool/)**: The CIS Controls for someone meeting them for the first time, and where they meet NIST and ISO 27001. [How it works](https://siteq8.github.io/cis-edu-tool/about/).
+- **[CIS Kuwait Assessment](https://siteq8.github.io/CIS-Kuwait-Assessment/)**: Short questions that show a government body in Kuwait where it stands on the CIS Controls. [How it works](https://siteq8.github.io/CIS-Kuwait-Assessment/about/en/).
+- **[CISDash](https://siteq8.github.io/cisdash/)**: Answer once on the CIS Controls and see how much of PCI DSS, ISO 27001, SWIFT and the CBK framework that covers. [How it works](https://siteq8.github.io/cisdash/about/).
+- **[CORF Workbook](https://siteq8.github.io/CORF/)**: A CORF self-assessment workbook with the text of the controls. It works out compliance and maturity for you. [How it works](https://siteq8.github.io/CORF/about/).
+- **[CORF Compliance Tool](https://github.com/SiteQ8/corf-compliance-tool)**: For assessing several banks: each assessment kept on its own, from risk profile to report.
+- **[CyberPolicy-KW](https://siteq8.github.io/CyberPolicy-KW/)**: Thirty policy documents, in Arabic and English, to start your own from. [How it works](https://siteq8.github.io/CyberPolicy-KW/about/en/).
+- **[Kuwait Financial & Fintech Frameworks](https://github.com/SiteQ8/kuwait-financial-frameworks)**: Which laws and standards bind banks and payment firms in Kuwait, who issued each and where to find it.
+- **[NCA ECC Crosswalk](https://siteq8.github.io/NCA-ECC-Crosswalk/)**: Saudi Arabia’s ECC beside the matching clauses of five international standards. [How it works](https://siteq8.github.io/NCA-ECC-Crosswalk/about/).
+- **[SAMA CSF Assessment](https://siteq8.github.io/sama-csf-assessment/)**: Measure your maturity against the Saudi Central Bank’s framework and see where you fall short. [How it works](https://siteq8.github.io/sama-csf-assessment/about/en/).
 
-## The books
+</details>
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/assets/books-en.webp" width="380" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<details>
+<summary><b>Phishing and look-alike domains</b></summary>
 
-**[Cybersecurity in the Gulf](https://cyberingulf.3li.info/)** is an English textbook in 23 chapters on the threats, the laws and the practice of the six Arabian Gulf states.
+- **[Asli](https://asli.3li.info/)**: A message from a bank or a ministry? Paste it and see whether it really came from them. [How it works](https://asli.3li.info/about/en/).
+- **[KWTCyberWatch](https://kwtcyberwatch.3li.info/)**: New domain names that imitate banks and government services in Kuwait. [How it works](https://kwtcyberwatch.3li.info/about/en/).
+- **[QACyberWatch](https://qacyberwatch.3li.info/)**: New domains that imitate Qatar’s banks and government services. [How it works](https://qacyberwatch.3li.info/about/en/).
+- **[Tawash](https://tawash.3li.info/)**: Type your domain and see which names like it are already registered. [How it works](https://tawash.3li.info/about/en/).
+- **[Phishing Detector](https://siteq8.github.io/domain-squatting/)**: Paste a list of domains and see which ones imitate your name, and by what trick. [How it works](https://siteq8.github.io/domain-squatting/about/).
+- **[KWTWatch](https://siteq8.github.io/KWTWatch/)**: What ransomware groups claim about their victims, with the Gulf first. [How it works](https://siteq8.github.io/KWTWatch/about/).
+- **[PhishBOT](https://github.com/SiteQ8/PhishBOT)**: Send it a link on Telegram and it answers with how suspicious it is, and why.
+- **[PhishHunter](https://github.com/SiteQ8/PhishHunter)**: Looks at a suspicious link from six sides and explains its score.
+- **[Phishing Monitor](https://siteq8.github.io/phishing/)**: Every new certificate and new domain that carries your company’s name. [How it works](https://siteq8.github.io/phishing/about/).
+- **[PhishWatch](https://siteq8.github.io/PhishWatch/)**: Follows the certificate logs and scores every name that looks like your brand. [How it works](https://siteq8.github.io/PhishWatch/about/).
 
-The Arabic reference is **[المرجع الخليجي الشامل في الأمن السيبراني](https://gulfcyber.3li.info/)**&lrm;, in 19 chapters for universities, government bodies and practitioners.
+</details>
 
-Each site shows the research behind the book, and which tool feeds which chapter: [in English](https://cyberingulf.3li.info/tools/) and [بالعربية](https://gulfcyber.3li.info/tools/)&lrm;.
+<details>
+<summary><b>Vulnerabilities and measurement</b></summary>
+
+- **[Gulf Cybersecurity Baseline](https://gbaseline.3li.info/)**: How the domains of the Gulf protect their mail and web sites, measured every week. Check your own too. [How it works](https://gbaseline.3li.info/about/en/).
+- **[Raed](https://cve.3li.info/)**: Every new vulnerability with a summary in Arabic within the hour. [How it works](https://cve.3li.info/about/en/).
+- **[ArabWatch](https://siteq8.github.io/ArabWatch/)**: Nine Arabic channels on one screen, with headlines, weather and exchange rates. [How it works](https://siteq8.github.io/ArabWatch/about/en/).
+- **[CVEDB API Dashboard](https://siteq8.github.io/cvedb-api-dashboard/)**: Devices in Kuwait exposed to the internet, and the vulnerabilities recorded on them. [How it works](https://siteq8.github.io/cvedb-api-dashboard/about/).
+- **[Marsad](https://siteq8.github.io/Marsad/)**: Which vulnerability to fix first, by when, and what is already late. [How it works](https://siteq8.github.io/Marsad/about/).
+
+</details>
+
+<details>
+<summary><b>Monitoring and incident response</b></summary>
+
+- **[Qassas](https://qassas.3li.info/)**: Learn digital forensics on a complete case. [How it works](https://qassas.3li.info/about/en/).
+- **[Field Manual](https://siteq8.github.io/field-manual/)**: The command you need in the middle of the job, and it works offline. [How it works](https://siteq8.github.io/field-manual/about/).
+- **[LLM-DFIR](https://siteq8.github.io/LLM-DFIR/)**: What AI tools leave on a machine, their chats, keys and logs, gathered into one case. [How it works](https://siteq8.github.io/LLM-DFIR/about/).
+- **[M365-Defender-Hunting](https://github.com/SiteQ8/M365-Defender-Hunting)**: Ready queries for finding an attacker in Defender and Sentinel.
+- **[M365-Defender-Kuwait-Hunting](https://github.com/SiteQ8/M365-Defender-Kuwait-Hunting)**: Ready queries for fraud aimed at Kuwait, from fake bank messages to exposed Civil IDs.
+- **[M365-PCI-Kuwait-Scanner](https://github.com/SiteQ8/M365-PCI-Kuwait-Scanner)**: Finds card numbers and Kuwaiti IBANs forgotten inside files.
+- **[m365-pci-pan-hunt](https://github.com/SiteQ8/m365-pci-pan-hunt)**: Did a card number pass through a subject line or a file name? Queries that catch it.
+- **[NetHawk](https://siteq8.github.io/NetHawk/)**: Give it a packet capture and it tells you the attack in order. [How it works](https://siteq8.github.io/NetHawk/about/).
+- **[Playbooks](https://github.com/SiteQ8/SiteQ8/tree/main/playbooks)**: The first hours of five incidents, step by step, from ransomware to a compromised cloud account.
+- **[SecOpsDash](https://siteq8.github.io/secopsdash/)**: The shift’s screen, from the worst alert to the handover note. [How it works](https://siteq8.github.io/secopsdash/about/).
+- **[SecureOps Compass](https://github.com/SiteQ8/secureops-compass)**: Twenty-six questions that end with what to fix first.
+- **[Sentinel Studio](https://siteq8.github.io/sentinel-studio/)**: Record the findings of an assessment with their evidence, then print the report. [How it works](https://siteq8.github.io/sentinel-studio/about/).
+- **[ShadowPulse](https://siteq8.github.io/ShadowPulse/)**: The first look at a Linux machine after a break-in. What disappears first is saved first. [How it works](https://siteq8.github.io/ShadowPulse/about/).
+- **[SOC Tools](https://siteq8.github.io/soc-tools/)**: Tools for a security operations centre by job, each with its licence. [How it works](https://siteq8.github.io/soc-tools/about/).
+
+</details>
+
+<details>
+<summary><b>Industrial systems</b></summary>
+
+- **[Dir'](https://dir.3li.info/)**: Practise stopping an attack on a desalination plant. [How it works](https://dir.3li.info/about/en/).
+- **[Mirqab](https://mirqab.3li.info/)**: Choose the defences of a gas plant and see whether the attacker gets through. [How it works](https://mirqab.3li.info/about/en/).
+- **[0xPlant](https://0xplant.3li.info/)**: A whole water plant on your laptop, to attack and to defend. [How it works](https://0xplant.3li.info/about/en/).
+- **[ICS/IoT/OT Hardening Framework](https://siteq8.github.io/ics-iot-ot-hardening/gui/)**: Score your plant against IEC 62443 and take away the firewall rules for its zones. [How it works](https://siteq8.github.io/ics-iot-ot-hardening/gui/about/).
+- **[ConduitShield](https://siteq8.github.io/ConduitShield/)**: What a plant’s security console could look like, as a model you can use. [How it works](https://siteq8.github.io/ConduitShield/about/).
+- **[FalconOT](https://siteq8.github.io/FalconOT/)**: The plant’s devices by Purdue level, and the weakness of each. [How it works](https://siteq8.github.io/FalconOT/about/).
+- **[ics-iot-ot-framework](https://github.com/SiteQ8/ics-iot-ot-framework)**: Controls for hardening a SCADA server, ready to copy into your plant’s own standard.
+- **[OpenICS-Atlas](https://siteq8.github.io/OpenICS-Atlas/)**: Eight protocols that run plants, and the protection each one lacks. [How it works](https://siteq8.github.io/OpenICS-Atlas/about/).
+- **[OTAUD](https://siteq8.github.io/OTAUD/gui/)**: What a controller gives away to anyone who asks it over the network. [How it works](https://siteq8.github.io/OTAUD/gui/about/).
+- **[Smart Mubarakiya](https://mubarakiya.3li.info/)**: Kuwait’s old souq on a map, with emergency drills.
+
+</details>
+
+<details>
+<summary><b>Architecture and management</b></summary>
+
+- **[Bunyan](https://bunyan.3li.info/)**: Architecture patterns, and an advisor that suggests the ones your system needs. [How it works](https://bunyan.3li.info/about/).
+- **[CISO Dashboard](https://github.com/SiteQ8/CISO-Dashboard)**: Risks, incidents and vendors on one page, with your own figures.
+- **[CISO Executive Dashboard](https://github.com/SiteQ8/ciso-executive-dashboard)**: Measures to show management, and how to work out each one.
+- **[CyberStrategy Workbench](https://siteq8.github.io/cyberstrategy-workbench/)**: From your first 90 days in the job to the brief for the board. [How it works](https://siteq8.github.io/cyberstrategy-workbench/about/).
+- **[Diwan](https://siteq8.github.io/Diwan/)**: A small security team’s registers on one page, from risks to policies. [How it works](https://siteq8.github.io/Diwan/about/).
+- **[Hisn](https://siteq8.github.io/Hisn/)**: Write your system in a few lines. It draws it and points at what you forgot to protect. [How it works](https://siteq8.github.io/Hisn/about/).
+- **[Mimar](https://siteq8.github.io/Mimar/)**: Draw your system from text, and see where it is weak and what fixes it. [How it works](https://siteq8.github.io/Mimar/about/).
+- **[Naqsha](https://siteq8.github.io/Naqsha/)**: Diagrams you write instead of draw. [How it works](https://siteq8.github.io/Naqsha/about/).
+- **[Secure Architecture Blueprints](https://github.com/SiteQ8/secure-architecture-blueprints)**: Start your design from a bank, a plant or a payment platform drawn with its controls.
+- **[SecureArch](https://siteq8.github.io/SecureArch/)**: Put your components on the board and see the threats they face. [How it works](https://siteq8.github.io/SecureArch/about/).
+- **[Security Architecture Motion Lab](https://siteq8.github.io/security-architecture-motion-lab/)**: Watch an attack reach each boundary, and what stops it. [How it works](https://siteq8.github.io/security-architecture-motion-lab/about/).
+- **[Security Leadership Control Panel](https://siteq8.github.io/security-leadership-panel/)**: What is done, what is late and what needs a decision today. [How it works](https://siteq8.github.io/security-leadership-panel/about/).
+
+</details>
+
+<details>
+<summary><b>Networks and servers</b></summary>
+
+- **[Shabakah](https://shabakah.3li.info/)**: Learn network security by hand, in a lab on your own machine. [How it works](https://shabakah.3li.info/about/).
+- **[Soor](https://soor.3li.info/)**: Which devices are on your home network, and which of them are open to the internet? [How it works](https://soor.3li.info/about/en/).
+- **[HardHat](https://siteq8.github.io/HardHat/)**: Check a Red Hat server against the CIS Benchmark, and close the findings you choose. [How it works](https://siteq8.github.io/HardHat/about/).
+- **[HardNix](https://siteq8.github.io/hardnix/)**: A score out of 100 for a Linux server, with the reason for every point. [How it works](https://siteq8.github.io/hardnix/about/).
+- **[KWT5H13LD](https://github.com/SiteQ8/KWT5h13ld)**: Checks a Linux server, its network and its cloud accounts, and changes nothing.
+- **[LANEye](https://siteq8.github.io/LANEye/)**: A message when a new device joins your network.
+- **[NetMap](https://siteq8.github.io/NetMap/)**: A register of your devices and who holds each one. [How it works](https://siteq8.github.io/NetMap/about/).
+- **[PowerShield](https://siteq8.github.io/PowerShield/)**: Reads the settings of a Windows server, says what each should be and changes the ones you choose. [How it works](https://siteq8.github.io/PowerShield/about/).
+- **[Python Network](https://github.com/SiteQ8/python_network)**: Two scripts for networking lessons.
+
+</details>
+
+<details>
+<summary><b>Applications and cloud</b></summary>
+
+- **[APIShield](https://siteq8.github.io/APIShield/)**: Test your API against the OWASP API top ten. [How it works](https://siteq8.github.io/APIShield/about/).
+- **[Ghirbal](https://siteq8.github.io/Ghirbal/)**: Paste a log or an email and it pulls out the addresses, links and hashes. [How it works](https://siteq8.github.io/Ghirbal/about/).
+- **[InfraCode](https://github.com/SiteQ8/InfraCode)**: Write your cloud setup in a file and find its mistakes before anything is created.
+- **[LeakHound](https://github.3li.info/leakhound/)**: You deleted the key from the file. This finds it in the git history.
+- **[OpenShift Secure Architecture](https://github.com/SiteQ8/openshift)**: An OpenShift setup for card payments that opens only the connections a payment needs.
+- **[OWASP Top 10 Scanner](https://github.com/SiteQ8/owasp-top10-scanner)**: A quick check of your site for the best-known web flaws.
+- **[Raqib](https://siteq8.github.io/Raqib/)**: If one account in your cloud is stolen, how far does the thief get? [How it works](https://siteq8.github.io/Raqib/about/).
+- **[S7aba](https://github.com/SiteQ8/S7aba)**: See your cloud account the way an intruder would.
+- **[SecAudit](https://github.com/SiteQ8/SecAudit)**: A report on your site, one page for the manager and one for the engineer.
+- **[Secure API Service](https://github.com/SiteQ8/secure-api-service)**: A small API to learn from: where each control goes and the attack it stops.
+
+</details>
+
+<details>
+<summary><b>Encryption and certificates</b></summary>
+
+- **[Miftah](https://siteq8.github.io/miftah/)**: Which of your encryption a quantum computer would break, and what to replace it with. [How it works](https://siteq8.github.io/miftah/about/).
+- **[Tayyar](https://tayyar.3li.info/)**: Reads certificates as they are issued and tells you which ones imitate your name. [How it works](https://tayyar.3li.info/about/en/).
+- **[TLS Cert Expiry Radar](https://siteq8.github.io/tls-cert-expiry-radar/)**: Which of your certificates expires first, and how long it has. [How it works](https://siteq8.github.io/tls-cert-expiry-radar/about/).
+- **[TLSGuard](https://github.com/SiteQ8/TLSGuard)**: A grade for your server’s TLS, and what would raise it.
+
+</details>
+
+<details>
+<summary><b>Artificial intelligence</b></summary>
+
+- **[CloudMCP Arsenal](https://siteq8.github.io/CloudMCP-Arsenal/)**: What a stranger sees of your cloud, and the steps to close it. [How it works](https://siteq8.github.io/CloudMCP-Arsenal/about/).
+- **[KaliMCP](https://siteq8.github.io/KaliMCP/)**: Run Kali’s tools from a script or a language model. [How it works](https://siteq8.github.io/KaliMCP/about/).
+- **[MCP-CTF-Demo](https://siteq8.github.io/MCP-CTF-Demo/)**: Watch an AI agent test a target step by step, and what the defender sees. [How it works](https://siteq8.github.io/MCP-CTF-Demo/about/).
+
+</details>
+
+<details>
+<summary><b>Testing and reconnaissance</b></summary>
+
+- **[AlEnezi Tool](https://github.com/SiteQ8/alenezi-tool)**: One menu for the tools of a capture the flag.
+- **[Athar](https://siteq8.github.io/Athar/)**: Writes your tshark or Zeek command, and spots the connection that repeats like a clock. [How it works](https://siteq8.github.io/Athar/about/).
+- **[CyberArsenal](https://siteq8.github.io/CyberArsenal/)**: Need a tool for a job? Search by the job. [How it works](https://siteq8.github.io/CyberArsenal/about/).
+- **[CyberSec Toolkit](https://siteq8.github.io/cybersec-toolkit/)**: Twenty tools for a beginner, and what to try first in each. [How it works](https://siteq8.github.io/cybersec-toolkit/about/).
+- **[Kashif](https://siteq8.github.io/Kashif/)**: Check a text before you send it. There may be a key or a card number in it. [How it works](https://siteq8.github.io/Kashif/about/).
+- **[OSINT](https://siteq8.github.io/osint/)**: Practise following a suspicious domain from its certificate to its mailbox. [How it works](https://siteq8.github.io/osint/about/).
+- **[OSINT Tools](https://github.com/SiteQ8/OSINT-Tools)**: Sites to start from in open source research.
+- **[Password Cracking](https://github.com/SiteQ8/passwordcracking)**: The Hydra commands you need in a lab.
+- **[PublicEye](https://siteq8.github.io/PublicEye/)**: Look your organisation up and see what a stranger sees. [How it works](https://siteq8.github.io/PublicEye/about/).
+- **[Python Pentools](https://github.com/SiteQ8/pythonpentools)**: The first things to learn about a site before testing it.
+- **[SiteQ8 CyberToolkit](https://github.com/SiteQ8/SiteQ8-CyberToolkit)**: Quick checks for a domain, a server or a log, from one menu.
+- **[ThreatMapper Pro](https://github.com/SiteQ8/ThreatMapper)**: Which machine on the network to start with, and why.
+- **[VulnScan Framework](https://github.com/SiteQ8/vulnscan-framework)**: A web server checked from its ports to its sign-in page, with a fix for every finding.
+
+</details>
+
+<details>
+<summary><b>Learning and awareness</b></summary>
+
+- **[SC-100](https://siteq8.github.io/SC-100/)**: My notes for students of SC-100, and where they go wrong in the exam. [How it works](https://siteq8.github.io/SC-100/about/).
+- **[AZ-900](https://siteq8.github.io/AZ-900-Azure-Fundamentals/)**: Start with the cloud: notes, labs and a practice exam. [How it works](https://siteq8.github.io/AZ-900-Azure-Fundamentals/about/).
+- **[CTF Notes](https://siteq8.github.io/ctf-notes/)**: Commands for competitions and what each one does. [How it works](https://siteq8.github.io/ctf-notes/about/).
+- **[Digital inventory](https://siteq8.github.io/digital-inventory/)**: The family’s accounts and devices and who receives them, on a sheet to keep with the will. [How it works](https://siteq8.github.io/digital-inventory/about/en/).
+- **[KW-OS](https://siteq8.github.io/KW-OS/)**: What developers in Kuwait publish on GitHub. [How it works](https://siteq8.github.io/KW-OS/about/).
+- **[Manara](https://siteq8.github.io/Manara/)**: Twelve short lessons on protecting yourself, each with something to try. [How it works](https://siteq8.github.io/Manara/about/).
+- **[MGH-900](https://siteq8.github.io/mgh-900-github-foundations/)**: The materials of a one-day GitHub course. [How it works](https://siteq8.github.io/mgh-900-github-foundations/about/).
+- **[Scam Detective](https://siteq8.github.io/scam-game/)**: Scam or genuine? Test your eye. [How it works](https://siteq8.github.io/scam-game/about/en/).
+- **[Wa3i](https://siteq8.github.io/Wa3i/)**: How to protect your accounts, your money and your family, in plain Arabic. [How it works](https://siteq8.github.io/Wa3i/about/en/).
+- **[Zad](https://siteq8.github.io/Zad/)**: Say what you want to do or learn, and start from there. [How it works](https://siteq8.github.io/Zad/about/).
+
+</details>
+
+<details>
+<summary><b>Apps for everyone</b></summary>
+
+- **[Sunnati](https://sunnati.3li.info/)**: The Quran, prayer times and adhkar on your phone, without ads. [How it works](https://sunnati.3li.info/about/en/).
+- **[Daily Ayah](https://siteq8.github.io/daily-ayah/)**: One verse a day. [How it works](https://siteq8.github.io/daily-ayah/about/en/).
+- **[Dua Collection](https://siteq8.github.io/duaarepo/)**: Supplications from the Quran and Sunnah, each with its source. [How it works](https://siteq8.github.io/duaarepo/about/en/).
+- **[Hawqala](https://siteq8.github.io/Hawqala/)**: The meaning of “La hawla wa la quwwata illa billah” and when to say it, with a counter. [How it works](https://siteq8.github.io/Hawqala/about/en/).
+- **[eWorld Help](https://help.eworldq8.com/)**: A problem with your computer or phone? Fix it yourself. [How it works](https://help.eworldq8.com/about/).
+- **[MAI](https://siteq8.github.io/MAI/)**: Order drinking water from one app. A prototype. [How it works](https://siteq8.github.io/MAI/about/en/).
+- **[Nokhatha](https://nokhatha.3li.info/)**: Reminders for your home and car, set by the seasons of the Gulf. [How it works](https://nokhatha.3li.info/about/en/).
+- **[Spread the Passion](https://siteq8.github.io/sp/)**: Spread the Passion, its programs and how to volunteer. [How it works](https://siteq8.github.io/sp/about/).
+- **[Wain](https://siteq8.github.io/Wain/)**: A nursery or an activity for your child. A prototype. [How it works](https://siteq8.github.io/Wain/about/en/).
+
+</details>
+
+## My books
+
+<a href="https://cyberingulf.3li.info/"><img src="docs/assets/books-en.webp" width="320" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+
+**[Cybersecurity in the Gulf](https://cyberingulf.3li.info/)** is my English textbook for university courses.
+
+**[المرجع الخليجي الشامل في الأمن السيبراني](https://gulfcyber.3li.info/)**&lrm; is my Arabic reference for universities and government bodies.
+
+What these tools gather every week, the notification deadlines, the laws and the look-alike domains, goes into the next editions of both. [Which tool serves which chapter](https://cyberingulf.3li.info/tools/).
 
 <br clear="both">
 
-## Published research
+## About me
 
-- [Raising the cybersecurity readiness of government bodies in Kuwait by applying the CIS Controls](https://www.researchgate.net/publication/384449388). Research paper in Arabic, ResearchGate.
-- [CIS Controls v8.1.2 Worksheet, Arabic](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic). Center for Internet Security, June 2026.
+I am a senior security architect in Kuwait. I lead security architecture at one of the largest financial institutions in the country, and I chair cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf. I am a former board member of one of the largest information technology companies in Kuwait. My two master’s degrees are from Kuwait University, one in information technology and one in library and information science.
 
-## All the tools by subject
+Two papers I have published:
 
-<details>
-<summary><b>Laws and frameworks</b> (24)</summary>
+- [Raising the cybersecurity readiness of government bodies in Kuwait by applying the CIS Controls](https://www.researchgate.net/publication/384449388). In Arabic, on ResearchGate.
+- [CIS Controls v8.1.2 Worksheet in Arabic](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic). Published by the Center for Internet Security, June 2026.
 
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Sadu.svg" width="40" height="40" alt=""><br><a href="https://sadu.3li.info/"><b>Sadu</b></a> سدو<br>Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.</td><td width="33%" valign="top"><img src="docs/assets/marks/Najjab.svg" width="40" height="40" alt=""><br><a href="https://najjab.3li.info/"><b>Najjab</b></a> نجاب<br>Najjab is a guide to the first hours of a cyber incident in the Gulf. It tells you who to notify, by when, and what to do before and after.</td><td width="33%" valign="top"><img src="docs/assets/marks/Kuwait-NBCC.svg" width="40" height="40" alt=""><br><a href="https://knbcc.3li.info/"><b>Kuwait NBCC</b></a> أدوات الضوابط الوطنية الأساسية<br>A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Rawshan.svg" width="40" height="40" alt=""><br><a href="https://rawshan.3li.info/"><b>Rawshan</b></a> روشن<br>Rawshan is a working register for Saudi Arabia’s Essential Cybersecurity Controls. You assess each control and see what is left to do.</td><td width="33%" valign="top"><img src="docs/assets/marks/Senyar.svg" width="40" height="40" alt=""><br><a href="https://senyar.3li.info/"><b>Senyar</b></a> سنيار<br>Senyar is a working register for organisations that apply Qatar’s National Information Assurance Standard. It holds every control in Arabic and English.</td><td width="33%" valign="top"><img src="docs/assets/marks/Miyar.svg" width="40" height="40" alt=""><br><a href="https://miyar.3li.info/"><b>Miyar</b></a> معيار<br>Miyar is a set of checklists in Arabic and English. With them a security architect assesses one application or one vendor against the controls of the Central Bank of Kuwait, and ends with a cover page for the people who sign it off.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Markaz.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Markaz/"><b>Markaz</b></a> مركز<br>Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.</td><td width="33%" valign="top"><img src="docs/assets/marks/arabic-cis-controls-repo.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/arabic-cis-controls-repo"><b>Arabic CIS Controls</b></a><br>Arabic CIS Controls explains two of the controls and the three implementation groups in Arabic, with a glossary of 45 terms, for people who apply the controls in Arabic.</td><td width="33%" valign="top"><img src="docs/assets/marks/arabic-infosec-policies.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/arabic-infosec-policies/"><b>Arabic InfoSec Policies</b></a> سياسات أمن المعلومات بالعربية<br>Four complete information security policies in Arabic, with templates, guides and examples of how a bank, a hospital and a government body would adapt them.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/CBK-Compliance-Toolkit.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CBK-Compliance-Toolkit/"><b>CBK Compliance Toolkit</b></a><br>A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.</td><td width="33%" valign="top"><img src="docs/assets/marks/cbk-corf-toolkit.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cbk-corf-toolkit/"><b>CBK CORF Toolkit</b></a><br>Thirty questions, in Arabic and English, that give a bank or a finance company a first idea of where it stands on the central bank’s resilience framework before the full assessment begins.</td><td width="33%" valign="top"><img src="docs/assets/marks/CIS-Audit-Tool.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CIS-Audit-Tool/"><b>CIS Audit Tool</b></a><br>A browser checklist that takes an auditor through the 153 safeguards of the CIS Controls, one by one, and writes the result to a file.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/CIS-Benchmark-Compliance-Checker.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/"><b>CIS Benchmark Compliance Checker</b></a><br>A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark and writes a report.</td><td width="33%" valign="top"><img src="docs/assets/marks/cis-controls-platform.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cis-controls-platform/"><b>CIS Controls Platform</b></a><br>A reference in English and Arabic that says what each CIS Control asks for and sets free tools and practical advice beside it.</td><td width="33%" valign="top"><img src="docs/assets/marks/cis-controls-tool.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cis-controls-tool/"><b>CIS Controls Roadmap Tool</b></a><br>A browser tool for the leader of a security program. Mark how far each CIS Control has come, and what is left becomes a plan in phases with dates.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/cis-edu-tool.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cis-edu-tool/"><b>CIS Controls Education Tool</b></a><br>A page for students and for teams new to the CIS Controls. It gives the question each control answers, the group you belong to and where the controls meet NIST CSF and ISO/IEC 27001.</td><td width="33%" valign="top"><img src="docs/assets/marks/CIS-Kuwait-Assessment.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CIS-Kuwait-Assessment/"><b>CIS Kuwait Assessment</b></a><br>Short questions, in Arabic and English, that show a government entity in Kuwait where it stands on the 18 CIS Controls.</td><td width="33%" valign="top"><img src="docs/assets/marks/cisdash.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cisdash/"><b>CISDash</b></a><br>A dashboard for an organisation with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/CORF.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CORF/"><b>CORF Workbook</b></a><br>A workbook in which a bank assesses itself against the resilience framework of the Central Bank of Kuwait. It holds the text of each control and works out compliance and maturity from what you mark.</td><td width="33%" valign="top"><img src="docs/assets/marks/corf-compliance-tool.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/corf-compliance-tool"><b>CORF Compliance Tool</b></a><br>A tool for assessing several banks or finance companies against the resilience framework of the Central Bank of Kuwait. It keeps each assessment on its own, from the risk profile to the plan for its gaps, and prints the report.</td><td width="33%" valign="top"><img src="docs/assets/marks/CyberPolicy-KW.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CyberPolicy-KW/"><b>CyberPolicy-KW</b></a><br>A library of 30 information security documents in Arabic and English, for the people who write policy in Kuwaiti organisations.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/kuwait-financial-frameworks.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/kuwait-financial-frameworks"><b>Kuwait Financial &amp; Fintech Frameworks</b></a><br>A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published.</td><td width="33%" valign="top"><img src="docs/assets/marks/NCA-ECC-Crosswalk.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/NCA-ECC-Crosswalk/"><b>NCA ECC Crosswalk</b></a><br>A table that sets the Saudi Essential Cybersecurity Controls beside the matching references in five international frameworks, for anyone planning a gap analysis or an audit.</td><td width="33%" valign="top"><img src="docs/assets/marks/sama-csf-assessment.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/sama-csf-assessment/"><b>SAMA CSF Assessment</b></a><br>Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Phishing and look-alike domains</b> (11)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Asli.svg" width="40" height="40" alt=""><br><a href="https://asli.3li.info/"><b>Asli</b></a> أصلي<br>Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.</td><td width="33%" valign="top"><img src="docs/assets/marks/KWTCyberWatch.svg" width="40" height="40" alt=""><br><a href="https://kwtcyberwatch.3li.info/"><b>KWTCyberWatch</b></a><br>KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.</td><td width="33%" valign="top"><img src="docs/assets/marks/QACyberWatch.svg" width="40" height="40" alt=""><br><a href="https://qacyberwatch.3li.info/"><b>QACyberWatch</b></a><br>QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Tawash.svg" width="40" height="40" alt=""><br><a href="https://tawash.3li.info/"><b>Tawash</b></a> طواش<br>Tawash is a threat intelligence tool that searches for the registered domains that imitate one you name, for people in Kuwait who protect an organisation’s name and its customers.</td><td width="33%" valign="top"><img src="docs/assets/marks/domain-squatting.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/domain-squatting/"><b>Phishing Detector</b></a><br>Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how.</td><td width="33%" valign="top"><img src="docs/assets/marks/KWT5h13ld.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/KWT5h13ld"><b>KWT5H13LD</b></a><br>KWT5H13LD is a command-line tool that checks a Linux server, its network and its cloud accounts in 30 modules, and reports what needs a look without changing any setting.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/KWTWatch.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/KWTWatch/"><b>KWTWatch</b></a><br>KWTWatch is a page that reads what ransomware groups claim, puts the Gulf first and keeps a directory of groups with what public reports say about each one.</td><td width="33%" valign="top"><img src="docs/assets/marks/PhishBOT.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/PhishBOT"><b>PhishBOT</b></a><br>PhishBOT checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot.</td><td width="33%" valign="top"><img src="docs/assets/marks/PhishHunter.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/PhishHunter"><b>PhishHunter</b></a><br>PhishHunter is a Python program that looks at a suspicious link from six sides and gives each side a score with its reasons.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/phishing.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/phishing/"><b>Phishing Monitor</b></a><br>Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.</td><td width="33%" valign="top"><img src="docs/assets/marks/PhishWatch.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/PhishWatch/"><b>PhishWatch</b></a><br>PhishWatch follows the public certificate logs, keeps the names that carry a brand you watch and gives each one a risk score from 0 to 100.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Vulnerabilities and measurement</b> (5)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/gbaseline.svg" width="40" height="40" alt=""><br><a href="https://gbaseline.3li.info/"><b>Gulf Cybersecurity Baseline</b></a> خط الأساس الخليجي للأمن السيبراني<br>A weekly measurement of the security settings of domains in the Arabian Gulf states.</td><td width="33%" valign="top"><img src="docs/assets/marks/Raed.svg" width="40" height="40" alt=""><br><a href="https://cve.3li.info/"><b>Raed</b></a> رائد<br>Raed is an Arabic register of published vulnerabilities. It reads what the CVE Program publishes within the hour and writes a summary in Arabic for the people who manage vulnerabilities.</td><td width="33%" valign="top"><img src="docs/assets/marks/ArabWatch.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/ArabWatch/"><b>ArabWatch</b></a><br>A page for anyone who follows more than one Arabic channel at a time. It shows up to nine of them together from YouTube, with the latest news, the weather in Kuwait and exchange rates.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/cvedb-api-dashboard.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cvedb-api-dashboard/"><b>CVEDB API Dashboard</b></a><br>CVEDB API Dashboard shows a security team the devices in Kuwait that Shodan sees from the internet, with the known vulnerabilities recorded for each.</td><td width="33%" valign="top"><img src="docs/assets/marks/Marsad.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Marsad/"><b>Marsad</b></a> مرصد<br>Marsad is for the team that manages vulnerabilities in an organisation. It takes in scan results, ranks each finding by the asset it is on, gives it a date to be fixed by and shows what is late.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Monitoring and incident response</b> (13)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Qassas.svg" width="40" height="40" alt=""><br><a href="https://qassas.3li.info/"><b>Qassas</b></a> قصاص<br>Qassas is a course in digital forensics for students, new analysts and IT teams in Kuwait and the Gulf, with labs, a practice case and a toolkit.</td><td width="33%" valign="top"><img src="docs/assets/marks/field-manual.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/field-manual/"><b>Field Manual</b></a><br>Field Manual is a command reference for blue and red teams, in the browser and in the terminal, and it works without a connection.</td><td width="33%" valign="top"><img src="docs/assets/marks/LLM-DFIR.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/LLM-DFIR/"><b>LLM-DFIR</b></a><br>LLM-DFIR is for the digital investigator. It finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/M365-Defender-Hunting.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/M365-Defender-Hunting"><b>M365-Defender-Hunting</b></a><br>Fifty-six queries in KQL with which an analyst looks for the trace of an attack in Microsoft Defender and Microsoft Sentinel, from ATMs and mail to sign-ins and shared files.</td><td width="33%" valign="top"><img src="docs/assets/marks/M365-Defender-Kuwait-Hunting.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/M365-Defender-Kuwait-Hunting"><b>M365-Defender-Kuwait-Hunting</b></a><br>Fifty queries in KQL that search Microsoft Defender and Microsoft Sentinel for fraud aimed at Kuwait, from a message in the name of a ministry or a bank to a Civil ID in the wrong place.</td><td width="33%" valign="top"><img src="docs/assets/marks/M365-PCI-Kuwait-Scanner.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/M365-PCI-Kuwait-Scanner"><b>M365-PCI-Kuwait-Scanner</b></a><br>A detector in Python that searches the text of files for card numbers, the magnetic stripe, the code on the back and the Kuwaiti IBAN, and hides the digits in its results. The connection to Microsoft 365 is left to whoever uses it.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/m365-pci-pan-hunt.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/m365-pci-pan-hunt"><b>m365-pci-pan-hunt</b></a><br>Queries in KQL that look for card numbers in the logs of Microsoft Defender: in a subject line, a file name, a link or a command line. A number passes through these places and nobody counts them as card data.</td><td width="33%" valign="top"><img src="docs/assets/marks/NetHawk.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/NetHawk/"><b>NetHawk</b></a><br>NetHawk is a tool for security analysts. It reads a packet capture and rebuilds the attack in it: which host started it, what it did, and when.</td><td width="33%" valign="top"><img src="docs/assets/marks/secopsdash.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/secopsdash/"><b>SecOpsDash</b></a><br>SecOpsDash is a screen for a shift in a security operations center. It has the alerts in order of severity, what to check first in each one, and a note to hand over to the next shift.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/secureops-compass.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/secureops-compass"><b>SecureOps Compass</b></a><br>SecureOps Compass scores how an organisation is protected from 26 answers about its network, identity, privileged access, Unix servers, software delivery and governance, and says what to fix first.</td><td width="33%" valign="top"><img src="docs/assets/marks/sentinel-studio.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/sentinel-studio/"><b>Sentinel Studio</b></a><br>Sentinel Studio is a register in the browser for whoever carries out a security assessment. Each finding goes in with its evidence and its owner, and the report prints from the same page.</td><td width="33%" valign="top"><img src="docs/assets/marks/ShadowPulse.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/ShadowPulse/"><b>ShadowPulse</b></a><br>ShadowPulse is one Bash script for the first look at a Linux machine after an incident. It saves what disappears first, looks for traces of an intruder, and writes a report with a hash for every file it kept.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/soc-tools.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/soc-tools/"><b>SOC Tools</b></a><br>SOC Tools is a list of 48 tools for a security operations team, sorted by the job they do, each with its licence and links to its code or its website.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Industrial systems</b> (10)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Dir.svg" width="40" height="40" alt=""><br><a href="https://dir.3li.info/"><b>Dir'</b></a> درع<br>Dir' is a cyber range for a fictional desalination plant in Saudi Arabia, where people who protect industrial control systems practise stopping attacks without touching a real plant.</td><td width="33%" valign="top"><img src="docs/assets/marks/Mirqab.svg" width="40" height="40" alt=""><br><a href="https://mirqab.3li.info/"><b>Mirqab</b></a> مرقاب<br>Mirqab is a cyber range for a fictional liquefied natural gas plant in Qatar. The trainee picks the defences, then sees whether they stop the attack before it reaches the gas.</td><td width="33%" valign="top"><img src="docs/assets/marks/0xPlant.svg" width="40" height="40" alt=""><br><a href="https://0xplant.3li.info/"><b>0xPlant</b></a><br>A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/ics-iot-ot-hardening.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/ics-iot-ot-hardening/gui/"><b>ICS/IoT/OT Hardening Framework</b></a><br>A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.</td><td width="33%" valign="top"><img src="docs/assets/marks/ConduitShield.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/ConduitShield/"><b>ConduitShield</b></a><br>ConduitShield is a model of a console that watches the security of an invented plant, built on the zones and conduits of IEC 62443. It is for those who study industrial security or write the requirements for such a console.</td><td width="33%" valign="top"><img src="docs/assets/marks/FalconOT.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/FalconOT/"><b>FalconOT</b></a><br>A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/ics-iot-ot-framework.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/ics-iot-ot-framework"><b>ics-iot-ot-framework</b></a><br>Twenty controls, a checklist of 64 lines and a step-by-step guide for a SCADA server, written so that the people who secure a plant can copy them into its own standard. Two small Python tools help to fill the checklist.</td><td width="33%" valign="top"><img src="docs/assets/marks/OpenICS-Atlas.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/OpenICS-Atlas/"><b>OpenICS-Atlas</b></a><br>An atlas of eight protocols that run water, power, factories and buildings. It shows the people who protect them what each protocol lacks and how to make up for it.</td><td width="33%" valign="top"><img src="docs/assets/marks/OTAUD.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/OTAUD/gui/"><b>OTAUD</b></a><br>A command-line tool that checks one device of a plant from the network. It shows which industrial services answer, which old ones are still on and what to do about each, for people who secure a plant and may test it.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Smart-Mubarakiya.svg" width="40" height="40" alt=""><br><a href="https://mubarakiya.3li.info/"><b>Smart Mubarakiya</b></a> المباركية<br>A personal vision of a safer Souq Al-Mubarakiya, with a map of its 67 places and emergency drills to play through.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Architecture and strategy</b> (12)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Bunyan.svg" width="40" height="40" alt=""><br><a href="https://bunyan.3li.info/"><b>Bunyan</b></a> بنيان<br>Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture, for people who design systems, review them or are learning to.</td><td width="33%" valign="top"><img src="docs/assets/marks/CISO-Dashboard.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/CISO-Dashboard"><b>CISO Dashboard</b></a><br>CISO Dashboard is a first dashboard for the person who answers for security, with the risks, incidents, vulnerabilities and vendors on one page and a small API that feeds it your own figures.</td><td width="33%" valign="top"><img src="docs/assets/marks/ciso-executive-dashboard.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/ciso-executive-dashboard"><b>CISO Executive Dashboard</b></a><br>CISO Executive Dashboard is a list of 32 security measures for senior management, in eight sections, with how each one is worked out and where its figures come from.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/cyberstrategy-workbench.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cyberstrategy-workbench/"><b>CyberStrategy Workbench</b></a><br>Five worksheets for the person who leads security in an organisation, from the first 90 days to the brief that goes to the board.</td><td width="33%" valign="top"><img src="docs/assets/marks/Hisn.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Hisn/"><b>Hisn</b></a> حصن<br>Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their walls and the data between them, then lists every place that names no control.</td><td width="33%" valign="top"><img src="docs/assets/marks/InfraCode.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/InfraCode"><b>InfraCode</b></a><br>InfraCode reads a description of infrastructure from a file, checks it, shows what would change and finds the security mistakes in it. It creates nothing in a cloud, so it is a safe place to learn, to teach, or to try a design.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Mimar.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Mimar/"><b>Mimar</b></a> معمار<br>Mimar is for people who design systems or review designs. You write the zones, the components and the data that moves between them, and it draws the system and shows where the design is weak and what fixes it.</td><td width="33%" valign="top"><img src="docs/assets/marks/Naqsha.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Naqsha/"><b>Naqsha</b></a> نقشة<br>Naqsha is for engineers who want a diagram that changes with the system. You write the parts and the arrows between them in a few lines, and it draws them as a diagram you can search and trace.</td><td width="33%" valign="top"><img src="docs/assets/marks/secure-architecture-blueprints.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/secure-architecture-blueprints"><b>Secure Architecture Blueprints</b></a><br>Four reference architectures to start a design from: a bank, an industrial site, a cloud service and a payment platform. Each has its zones, its flows, the place of every control and what the drawing leaves out.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/SecureArch.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/SecureArch/"><b>SecureArch</b></a><br>SecureArch is a drawing board in the browser for anyone planning a system. Place the components in their zones and connect them, and it lists the threats they face and writes a risk report.</td><td width="33%" valign="top"><img src="docs/assets/marks/security-architecture-motion-lab.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/security-architecture-motion-lab/"><b>Security Architecture Motion Lab</b></a><br>Eleven animated scenes for anyone who explains security architecture or is learning it. They show what a request or an attack meets at a trust boundary. Five blueprints and a list for reviewing a design come with them.</td><td width="33%" valign="top"><img src="docs/assets/marks/security-leadership-panel.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/security-leadership-panel/"><b>Security Leadership Control Panel</b></a><br>A panel for heads of security. It sets what has been done beside what was aimed for, and starts with what needs a decision.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Networks and systems</b> (10)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Shabakah.svg" width="40" height="40" alt=""><br><a href="https://shabakah.3li.info/"><b>Shabakah</b></a> شبكة<br>Shabakah is a practice lab for students of network security. It runs on their own machine, they enter it over SSH, and a guide takes them through the lessons and checks their answers.</td><td width="33%" valign="top"><img src="docs/assets/marks/Soor.svg" width="40" height="40" alt=""><br><a href="https://soor.3li.info/"><b>Soor</b></a> سور<br>An app that scans a home network. It finds the devices, reads their open ports, shows what is exposed to the internet and explains each fix in Arabic and English.</td><td width="33%" valign="top"><img src="docs/assets/marks/hardnix.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/hardnix/"><b>HardNix</b></a><br>HardNix is a Bash script that reads the settings of a Linux host, holds them against 107 checks and gives the host a score out of 100. It changes nothing on the host.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/LANEye.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/LANEye/"><b>LANEye</b></a><br>LANEye watches one subnet. It lists the hosts that answer, keeps what it has seen in a local database, and sends a message when a new one appears or a known one stops answering.</td><td width="33%" valign="top"><img src="docs/assets/marks/NetMap.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/NetMap/"><b>NetMap</b></a><br>NetMap is an IT asset register that runs in the browser and keeps its data there. It records devices, the software and accounts on them, their networks, and who has each one.</td><td width="33%" valign="top"><img src="docs/assets/marks/nmap.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/nmap"><b>The nmap index</b></a><br>An index of the tools in this account that run nmap, with what each one asks it for and the command that starts it.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/powershell.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/powershell"><b>PowerShell Scripts</b></a><br>PowerShell Scripts is a page that points to three scripts for Windows, and holds no code.</td><td width="33%" valign="top"><img src="docs/assets/marks/PowerShield.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/PowerShield/"><b>PowerShield</b></a><br>PowerShield is for administrators. It reads 126 settings of a Windows server, says what each should be and, when asked, changes 48 of them.</td><td width="33%" valign="top"><img src="docs/assets/marks/python_network.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/python_network"><b>Python Network</b></a><br>Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/SecAudit.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/SecAudit"><b>SecAudit</b></a><br>SecAudit is a Python tool that assesses one web site and writes two reports about it, a page for the manager who decides and a page for the engineer who fixes.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Applications, cloud and APIs</b> (10)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/APIShield.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/APIShield/"><b>APIShield</b></a><br>APIShield is a single Python file that tests an API against the ten categories OWASP published in 2023. It is for those who build interfaces and those who review them.</td><td width="33%" valign="top"><img src="docs/assets/marks/Ghirbal.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Ghirbal/"><b>Ghirbal</b></a> غربال<br>Ghirbal is for analysts. Paste a log, a report or a suspicious email and it picks out the indicators of compromise, sorted by type and written so that nobody can click them.</td><td width="33%" valign="top"><img src="docs/assets/marks/HardHat.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/HardHat/"><b>HardHat</b></a><br>HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/LeakHound.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/LeakHound"><b>LeakHound</b></a><br>LeakHound is a Python tool that looks for keys and passwords left behind in code and in its git history. It points to the file and the line, and hides most of the secret in its report.</td><td width="33%" valign="top"><img src="docs/assets/marks/Manara.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Manara/"><b>Manara</b></a> منارة<br>Manara is twelve short security lessons for people who are starting out. Each one explains an idea, gives you something to try in the browser and ends with the habit that protects you.</td><td width="33%" valign="top"><img src="docs/assets/marks/openshift.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/openshift"><b>OpenShift Secure Architecture</b></a><br>Manifests for an OpenShift cluster that takes card payments. They follow one payment from the browser to the card processor, open the connections it needs and keep the rest closed.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/owasp-top10-scanner.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/owasp-top10-scanner"><b>OWASP Top 10 Scanner</b></a><br>OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.</td><td width="33%" valign="top"><img src="docs/assets/marks/Raqib.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Raqib/"><b>Raqib</b></a> راقب<br>Raqib is for the team that runs the cloud in an organisation. It reads the permissions in AWS, Azure, GCP or Kubernetes, changes nothing, and shows how far an attacker would get with one stolen account.</td><td width="33%" valign="top"><img src="docs/assets/marks/S7aba.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/S7aba"><b>S7aba</b></a> سحابة<br>S7aba looks at a cloud account the way someone who broke into it would. It is for testing an account you own, or one you have written permission to test.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/secure-api-service.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/secure-api-service"><b>Secure API Service</b></a><br>A small API whose security can be read from top to bottom, with signing in, tokens, roles and limits, and a test that attacks each control.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Encryption and certificates</b> (4)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/miftah.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/miftah/"><b>Miftah</b></a> مفتاح<br>Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.</td><td width="33%" valign="top"><img src="docs/assets/marks/Tayyar.svg" width="40" height="40" alt=""><br><a href="https://tayyar.3li.info/"><b>Tayyar</b></a> تيار<br>Tayyar runs on your own machine, reads the public Certificate Transparency logs and shows a security team each new domain that imitates its brands.</td><td width="33%" valign="top"><img src="docs/assets/marks/tls-cert-expiry-radar.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/tls-cert-expiry-radar/"><b>TLS Cert Expiry Radar</b></a><br>TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/TLSGuard.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/TLSGuard"><b>TLSGuard</b></a><br>TLSGuard connects to a server, looks at how its TLS is set, and grades it from A+ to F with the reasons and what to change.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Security of AI</b> (4)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/CloudMCP-Arsenal.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CloudMCP-Arsenal/"><b>CloudMCP Arsenal</b></a><br>CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open.</td><td width="33%" valign="top"><img src="docs/assets/marks/Diwan.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Diwan/"><b>Diwan</b></a> ديوان<br>Diwan keeps the registers of a small security team in one page, from risks and assets to incidents, vendors and actions, with drafts of eight policies and a report for leadership.</td><td width="33%" valign="top"><img src="docs/assets/marks/KaliMCP.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/KaliMCP/"><b>KaliMCP</b></a><br>KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/MCP-CTF-Demo.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/MCP-CTF-Demo/"><b>MCP-CTF-Demo</b></a><br>MCP-CTF-Demo is a small server with six security checks that a language model can call by name. Its page shows one run of them, with what the agent asks and what the defender sees.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Testing and reconnaissance</b> (14)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/alenezi-tool.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/alenezi-tool"><b>AlEnezi Tool</b></a><br>AlEnezi Tool is one Bash menu for capture the flag competitions. It asks for a file, a text or a target, writes the command, runs it and keeps a log.</td><td width="33%" valign="top"><img src="docs/assets/marks/Athar.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Athar/"><b>Athar</b></a> أثر<br>Athar is a workbench for network forensics. It writes the command for tshark, Zeek or nfdump, builds the capture filter and shows which connections repeat as regularly as a machine would, all in the browser and without the internet.</td><td width="33%" valign="top"><img src="docs/assets/marks/CyberArsenal.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/CyberArsenal/"><b>CyberArsenal</b></a><br>CyberArsenal is an index of security tools sorted by what they are for, with one line on what each tool does and links to its site and its code.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/cybersec-toolkit.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/cybersec-toolkit/"><b>CyberSec Toolkit</b></a><br>CyberSec Toolkit is a guide to twenty security tools for people who are starting out, with what each one is for, what to try first and how to start it safely.</td><td width="33%" valign="top"><img src="docs/assets/marks/InfoSecPython.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/InfoSecPython"><b>InfoSecPython</b></a><br>InfoSecPython is a page that points to the security tools written in Python, and holds no code.</td><td width="33%" valign="top"><img src="docs/assets/marks/Kashif.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Kashif/"><b>Kashif</b></a> كاشف<br>Kashif is a page where you paste code, a log or a chat before you send it. It points to every key, password and card number it recognises and says what to do about each, and the scan stays in your browser.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/osint.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/osint/"><b>OSINT</b></a><br>OSINT is a practice console where you follow a suspicious name through its certificate, registration, address and mailbox, and see which public source gives each answer.</td><td width="33%" valign="top"><img src="docs/assets/marks/OSINT-Tools.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/OSINT-Tools"><b>OSINT Tools</b></a><br>OSINT Tools is a list of twelve sites for people who begin in open source intelligence or enter its competitions, some to learn from and some to look things up in.</td><td width="33%" valign="top"><img src="docs/assets/marks/passwordcracking.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/passwordcracking"><b>Password Cracking</b></a><br>Password Cracking is a page of notes on Hydra, a program that tries passwords one after another on a login. It holds 13 commands for ten kinds of service.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/PublicEye.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/PublicEye/"><b>PublicEye</b></a><br>PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organisation the way a stranger does.</td><td width="33%" valign="top"><img src="docs/assets/marks/pythonpentools.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/pythonpentools"><b>Python Pentools</b></a><br>Python Pentools is a small set of scripts for the first step of a test, finding out what a site shows to anyone who asks: its address, its subdomains and its response headers.</td><td width="33%" valign="top"><img src="docs/assets/marks/SiteQ8-CyberToolkit.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/SiteQ8-CyberToolkit"><b>SiteQ8 CyberToolkit</b></a><br>SiteQ8 CyberToolkit is eleven command-line checks for a domain, a server or a log, each a Bash script of its own behind one menu.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/ThreatMapper.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/ThreatMapper"><b>ThreatMapper Pro</b></a><br>ThreatMapper Pro is a Python tool that runs nmap on your network, puts the hosts in order of risk, and says where the points of each host came from.</td><td width="33%" valign="top"><img src="docs/assets/marks/vulnscan-framework.svg" width="40" height="40" alt=""><br><a href="https://github.com/SiteQ8/vulnscan-framework"><b>VulnScan Framework</b></a><br>VulnScan Framework is a Python scanner that goes through one web server in stages, from the open ports to the pages and the sign-in. Its report gives each finding, its level and how to fix it.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Learning and awareness</b> (11)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/SC-100.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/SC-100/"><b>SC-100</b></a><br>A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.</td><td width="33%" valign="top"><img src="docs/assets/marks/AZ-900-Azure-Fundamentals.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/AZ-900-Azure-Fundamentals/"><b>AZ-900</b></a><br>A study site for the AZ-900 exam in English and Arabic, with notes on its three domains, seven labs and a practice quiz of 60 questions, for anyone starting with the cloud.</td><td width="33%" valign="top"><img src="docs/assets/marks/ctf-notes.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/ctf-notes/"><b>CTF Notes</b></a><br>CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Cybersecurity-in-the-Gulf.svg" width="40" height="40" alt=""><br><a href="https://cyberingulf.3li.info/"><b>Cybersecurity in the Gulf</b></a><br>The companion of the English textbook: course map, exercises and errata.</td><td width="33%" valign="top"><img src="docs/assets/marks/digital-inventory.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/digital-inventory/"><b>Digital inventory</b></a> الجرد الرقمي<br>A tool for a family to list its accounts and devices, who receives each one and where the way in is kept. It prints a sheet to keep with the will and a guide for the first days.</td><td width="33%" valign="top"><img src="docs/assets/marks/GulfCyber.svg" width="40" height="40" alt=""><br><a href="https://gulfcyber.3li.info/"><b>The Arabic reference book</b></a> المرجع الخليجي الشامل في الأمن السيبراني<br>The labs, checklists and website of the Arabic reference book.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/KW-OS.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/KW-OS/"><b>KW-OS</b></a><br>A directory of the projects that developers in Kuwait have published on GitHub, for anyone who wants to learn from them or see who works on what.</td><td width="33%" valign="top"><img src="docs/assets/marks/mgh-900-github-foundations.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/mgh-900-github-foundations/"><b>MGH-900</b></a><br>The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.</td><td width="33%" valign="top"><img src="docs/assets/marks/scam-game.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/scam-game/"><b>Scam Detective</b></a> محقق الاحتيال<br>Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Wa3i.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Wa3i/"><b>Wa3i</b></a> وعي<br>An awareness site in Arabic for people who do not work in technology. It has short guides that protect accounts, money and family, a quiz on scam messages, and materials for October.</td><td width="33%" valign="top"><img src="docs/assets/marks/Zad.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Zad/"><b>Zad</b></a> زاد<br>Zad is an index of cybersecurity tools and places to learn, arranged by what you came to do, for people starting out and for those after one particular tool.</td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Apps for everyone</b> (9)</summary>
-
-<table>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Quran_Sunna.svg" width="40" height="40" alt=""><br><a href="https://sunnati.3li.info/"><b>Sunnati</b></a> سنتي<br>Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit.</td><td width="33%" valign="top"><img src="docs/assets/marks/daily-ayah.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/daily-ayah/"><b>Daily Ayah</b></a> آية اليوم<br>Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read.</td><td width="33%" valign="top"><img src="docs/assets/marks/duaarepo.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/duaarepo/"><b>Dua Collection</b></a> مجموعة الأدعية<br>Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Hawqala.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Hawqala/"><b>Hawqala</b></a> الحوقلة<br>Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it.</td><td width="33%" valign="top"><img src="docs/assets/marks/help-eworldq8.svg" width="40" height="40" alt=""><br><a href="https://help.eworldq8.com/"><b>eWorld Help</b></a><br>A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause.</td><td width="33%" valign="top"><img src="docs/assets/marks/MAI.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/MAI/"><b>MAI</b></a> ماي<br>A prototype, in Arabic and English, of an app that brings the water delivery companies of Kuwait together. You choose a company and a product, then follow the order.</td></tr>
-<tr><td width="33%" valign="top"><img src="docs/assets/marks/Nokhatha.svg" width="40" height="40" alt=""><br><a href="https://nokhatha.3li.info/"><b>Nokhatha</b></a> نوخذة<br>Nokhatha reminds you to look after your home and car and to renew subscriptions and documents, on dates set by the seasons of the Arabian Gulf.</td><td width="33%" valign="top"><img src="docs/assets/marks/sp.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/sp/"><b>Spread the Passion</b></a> سبرد ذا باشن<br>A page in Arabic and English about Spread the Passion, a Kuwaiti not-for-profit, with its programs, the institutions it has worked with and a direct way to volunteer.</td><td width="33%" valign="top"><img src="docs/assets/marks/Wain.svg" width="40" height="40" alt=""><br><a href="https://siteq8.github.io/Wain/"><b>Wain</b></a> وين<br>Wain is a demo of an app where parents in Kuwait look for a nursery, a summer club, an activity or a babysitter and book it, with an admin panel that approves or rejects the requests.</td></tr>
-</table>
-
-</details>
-
-## Playbooks
-
-Guides for the first hours of an incident, with detection queries for Microsoft Sentinel and Splunk and the response phases of NIST SP 800-61.
-
-- [Ransomware](playbooks/incident-response/IR-001-ransomware.md)
-- [Business email compromise](playbooks/incident-response/IR-002-bec.md)
-- [Lateral movement](playbooks/threat-hunting/TH-001-lateral-movement.md)
-- [Critical vulnerability](playbooks/vulnerability-management/VM-001-critical-vuln.md)
-- [Cloud identity compromise](playbooks/cloud-security/CS-001-azure-ad-compromise.md)
-
-Corrections are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
+[site@hotmail.com](mailto:site@hotmail.com) | [LinkedIn](https://www.linkedin.com/in/alenizi/) | [3li.info](https://3li.info)
 
 ---
 
-The tools are independent work by Ali AlEnezi and represent no other body. Tools that scan or test are for systems you own or have written permission to test.
+These tools are my own independent work and represent no other body. Use the ones that scan or test on systems you own, or have written permission to test.
 
-The list and both pages of [github.3li.info](https://github.3li.info/) come from `docs/assets/tools.json`: edit it and run `node scripts/build.mjs`. New repositories show on the site by themselves within the hour.
+To correct a tool or its description, see [CONTRIBUTING.md](CONTRIBUTING.md). The pages come from `docs/assets/tools.json` and `docs/assets/questions.json`: edit them and run `node scripts/build.mjs`.

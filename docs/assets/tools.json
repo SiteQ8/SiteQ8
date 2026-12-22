@@ -28,17 +28,17 @@
   },
   {
    "id": "arch",
-   "en": "Architecture and strategy",
-   "ar": "المعمارية والاستراتيجية"
+   "en": "Architecture and management",
+   "ar": "التصميم الأمني والإدارة"
   },
   {
    "id": "net",
-   "en": "Networks and systems",
-   "ar": "الشبكات والأنظمة"
+   "en": "Networks and servers",
+   "ar": "الشبكات والخوادم"
   },
   {
    "id": "app",
-   "en": "Applications, cloud and APIs",
+   "en": "Applications and cloud",
    "ar": "التطبيقات والسحابة"
   },
   {
@@ -48,8 +48,8 @@
   },
   {
    "id": "ai",
-   "en": "Security of AI",
-   "ar": "أمن الذكاء الاصطناعي"
+   "en": "Artificial intelligence",
+   "ar": "الذكاء الاصطناعي"
   },
   {
    "id": "test",
@@ -75,11 +75,15 @@
     "en": "Gulf Cybersecurity Baseline"
    },
    "what": {
-    "ar": "قياس أسبوعي لإعدادات الأمن في نطاقات دول الخليج العربي.",
-    "en": "A weekly measurement of the security settings of domains in the Arabian Gulf states."
+    "ar": "كيف تحمي نطاقات الخليج العربي بريدها ومواقعها، بقياس يتجدد كل أسبوع وفحص لنطاقك.",
+    "en": "How the domains of the Gulf protect their mail and web sites, measured every week. Check your own too."
    },
+   "more": "قياس أسبوعي لإعدادات الأمن في نطاقات دول الخليج العربي. A weekly measurement of the security settings of domains in the Arabian Gulf states.",
    "site": "https://gbaseline.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://gbaseline.3li.info/about/",
+    "en": "https://gbaseline.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "intel",
    "mark": true,
@@ -93,11 +97,15 @@
     "en": "Raed"
    },
    "what": {
-    "ar": "رائد سجل عربي للثغرات الأمنية المعلنة، يقرأ كل ما ينشره برنامج CVE خلال ساعة ويكتب خلاصته بالعربية لمن يدير الثغرات في مؤسسته.",
-    "en": "Raed is an Arabic register of published vulnerabilities. It reads what the CVE Program publishes within the hour and writes a summary in Arabic for the people who manage vulnerabilities."
+    "ar": "كل ثغرة جديدة وملخصها بالعربية خلال ساعة من نشرها.",
+    "en": "Every new vulnerability with a summary in Arabic within the hour."
    },
+   "more": "رائد سجل عربي للثغرات الأمنية المعلنة، يقرأ كل ما ينشره برنامج CVE خلال ساعة ويكتب خلاصته بالعربية لمن يدير الثغرات في مؤسسته. Raed is an Arabic register of published vulnerabilities. It reads what the CVE Program publishes within the hour and writes a summary in Arabic for the people who manage vulnerabilities.",
    "site": "https://cve.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://cve.3li.info/about/",
+    "en": "https://cve.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "intel",
    "mark": true,
@@ -111,11 +119,15 @@
     "en": "Sadu"
    },
    "what": {
-    "ar": "سدو سجل عمل بالعربية والإنجليزية لإطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي.",
-    "en": "Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait."
+    "ar": "قيم بنكك على إطار المرونة السيبرانية والتشغيلية، ضابطا ضابطا حتى التقرير.",
+    "en": "Assess your bank against the Central Bank of Kuwait’s resilience framework, control by control, through to the report."
    },
+   "more": "سدو سجل عمل بالعربية والإنجليزية لإطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي. Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.",
    "site": "https://sadu.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://sadu.3li.info/about/",
+    "en": "https://sadu.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -129,11 +141,15 @@
     "en": "Najjab"
    },
    "what": {
-    "ar": "نجاب دليل الساعات الأولى من الحادثة السيبرانية في الخليج العربي، تعرف منه من تبلغ ومتى وما الذي تفعله قبل ذلك وبعده.",
-    "en": "Najjab is a guide to the first hours of a cyber incident in the Gulf. It tells you who to notify, by when, and what to do before and after."
+    "ar": "وقع اختراق؟ هنا من تبلغ وكم بقي من المهلة، في دول الخليج العربي الست.",
+    "en": "There has been a breach. Who to notify in the six Gulf states, and how long you have left."
    },
+   "more": "نجاب دليل الساعات الأولى من الحادثة السيبرانية في الخليج العربي، تعرف منه من تبلغ ومتى وما الذي تفعله قبل ذلك وبعده. Najjab is a guide to the first hours of a cyber incident in the Gulf. It tells you who to notify, by when, and what to do before and after.",
    "site": "https://najjab.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://najjab.3li.info/about/",
+    "en": "https://najjab.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -147,11 +163,15 @@
     "en": "Asli"
    },
    "what": {
-    "ar": "يقارن أصلي الرسالة التي تصلك بالقنوات الرسمية في الكويت، ليعرف كل من يعيش فيها إن كانت الرسالة من الجهة التي تذكرها.",
-    "en": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries."
+    "ar": "وصلتك رسالة من بنك أو وزارة؟ الصقها لتعرف هل هي من الجهة نفسها.",
+    "en": "A message from a bank or a ministry? Paste it and see whether it really came from them."
    },
+   "more": "يقارن أصلي الرسالة التي تصلك بالقنوات الرسمية في الكويت، ليعرف كل من يعيش فيها إن كانت الرسالة من الجهة التي تذكرها. Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
    "site": "https://asli.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://asli.3li.info/about/",
+    "en": "https://asli.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "phish",
    "mark": true,
@@ -164,11 +184,15 @@
     "en": "KWTCyberWatch"
    },
    "what": {
-    "ar": "KWTCyberWatch أداة لفرق الأمن ترصد في سجلات الشهادات العامة النطاقات التي تقلد العلامات التجارية والجهات الحكومية في الكويت.",
-    "en": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait."
+    "ar": "أسماء المواقع الجديدة التي تقلد البنوك والجهات الحكومية في الكويت.",
+    "en": "New domain names that imitate banks and government services in Kuwait."
    },
+   "more": "KWTCyberWatch أداة لفرق الأمن ترصد في سجلات الشهادات العامة النطاقات التي تقلد العلامات التجارية والجهات الحكومية في الكويت. KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
    "site": "https://kwtcyberwatch.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://kwtcyberwatch.3li.info/about/",
+    "en": "https://kwtcyberwatch.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "phish",
    "mark": true,
@@ -182,11 +206,15 @@
     "en": "Miftah"
    },
    "what": {
-    "ar": "«مفتاح» أداة لمن يدير أمن الأنظمة، تجرد التشفير المستخدم في الشيفرة والشهادات والخوادم، وتبين ما يكسره الحاسوب الكمي منه وما يحل محله.",
-    "en": "Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it."
+    "ar": "أي تشفير عندك يكسره الحاسوب الكمي، وبماذا تستبدله.",
+    "en": "Which of your encryption a quantum computer would break, and what to replace it with."
    },
+   "more": "«مفتاح» أداة لمن يدير أمن الأنظمة، تجرد التشفير المستخدم في الشيفرة والشهادات والخوادم، وتبين ما يكسره الحاسوب الكمي منه وما يحل محله. Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.",
    "site": "https://siteq8.github.io/miftah/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/miftah/about/ar/",
+    "en": "https://siteq8.github.io/miftah/about/"
+   },
    "lang": "en",
    "topic": "crypto",
    "mark": true,
@@ -200,11 +228,15 @@
     "en": "Dir'"
    },
    "what": {
-    "ar": "درع ميدان سيبراني لمحطة تحلية افتراضية في السعودية، يتدرب فيه من يحمي أنظمة التحكم الصناعية على صد الهجمات من غير أن يمس محطة حقيقية.",
-    "en": "Dir' is a cyber range for a fictional desalination plant in Saudi Arabia, where people who protect industrial control systems practise stopping attacks without touching a real plant."
+    "ar": "تدرب على صد هجوم على محطة تحلية.",
+    "en": "Practise stopping an attack on a desalination plant."
    },
+   "more": "درع ميدان سيبراني لمحطة تحلية افتراضية في السعودية، يتدرب فيه من يحمي أنظمة التحكم الصناعية على صد الهجمات من غير أن يمس محطة حقيقية. Dir' is a cyber range for a fictional desalination plant in Saudi Arabia, where people who protect industrial control systems practice stopping attacks without touching a real plant.",
    "site": "https://dir.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://dir.3li.info/about/",
+    "en": "https://dir.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "ot",
    "mark": true,
@@ -218,11 +250,15 @@
     "en": "Bunyan"
    },
    "what": {
-    "ar": "بنيان دليل في معمارية الأمن السيبراني، فيه فهرس من 32 نمطا ومستشار يعينك على التصميم، وهو لمن يصمم الأنظمة أو يراجعها أو يتعلم ذلك.",
-    "en": "Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture, for people who design systems, review them or are learning to."
+    "ar": "تصاميم أمنية جاهزة، ومستشار يقترح ما يناسب نظامك منها.",
+    "en": "Architecture patterns, and an advisor that suggests the ones your system needs."
    },
+   "more": "بنيان دليل في معمارية الأمن السيبراني، فيه فهرس من 32 نمطا ومستشار يعينك على التصميم، وهو لمن يصمم الأنظمة أو يراجعها أو يتعلم ذلك. Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture, for people who design systems, review them or are learning to.",
    "site": "https://bunyan.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://bunyan.3li.info/about/ar/",
+    "en": "https://bunyan.3li.info/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -236,11 +272,15 @@
     "en": "Shabakah"
    },
    "what": {
-    "ar": "مختبر «شبكة» يتدرب فيه طالب أمن الشبكات على جهازه، فيدخل إليه ببروتوكول SSH ويتدرج في دروسه مع مرشد يصحح إجاباته.",
-    "en": "Shabakah is a practice lab for students of network security. It runs on their own machine, they enter it over SSH, and a guide takes them through the lessons and checks their answers."
+    "ar": "تعلم أمن الشبكات بالتطبيق في مختبر على جهازك.",
+    "en": "Learn network security by hand, in a lab on your own machine."
    },
+   "more": "مختبر «شبكة» يتدرب فيه طالب أمن الشبكات على جهازه، فيدخل إليه ببروتوكول SSH ويتدرج في دروسه مع مرشد يصحح إجاباته. Shabakah is a practice lab for students of network security. It runs on their own machine, they enter it over SSH, and a guide takes them through the lessons and checks their answers.",
    "site": "https://shabakah.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://shabakah.3li.info/about/ar/",
+    "en": "https://shabakah.3li.info/about/"
+   },
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -254,11 +294,15 @@
     "en": "Kuwait NBCC"
    },
    "what": {
-    "ar": "أداة بالعربية والإنجليزية تقيس بها الجهة جاهزيتها للضوابط الوطنية الأساسية للأمن السيبراني في الكويت، ثم ترتب ما بقي عليها من عمل قبل الخامس من أكتوبر 2027.",
-    "en": "A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027."
+    "ar": "اعرف ما ينقص جهتك من الضوابط الوطنية الأساسية، ورتب العمل قبل 5 أكتوبر 2027.",
+    "en": "See which of Kuwait’s National Basic Cybersecurity Controls you still lack, and plan the work before 5 October 2027."
    },
+   "more": "أداة بالعربية والإنجليزية تقيس بها الجهة جاهزيتها للضوابط الوطنية الأساسية للأمن السيبراني في الكويت، ثم ترتب ما بقي عليها من عمل قبل الخامس من أكتوبر 2027. A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.",
    "site": "https://knbcc.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://knbcc.3li.info/about/",
+    "en": "https://knbcc.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -272,11 +316,15 @@
     "en": "Rawshan"
    },
    "what": {
-    "ar": "روشن سجل عمل للضوابط الأساسية للأمن السيبراني في السعودية، تقيم فيه كل ضابط وتعرف ما بقي عليك.",
-    "en": "Rawshan is a working register for Saudi Arabia’s Essential Cybersecurity Controls. You assess each control and see what is left to do."
+    "ar": "قيم جهتك على الضوابط الأساسية للأمن السيبراني في السعودية، واعرف ما بقي عليك منها.",
+    "en": "Assess Saudi Arabia’s Essential Cybersecurity Controls and see what is left."
    },
+   "more": "روشن سجل عمل للضوابط الأساسية للأمن السيبراني في السعودية، تقيم فيه كل ضابط وتعرف ما بقي عليك. Rawshan is a working register for Saudi Arabia’s Essential Cybersecurity Controls. You assess each control and see what is left to do.",
    "site": "https://rawshan.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://rawshan.3li.info/about/",
+    "en": "https://rawshan.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -290,11 +338,15 @@
     "en": "Senyar"
    },
    "what": {
-    "ar": "سنيار سجل عمل لمن يطبق معيار تأمين المعلومات الوطنية في دولة قطر، وفيه ضوابط المعيار كلها بالعربية والإنجليزية.",
-    "en": "Senyar is a working register for organisations that apply Qatar’s National Information Assurance Standard. It holds every control in Arabic and English."
+    "ar": "معيار تأمين المعلومات الوطنية في قطر كاملا بالعربية، تسجل أمام كل ضابط أين وصلت فيه.",
+    "en": "Qatar’s National Information Assurance Standard in full, with your own status beside every control."
    },
+   "more": "سنيار سجل عمل لمن يطبق معيار تأمين المعلومات الوطنية في دولة قطر، وفيه ضوابط المعيار كلها بالعربية والإنجليزية. Senyar is a working register for organisations that apply Qatar’s National Information Assurance Standard. It holds every control in Arabic and English.",
    "site": "https://senyar.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://senyar.3li.info/about/",
+    "en": "https://senyar.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -308,11 +360,15 @@
     "en": "Miyar"
    },
    "what": {
-    "ar": "معيار قوائم تحقق بالعربية والإنجليزية، يقيم بها مهندس المعمارية الأمنية تطبيقا واحدا أو موردا واحدا وفق ضوابط بنك الكويت المركزي، ثم يخرج بصفحة غلاف تعرض على من يعتمدها.",
-    "en": "Miyar is a set of checklists in Arabic and English. With them a security architect assesses one application or one vendor against the controls of the Central Bank of Kuwait, and ends with a cover page for the people who sign it off."
+    "ar": "الأسئلة الأمنية التي تسألها عن أي تطبيق أو مورد قبل أن يعتمده البنك.",
+    "en": "The security questions to put to an application or a vendor before a bank approves it."
    },
+   "more": "معيار قوائم تحقق بالعربية والإنجليزية، يقيم بها مهندس المعمارية الأمنية تطبيقا واحدا أو موردا واحدا وفق ضوابط بنك الكويت المركزي، ثم يخرج بصفحة غلاف تعرض على من يعتمدها. Miyar is a set of checklists in Arabic and English. With them a security architect assesses one application or one vendor against the controls of the Central Bank of Kuwait, and ends with a cover page for the people who sign it off.",
    "site": "https://miyar.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://miyar.3li.info/about/",
+    "en": "https://miyar.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -325,11 +381,15 @@
     "en": "QACyberWatch"
    },
    "what": {
-    "ar": "تعرض QACyberWatch لفرق الأمن في قطر ما يظهر في سجلات الشهادات العامة من نطاقات تقلد المصارف والخدمات الحكومية.",
-    "en": "QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services."
+    "ar": "النطاقات الجديدة التي تقلد بنوك قطر وجهاتها الحكومية.",
+    "en": "New domains that imitate Qatar’s banks and government services."
    },
+   "more": "تعرض QACyberWatch لفرق الأمن في قطر ما يظهر في سجلات الشهادات العامة من نطاقات تقلد المصارف والخدمات الحكومية. QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services.",
    "site": "https://qacyberwatch.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://qacyberwatch.3li.info/about/",
+    "en": "https://qacyberwatch.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "phish",
    "mark": true,
@@ -343,11 +403,15 @@
     "en": "Tawash"
    },
    "what": {
-    "ar": "طواش أداة لرصد التهديدات تبحث عن النطاقات المسجلة التي تقلد نطاقا تحدده، لمن يحمي اسم جهته وعملاءها في الكويت.",
-    "en": "Tawash is a threat intelligence tool that searches for the registered domains that imitate one you name, for people in Kuwait who protect an organisation’s name and its customers."
+    "ar": "اكتب نطاقك واعرف أي الأسماء المشابهة له مسجل الآن.",
+    "en": "Type your domain and see which names like it are already registered."
    },
+   "more": "طواش أداة لرصد التهديدات تبحث عن النطاقات المسجلة التي تقلد نطاقا تحدده، لمن يحمي اسم جهته وعملاءها في الكويت. Tawash is a threat intelligence tool that searches for the registered domains that imitate one you name, for people in Kuwait who protect an organisation’s name and its customers.",
    "site": "https://tawash.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://tawash.3li.info/about/",
+    "en": "https://tawash.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "phish",
    "mark": true,
@@ -361,11 +425,15 @@
     "en": "Tayyar"
    },
    "what": {
-    "ar": "يعمل تيار على جهازك فيقرأ سجلات شفافية الشهادات العامة، ويعرض لفريق الأمن كل نطاق جديد يقلد علامات مؤسسته.",
-    "en": "Tayyar runs on your own machine, reads the public Certificate Transparency logs and shows a security team each new domain that imitates its brands."
+    "ar": "يقرأ الشهادات لحظة صدورها وينبهك إلى ما يقلد اسمك.",
+    "en": "Reads certificates as they are issued and tells you which ones imitate your name."
    },
+   "more": "يعمل تيار على جهازك فيقرأ سجلات شفافية الشهادات العامة، ويعرض لفريق الأمن كل نطاق جديد يقلد علامات مؤسسته. Tayyar runs on your own machine, reads the public Certificate Transparency logs and shows a security team each new domain that imitates its brands.",
    "site": "https://tayyar.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://tayyar.3li.info/about/",
+    "en": "https://tayyar.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "crypto",
    "mark": true,
@@ -379,11 +447,15 @@
     "en": "Mirqab"
    },
    "what": {
-    "ar": "مرقاب ميدان سيبراني لمصنع غاز مسال افتراضي في قطر، يختار فيه المتدرب الدفاعات، ثم يرى هل توقف الهجوم قبل أن يصل إلى الغاز.",
-    "en": "Mirqab is a cyber range for a fictional liquefied natural gas plant in Qatar. The trainee picks the defences, then sees whether they stop the attack before it reaches the gas."
+    "ar": "اختر دفاعات مصنع الغاز، وانظر هل يصل المهاجم.",
+    "en": "Choose the defences of a gas plant and see whether the attacker gets through."
    },
+   "more": "مرقاب ميدان سيبراني لمصنع غاز مسال افتراضي في قطر، يختار فيه المتدرب الدفاعات، ثم يرى هل توقف الهجوم قبل أن يصل إلى الغاز. Mirqab is a cyber range for a fictional liquefied natural gas plant in Qatar. The trainee picks the defenses, then sees whether they stop the attack before it reaches the gas.",
    "site": "https://mirqab.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://mirqab.3li.info/about/",
+    "en": "https://mirqab.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "ot",
    "mark": true,
@@ -397,11 +469,15 @@
     "en": "Qassas"
    },
    "what": {
-    "ar": "قصاص دورة في التحقيق الرقمي للطلاب والمحللين الجدد وفرق التقنية في الكويت والخليج العربي، فيها مختبرات وقضية تدريبية ومجموعة أدوات.",
-    "en": "Qassas is a course in digital forensics for students, new analysts and IT teams in Kuwait and the Gulf, with labs, a practice case and a toolkit."
+    "ar": "تعلم التحقيق الرقمي على قضية كاملة، خطوة خطوة.",
+    "en": "Learn digital forensics on a complete case."
    },
+   "more": "قصاص دورة في التحقيق الرقمي للطلاب والمحللين الجدد وفرق التقنية في الكويت والخليج العربي، فيها مختبرات وقضية تدريبية ومجموعة أدوات. Qassas is a course in digital forensics for students, new analysts and IT teams in Kuwait and the Gulf, with labs, a practice case and a toolkit.",
    "site": "https://qassas.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://qassas.3li.info/about/",
+    "en": "https://qassas.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "soc",
    "mark": true,
@@ -415,11 +491,15 @@
     "en": "Soor"
    },
    "what": {
-    "ar": "تطبيق يفحص شبكة البيت، فيجد أجهزتها ويقرأ منافذها المفتوحة ويبين ما هو مكشوف منها للإنترنت، ويشرح بالعربية والإنجليزية كيف تعالج كل ملاحظة.",
-    "en": "An app that scans a home network. It finds the devices, reads their open ports, shows what is exposed to the internet and explains each fix in Arabic and English."
+    "ar": "ما الأجهزة الموجودة على شبكة بيتك، وأيها مكشوف للإنترنت؟",
+    "en": "Which devices are on your home network, and which of them are open to the internet?"
    },
+   "more": "تطبيق يفحص شبكة البيت، فيجد أجهزتها ويقرأ منافذها المفتوحة ويبين ما هو مكشوف منها للإنترنت، ويشرح بالعربية والإنجليزية كيف تعالج كل ملاحظة. An app that scans a home network. It finds the devices, reads their open ports, shows what is exposed to the internet and explains each fix in Arabic and English.",
    "site": "https://soor.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://soor.3li.info/about/",
+    "en": "https://soor.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "net",
    "mark": true,
@@ -432,11 +512,15 @@
     "en": "0xPlant"
    },
    "what": {
-    "ar": "محطة مياه افتراضية بوحدات تحكمها وشاشة مشغلها، تحرسها أداة تفصل شبكتها وتراقب قيمها، ويتدرب عليها من يحمي الأنظمة الصناعية.",
-    "en": "A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems."
+    "ar": "محطة مياه كاملة على جهازك، تهاجمها وتحميها.",
+    "en": "A whole water plant on your laptop, to attack and to defend."
    },
+   "more": "محطة مياه افتراضية بوحدات تحكمها وشاشة مشغلها، تحرسها أداة تفصل شبكتها وتراقب قيمها، ويتدرب عليها من يحمي الأنظمة الصناعية. A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems.",
    "site": "https://0xplant.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://0xplant.3li.info/about/",
+    "en": "https://0xplant.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "ot",
    "mark": true,
@@ -449,11 +533,15 @@
     "en": "SC-100"
    },
    "what": {
-    "ar": "موقع للاستعداد لاختبار SC-100 أعده علي العنزي لطلاب دورته، وفيه أهداف الاختبار الأربعة عشر وما تغير فيها عام 2026 وأين يخطئ الطلاب.",
-    "en": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong."
+    "ar": "ملاحظاتي لطلاب دورة SC-100 وأين يخطئون في الاختبار.",
+    "en": "My notes for students of SC-100, and where they go wrong in the exam."
    },
+   "more": "موقع للاستعداد لاختبار SC-100 أعده علي العنزي لطلاب دورته، وفيه أهداف الاختبار الأربعة عشر وما تغير فيها عام 2026 وأين يخطئ الطلاب. A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
    "site": "https://siteq8.github.io/SC-100/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/SC-100/about/ar/",
+    "en": "https://siteq8.github.io/SC-100/about/"
+   },
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -466,11 +554,15 @@
     "en": "ICS/IoT/OT Hardening Framework"
    },
    "what": {
-    "ar": "أدوات لمن يؤمن أنظمة التحكم الصناعي، تقيس المنشأة على متطلبات IEC 62443-3-3 وتكتب قواعد جدار الحماية لمناطقها وتراجع الحزم الملتقطة من شبكتها.",
-    "en": "A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network."
+    "ar": "قس منشأتك على IEC 62443 وخذ قواعد جدار الحماية لمناطقها.",
+    "en": "Score your plant against IEC 62443 and take away the firewall rules for its zones."
    },
+   "more": "أدوات لمن يؤمن أنظمة التحكم الصناعي، تقيس المنشأة على IEC 62443-3-3 وتكتب قواعد جدار الحماية لمناطقها وتراجع الحزم الملتقطة من شبكتها. A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.",
    "site": "https://siteq8.github.io/ics-iot-ot-hardening/gui/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/ics-iot-ot-hardening/gui/about/ar/",
+    "en": "https://siteq8.github.io/ics-iot-ot-hardening/gui/about/"
+   },
    "lang": "en",
    "topic": "ot",
    "mark": true,
@@ -484,11 +576,15 @@
     "en": "Markaz"
    },
    "what": {
-    "ar": "مركز ينشر الضوابط الكويتية للأمن السيبراني في صورة بيانات تبحث فيها وتستشهد بها، ويفهرس مشاريع علي العنزي على GitHub.",
-    "en": "Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub."
+    "ar": "ابحث في الضوابط الكويتية للأمن السيبراني وانسخ نص الضابط برقمه.",
+    "en": "Search Kuwait’s cybersecurity controls and copy any of them with its number."
    },
+   "more": "مركز ينشر الضوابط الكويتية للأمن السيبراني في صورة بيانات تبحث فيها وتستشهد بها، ويفهرس مشاريع علي العنزي على GitHub. Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.",
    "site": "https://siteq8.github.io/Markaz/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Markaz/about/ar/",
+    "en": "https://siteq8.github.io/Markaz/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -502,11 +598,15 @@
     "en": "Sunnati"
    },
    "what": {
-    "ar": "سنتي تطبيق للهاتف والمتصفح، فيه المصحف كاملا ومواقيت الصلاة والأذكار والقبلة وسنن اليوم، ويعمل بلا إنترنت بعد أول زيارة.",
-    "en": "Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit."
+    "ar": "القرآن ومواقيت الصلاة والأذكار في هاتفك، من غير إعلانات.",
+    "en": "The Quran, prayer times and adhkar on your phone, without ads."
    },
+   "more": "سنتي تطبيق للهاتف والمتصفح، فيه المصحف كاملا ومواقيت الصلاة والأذكار والقبلة وسنن اليوم، ويعمل بلا إنترنت بعد أول زيارة. Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit.",
    "site": "https://sunnati.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://sunnati.3li.info/about/",
+    "en": "https://sunnati.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -519,11 +619,12 @@
     "en": "AlEnezi Tool"
    },
    "what": {
-    "ar": "AlEnezi Tool قائمة واحدة بلغة Bash لمسابقات التقاط العلم، تسألك عن الملف أو النص أو الهدف ثم تكتب الأمر وتشغله وتحفظه في سجل.",
-    "en": "AlEnezi Tool is one Bash menu for capture the flag competitions. It asks for a file, a text or a target, writes the command, runs it and keeps a log."
+    "ar": "قائمة واحدة لأدوات مسابقات التقاط العلم.",
+    "en": "One menu for the tools of a capture the flag."
    },
+   "more": "AlEnezi Tool قائمة واحدة بلغة Bash لمسابقات التقاط العلم، تسألك عن الملف أو النص أو الهدف ثم تكتب الأمر وتشغله وتحفظه في سجل. AlEnezi Tool is one Bash menu for capture the flag competitions. It asks for a file, a text or a target, writes the command, runs it and keeps a log.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -536,11 +637,15 @@
     "en": "APIShield"
    },
    "what": {
-    "ar": "APIShield ملف واحد بلغة بايثون يختبر واجهات البرمجة وفق الفئات العشر التي نشرتها OWASP عام 2023، وهو لمن يبني واجهة أو يراجع أمنها.",
-    "en": "APIShield is a single Python file that tests an API against the ten categories OWASP published in 2023. It is for those who build interfaces and those who review them."
+    "ar": "اختبر واجهتك البرمجية على أخطر عشر ثغرات في قائمة OWASP.",
+    "en": "Test your API against the OWASP API top ten."
    },
+   "more": "APIShield ملف واحد بلغة بايثون يختبر واجهات البرمجة وفق الفئات العشر التي نشرتها OWASP عام 2023، وهو لمن يبني واجهة أو يراجع أمنها. APIShield is a single Python file that tests an API against the ten categories OWASP published in 2023. It is for those who build APIs and those who review them.",
    "site": "https://siteq8.github.io/APIShield/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/APIShield/about/ar/",
+    "en": "https://siteq8.github.io/APIShield/about/"
+   },
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -553,11 +658,12 @@
     "en": "Arabic CIS Controls"
    },
    "what": {
-    "ar": "شرح بالعربية لضابطين من ضوابط CIS ولمجموعات التطبيق الثلاث، مع مسرد من 45 مصطلحا، لمن يطبق الضوابط في مؤسسة تعمل بالعربية.",
-    "en": "Arabic CIS Controls explains two of the controls and the three implementation groups in Arabic, with a glossary of 45 terms, for people who apply the controls in Arabic."
+    "ar": "ضابطان من ضوابط CIS مشروحان بالعربية، ومعجم صغير للمصطلحات.",
+    "en": "Two of the CIS Controls explained in Arabic, with a glossary."
    },
+   "more": "شرح بالعربية لضابطين من ضوابط CIS ولمجموعات التطبيق الثلاث، مع مسرد من 45 مصطلحا، لمن يطبق الضوابط في مؤسسة تعمل بالعربية. Arabic CIS Controls explains two of the controls and the three implementation groups in Arabic, with a glossary of 45 terms, for people who apply the controls in Arabic.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -571,11 +677,15 @@
     "en": "Arabic InfoSec Policies"
    },
    "what": {
-    "ar": "أربع سياسات كاملة لأمن المعلومات بالعربية مع قوالبها وأدلتها، وأمثلة لتخصيصها في المصرف والمستشفى والجهة الحكومية.",
-    "en": "Four complete information security policies in Arabic, with templates, guides and examples of how a bank, a hospital and a government body would adapt them."
+    "ar": "أربع سياسات لأمن المعلومات بالعربية جاهزة للتعديل.",
+    "en": "Four information security policies in Arabic, ready to adapt."
    },
+   "more": "أربع سياسات كاملة لأمن المعلومات بالعربية مع قوالبها وأدلتها، وأمثلة لتخصيصها في المصرف والمستشفى والجهة الحكومية. Four complete information security policies in Arabic, with templates, guides and examples of how a bank, a hospital and a government body would adapt them.",
    "site": "https://siteq8.github.io/arabic-infosec-policies/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/arabic-infosec-policies/about/",
+    "en": "https://siteq8.github.io/arabic-infosec-policies/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -588,11 +698,15 @@
     "en": "ArabWatch"
    },
    "what": {
-    "ar": "صفحة لمن يتابع أكثر من قناة عربية في وقت واحد، تعرض له حتى 9 قنوات معا من YouTube، وبجانبها آخر الأخبار والطقس في الكويت وأسعار العملات.",
-    "en": "A page for anyone who follows more than one Arabic channel at a time. It shows up to nine of them together from YouTube, with the latest news, the weather in Kuwait and exchange rates."
+    "ar": "تسع قنوات عربية في شاشة واحدة، مع الأخبار والطقس والعملات.",
+    "en": "Nine Arabic channels on one screen, with headlines, weather and exchange rates."
    },
+   "more": "صفحة لمن يتابع أكثر من قناة عربية في وقت واحد، تعرض له حتى 9 قنوات معا من YouTube، وبجانبها آخر الأخبار والطقس في الكويت وأسعار العملات. A page for anyone who follows more than one Arabic channel at a time. It shows up to nine of them together from YouTube, with the latest news, the weather in Kuwait and exchange rates.",
    "site": "https://siteq8.github.io/ArabWatch/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/ArabWatch/about/",
+    "en": "https://siteq8.github.io/ArabWatch/about/en/"
+   },
    "lang": "ar",
    "topic": "intel",
    "mark": true,
@@ -606,11 +720,15 @@
     "en": "Athar"
    },
    "what": {
-    "ar": "أثر عدة عمل لمن يحقق في حركة الشبكة، تكتب له أمر tshark أو Zeek أو nfdump وتبني مرشح الالتقاط وتبين أي الاتصالات ينتظم كأن آلة تجريه، وكل ذلك في المتصفح بلا إنترنت.",
-    "en": "Athar is a workbench for network forensics. It writes the command for tshark, Zeek or nfdump, builds the capture filter and shows which connections repeat as regularly as a machine would, all in the browser and without the internet."
+    "ar": "يكتب لك أمر tshark أو Zeek، ويكشف الاتصال الذي يتكرر بانتظام.",
+    "en": "Writes your tshark or Zeek command, and spots the connection that repeats like a clock."
    },
+   "more": "أثر أداة لمن يحقق في حركة الشبكة، تكتب له أمر tshark أو Zeek أو nfdump، وتبني مرشح الالتقاط، وتبين أي الاتصالات يتكرر بانتظام كأن آلة تجريه، وكل ذلك في المتصفح بلا إنترنت. Athar is a workbench for network forensics. It writes the command for tshark, Zeek or nfdump, builds the capture filter and shows which connections repeat as regularly as a machine would, all in the browser and without the internet.",
    "site": "https://siteq8.github.io/Athar/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Athar/about/ar/",
+    "en": "https://siteq8.github.io/Athar/about/"
+   },
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -623,11 +741,15 @@
     "en": "AZ-900"
    },
    "what": {
-    "ar": "موقع للاستعداد لاختبار AZ-900 بالعربية والإنجليزية، فيه شرح للمحاور الثلاثة وسبعة مختبرات واختبار تدريبي من 60 سؤالا، وهو لمن يبدأ في الحوسبة السحابية.",
-    "en": "A study site for the AZ-900 exam in English and Arabic, with notes on its three domains, seven labs and a practice quiz of 60 questions, for anyone starting with the cloud."
+    "ar": "بدايتك مع السحابة، شرح ومختبرات واختبار تدريبي.",
+    "en": "Start with the cloud: notes, labs and a practice exam."
    },
+   "more": "موقع للاستعداد لاختبار AZ-900 بالعربية والإنجليزية، فيه شرح للمحاور الثلاثة وسبعة مختبرات واختبار تدريبي من 60 سؤالا، وهو لمن يبدأ في الحوسبة السحابية. A study site for the AZ-900 exam in English and Arabic, with notes on its three domains, seven labs and a practice quiz of 60 questions, for anyone starting with the cloud.",
    "site": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/about/ar/",
+    "en": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/about/"
+   },
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -640,11 +762,15 @@
     "en": "CBK Compliance Toolkit"
    },
    "what": {
-    "ar": "لوحة تبين كيف تعرض على إدارة البنك نتيجة التزامه بإطار الأمن السيبراني الذي أصدره بنك الكويت المركزي عام 2020، وفيها مجالات الإطار الفرعية كلها، وعددها 36 في أربعة مجالات رئيسية.",
-    "en": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains."
+    "ar": "مثال على عرض نتيجة الالتزام بإطار بنك الكويت المركزي لعام 2020 على الإدارة.",
+    "en": "An example of how to show management a bank’s result against the 2020 CBK framework."
    },
+   "more": "لوحة تبين كيف تعرض على إدارة البنك نتيجة التزامه بإطار الأمن السيبراني الذي أصدره بنك الكويت المركزي عام 2020، وفيها مجالات الإطار الفرعية كلها، وعددها 36 في أربعة مجالات رئيسية. A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
    "site": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CBK-Compliance-Toolkit/about/ar/",
+    "en": "https://siteq8.github.io/CBK-Compliance-Toolkit/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -657,11 +783,15 @@
     "en": "CBK CORF Toolkit"
    },
    "what": {
-    "ar": "ثلاثون سؤالا بالعربية والإنجليزية تعطي البنك أو الشركة المالية فكرة أولى عن موقعها من إطار المرونة السيبرانية والتشغيلية، قبل أن يبدأ التقييم الكامل.",
-    "en": "Thirty questions, in Arabic and English, that give a bank or a finance company a first idea of where it stands on the central bank’s resilience framework before the full assessment begins."
+    "ar": "ثلاثون سؤالا تعرف منها أين أنت من إطار المرونة السيبرانية قبل التقييم الكامل.",
+    "en": "Thirty questions for a first idea of where you stand on CORF, before the full assessment."
    },
+   "more": "ثلاثون سؤالا بالعربية والإنجليزية تعطي البنك أو الشركة المالية فكرة أولى عن موقعها من إطار المرونة السيبرانية والتشغيلية، قبل أن يبدأ التقييم الكامل. Thirty questions, in Arabic and English, that give a bank or a finance company a first idea of where it stands on the central bank’s resilience framework before the full assessment begins.",
    "site": "https://siteq8.github.io/cbk-corf-toolkit/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cbk-corf-toolkit/about/ar/",
+    "en": "https://siteq8.github.io/cbk-corf-toolkit/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -674,11 +804,15 @@
     "en": "CIS Audit Tool"
    },
    "what": {
-    "ar": "قائمة تدقيق في المتصفح تمر فيها على الإجراءات الوقائية في ضوابط CIS وعددها 153، وتسجل حالة كل إجراء، ثم تنزل النتيجة في ملف.",
-    "en": "A browser checklist that takes an auditor through the 153 safeguards of the CIS Controls, one by one, and writes the result to a file."
+    "ar": "راجع إجراءات ضوابط CIS واحدا واحدا، ثم نزل النتيجة في ملف.",
+    "en": "Go through the CIS safeguards one at a time and take the result away in a file."
    },
+   "more": "قائمة تدقيق في المتصفح تمر فيها على الإجراءات الوقائية في ضوابط CIS وعددها 153، وتسجل حالة كل إجراء، ثم تنزل النتيجة في ملف. A browser checklist that takes an auditor through the 153 safeguards of the CIS Controls, one by one, and writes the result to a file.",
    "site": "https://siteq8.github.io/CIS-Audit-Tool/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CIS-Audit-Tool/about/ar/",
+    "en": "https://siteq8.github.io/CIS-Audit-Tool/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -691,11 +825,15 @@
     "en": "CIS Benchmark Compliance Checker"
    },
    "what": {
-    "ar": "أمر صغير بلغة بايثون يفحص خمسة إعدادات في خادم Ubuntu وفق معيار CIS للتهيئة الآمنة ويكتب تقريرا بالنتيجة.",
-    "en": "A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark and writes a report."
+    "ar": "خمسة إعدادات في خادم Ubuntu تفحصها بأمر واحد.",
+    "en": "Checks five settings of an Ubuntu server with one command."
    },
+   "more": "أمر صغير بلغة بايثون يفحص خمسة إعدادات في خادم Ubuntu وفق معيار CIS للتهيئة الآمنة ويكتب تقريرا بالنتيجة. A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark and writes a report.",
    "site": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/about/ar/",
+    "en": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -708,11 +846,15 @@
     "en": "CIS Controls Platform"
    },
    "what": {
-    "ar": "مرجع بالعربية والإنجليزية يشرح ما يطلبه كل ضابط من ضوابط CIS، ويضع أمامه أدوات مجانية تبدأ بها ونصائح للتطبيق.",
-    "en": "A reference in English and Arabic that says what each CIS Control asks for and sets free tools and practical advice beside it."
+    "ar": "ما يطلبه كل ضابط من ضوابط CIS، والأدوات المجانية التي تبدأ بها.",
+    "en": "What each CIS Control asks for, and the free tools to start with."
    },
+   "more": "مرجع بالعربية والإنجليزية يشرح ما يطلبه كل ضابط من ضوابط CIS، ويضع أمامه أدوات مجانية تبدأ بها ونصائح للتطبيق. A reference in English and Arabic that says what each CIS Control asks for and sets free tools and practical advice beside it.",
    "site": "https://siteq8.github.io/cis-controls-platform/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cis-controls-platform/about/ar/",
+    "en": "https://siteq8.github.io/cis-controls-platform/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -725,11 +867,15 @@
     "en": "CIS Controls Roadmap Tool"
    },
    "what": {
-    "ar": "أداة في المتصفح لمن يقود برنامج الأمن في مؤسسته، يحدد فيها إلى أين وصل كل ضابط من ضوابط CIS فترتب له ما بقي في مراحل بتواريخ.",
-    "en": "A browser tool for the leader of a security program. Mark how far each CIS Control has come, and what is left becomes a plan in phases with dates."
+    "ar": "حدد أين وصلت في ضوابط CIS، وخذ خطة بمراحل وتواريخ.",
+    "en": "Mark how far you have come on the CIS Controls and get a plan with phases and dates."
    },
+   "more": "أداة في المتصفح لمن يقود برنامج الأمن في مؤسسته، يحدد فيها إلى أين وصل كل ضابط من ضوابط CIS فترتب له ما بقي في مراحل بتواريخ. A browser tool for the leader of a security program. Mark how far each CIS Control has come, and what is left becomes a plan in phases with dates.",
    "site": "https://siteq8.github.io/cis-controls-tool/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cis-controls-tool/about/ar/",
+    "en": "https://siteq8.github.io/cis-controls-tool/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -742,11 +888,15 @@
     "en": "CIS Controls Education Tool"
    },
    "what": {
-    "ar": "صفحة للطالب ولمن يبدأ بضوابط CIS، يعرف منها السؤال الذي يجيب عنه كل ضابط، والمجموعة التي تنتمي إليها مؤسسته، وموضع الضوابط من NIST CSF وISO/IEC 27001.",
-    "en": "A page for students and for teams new to the CIS Controls. It gives the question each control answers, the group you belong to and where the controls meet NIST CSF and ISO/IEC 27001."
+    "ar": "ضوابط CIS لمن يتعلمها أول مرة، وما يقابلها في NIST وISO 27001.",
+    "en": "The CIS Controls for someone meeting them for the first time, and where they meet NIST and ISO 27001."
    },
+   "more": "صفحة للطالب ولمن يبدأ بضوابط CIS، يعرف منها السؤال الذي يجيب عنه كل ضابط، والمجموعة التي تنتمي إليها مؤسسته، وموضع الضوابط من NIST CSF وISO/IEC 27001. A page for students and for teams new to the CIS Controls. It gives the question each control answers, the group you belong to and where the controls meet NIST CSF and ISO/IEC 27001.",
    "site": "https://siteq8.github.io/cis-edu-tool/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cis-edu-tool/about/ar/",
+    "en": "https://siteq8.github.io/cis-edu-tool/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -759,11 +909,15 @@
     "en": "CIS Kuwait Assessment"
    },
    "what": {
-    "ar": "أسئلة قصيرة بالعربية والإنجليزية تعرف بها الجهة الحكومية في الكويت موقعها من ضوابط CIS الثمانية عشر.",
-    "en": "Short questions, in Arabic and English, that show a government entity in Kuwait where it stands on the 18 CIS Controls."
+    "ar": "أسئلة قصيرة تعرف منها الجهة الحكومية موقعها من ضوابط CIS.",
+    "en": "Short questions that show a government body in Kuwait where it stands on the CIS Controls."
    },
+   "more": "أسئلة قصيرة بالعربية والإنجليزية تعرف بها الجهة الحكومية في الكويت موقعها من ضوابط CIS الثمانية عشر. Short questions, in Arabic and English, that show a government entity in Kuwait where it stands on the 18 CIS Controls.",
    "site": "https://siteq8.github.io/CIS-Kuwait-Assessment/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CIS-Kuwait-Assessment/about/",
+    "en": "https://siteq8.github.io/CIS-Kuwait-Assessment/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -776,11 +930,15 @@
     "en": "CISDash"
    },
    "what": {
-    "ar": "لوحة متابعة تجيب فيها عن 59 بندا قصيرا من ضوابط CIS، فترى إلى أين وصلت مؤسستك في PCI DSS وISO/IEC 27001 وSWIFT وإطار بنك الكويت المركزي.",
-    "en": "A dashboard for an organisation with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework."
+    "ar": "أجب مرة واحدة عن ضوابط CIS، وانظر كم تغطي من PCI DSS وISO 27001 وSWIFT وإطار بنك الكويت المركزي.",
+    "en": "Answer once on the CIS Controls and see how much of PCI DSS, ISO 27001, SWIFT and the CBK framework that covers."
    },
+   "more": "لوحة متابعة تجيب فيها عن 59 بندا قصيرا من ضوابط CIS، فترى إلى أين وصلت مؤسستك في PCI DSS وISO/IEC 27001 وSWIFT وإطار بنك الكويت المركزي. A dashboard for an organization with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework.",
    "site": "https://siteq8.github.io/cisdash/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cisdash/about/ar/",
+    "en": "https://siteq8.github.io/cisdash/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -793,11 +951,12 @@
     "en": "CISO Dashboard"
    },
    "what": {
-    "ar": "لوحة متابعة أولى لمن يتولى أمن المعلومات في مؤسسته، تجمع المخاطر والحوادث والثغرات والموردين في صفحة واحدة، وتغذيها واجهة برمجة بأرقام المؤسسة.",
-    "en": "CISO Dashboard is a first dashboard for the person who answers for security, with the risks, incidents, vulnerabilities and vendors on one page and a small API that feeds it your own figures."
+    "ar": "المخاطر والحوادث والموردون في صفحة واحدة بأرقام مؤسستك.",
+    "en": "Risks, incidents and vendors on one page, with your own figures."
    },
+   "more": "لوحة متابعة أولى لمن يتولى أمن المعلومات في مؤسسته، تجمع المخاطر والحوادث والثغرات والموردين في صفحة واحدة، وتغذيها واجهة برمجة بأرقام المؤسسة. CISO Dashboard is a first dashboard for the person who answers for security, with the risks, incidents, vulnerabilities and vendors on one page and a small API that feeds it your own figures.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -810,11 +969,12 @@
     "en": "CISO Executive Dashboard"
    },
    "what": {
-    "ar": "قائمة من 32 مؤشرا لأمن المعلومات تعرض على الإدارة العليا، مرتبة في ثمانية أقسام، وأمام كل مؤشر طريقة حسابه ومصدر أرقامه.",
-    "en": "CISO Executive Dashboard is a list of 32 security measures for senior management, in eight sections, with how each one is worked out and where its figures come from."
+    "ar": "مؤشرات تعرضها على الإدارة، وطريقة حساب كل مؤشر.",
+    "en": "Measures to show management, and how to work out each one."
    },
+   "more": "قائمة من 32 مؤشرا لأمن المعلومات تعرض على الإدارة العليا، مرتبة في ثمانية أقسام، وأمام كل مؤشر طريقة حسابه ومصدر أرقامه. CISO Executive Dashboard is a list of 32 security measures for senior management, in eight sections, with how each one is worked out and where its figures come from.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -827,11 +987,15 @@
     "en": "CloudMCP Arsenal"
    },
    "what": {
-    "ar": "CloudMCP Arsenal خادمان صغيران فيهما 12 أداة، يبين الأول ما يراه الغريب من حسابك السحابي، ويجيب الثاني بخطوات إغلاق ما انكشف منه.",
-    "en": "CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open."
+    "ar": "ما يراه الغريب من سحابتك، وخطوات إغلاقه.",
+    "en": "What a stranger sees of your cloud, and the steps to close it."
    },
+   "more": "CloudMCP Arsenal خادمان صغيران فيهما 12 أداة، يبين الأول ما يراه الغريب من حسابك السحابي، ويجيب الثاني بخطوات إغلاق ما انكشف منه. CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open.",
    "site": "https://siteq8.github.io/CloudMCP-Arsenal/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CloudMCP-Arsenal/about/ar/",
+    "en": "https://siteq8.github.io/CloudMCP-Arsenal/about/"
+   },
    "lang": "en",
    "topic": "ai",
    "mark": true,
@@ -844,11 +1008,15 @@
     "en": "ConduitShield"
    },
    "what": {
-    "ar": "ConduitShield نموذج لشاشة تراقب أمن مصنع افتراضي، بنيت على المناطق والقنوات في معيار IEC 62443، وهو لمن يدرس أمن الأنظمة الصناعية أو يكتب متطلبات شاشة مثلها.",
-    "en": "ConduitShield is a model of a console that watches the security of an invented plant, built on the zones and conduits of IEC 62443. It is for those who study industrial security or write the requirements for such a console."
+    "ar": "كيف تكون شاشة مراقبة الأمن في مصنع؟ هذا نموذج تجربه بنفسك.",
+    "en": "What a plant’s security console could look like, as a model you can use."
    },
+   "more": "ConduitShield نموذج لشاشة تراقب أمن مصنع افتراضي، بنيت على المناطق والقنوات في معيار IEC 62443، وهو لمن يدرس أمن الأنظمة الصناعية أو يكتب متطلبات شاشة مثلها. ConduitShield is a model of a console that watches the security of an invented plant, built on the zones and conduits of IEC 62443. It is for those who study industrial security or write the requirements for such a console.",
    "site": "https://siteq8.github.io/ConduitShield/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/ConduitShield/about/ar/",
+    "en": "https://siteq8.github.io/ConduitShield/about/"
+   },
    "lang": "en",
    "topic": "ot",
    "mark": true,
@@ -861,11 +1029,15 @@
     "en": "CORF Workbook"
    },
    "what": {
-    "ar": "دفتر عمل تقيس به البنوك التزامها بإطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي، فيه كل ضابط بنصه الإنجليزي، وتحسب فيه نسبة الالتزام ودرجة النضج مما تسجله.",
-    "en": "A workbook in which a bank assesses itself against the resilience framework of the Central Bank of Kuwait. It holds the text of each control and works out compliance and maturity from what you mark."
+    "ar": "ملف إكسل لتقييم إطار المرونة السيبرانية فيه نص الضوابط، ويحسب لك الالتزام والنضج.",
+    "en": "A CORF self-assessment workbook with the text of the controls. It works out compliance and maturity for you."
    },
+   "more": "دفتر عمل تقيس به البنوك التزامها بإطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي، فيه كل ضابط بنصه الإنجليزي، وتحسب فيه نسبة الالتزام ودرجة النضج مما تسجله. A workbook in which a bank assesses itself against the resilience framework of the Central Bank of Kuwait. It holds the text of each control and works out compliance and maturity from what you mark.",
    "site": "https://siteq8.github.io/CORF/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CORF/about/ar/",
+    "en": "https://siteq8.github.io/CORF/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -878,11 +1050,12 @@
     "en": "CORF Compliance Tool"
    },
    "what": {
-    "ar": "أداة لمن يتولى تقييم أكثر من بنك أو شركة مالية وفق إطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي، تحفظ كل تقييم على حدة من ملف المخاطر إلى خطة الفجوات ثم تطبع تقريره.",
-    "en": "A tool for assessing several banks or finance companies against the resilience framework of the Central Bank of Kuwait. It keeps each assessment on its own, from the risk profile to the plan for its gaps, and prints the report."
+    "ar": "إذا كنت تقيم أكثر من بنك، فكل تقييم محفوظ وحده من ملف المخاطر إلى التقرير.",
+    "en": "For assessing several banks: each assessment kept on its own, from risk profile to report."
    },
+   "more": "أداة لمن يتولى تقييم أكثر من بنك أو شركة مالية وفق إطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي، تحفظ كل تقييم على حدة من ملف المخاطر إلى خطة الفجوات ثم تطبع تقريره. A tool for assessing several banks or finance companies against the resilience framework of the Central Bank of Kuwait. It keeps each assessment on its own, from the risk profile to the plan for its gaps, and prints the report.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -895,11 +1068,15 @@
     "en": "CTF Notes"
    },
    "what": {
-    "ar": "CTF Notes قائمة أوامر في أمن المعلومات لمن يشارك في مسابقات التقاط العلم أو يتدرب عليها، وبجانب كل أمر شرحه في سطر.",
-    "en": "CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does."
+    "ar": "أوامر المسابقات وما يفعله كل أمر.",
+    "en": "Commands for competitions and what each one does."
    },
+   "more": "CTF Notes قائمة أوامر في أمن المعلومات لمن يشارك في مسابقات التقاط العلم أو يتدرب عليها، وبجانب كل أمر شرحه في سطر. CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.",
    "site": "https://siteq8.github.io/ctf-notes/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/ctf-notes/about/ar/",
+    "en": "https://siteq8.github.io/ctf-notes/about/"
+   },
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -912,11 +1089,15 @@
     "en": "CVEDB API Dashboard"
    },
    "what": {
-    "ar": "CVEDB API Dashboard صفحة تعرض الأجهزة التي يراها Shodan مكشوفة على الإنترنت في الكويت، وأمام كل جهاز ما سجل عليه من ثغرات معروفة.",
-    "en": "CVEDB API Dashboard shows a security team the devices in Kuwait that Shodan sees from the internet, with the known vulnerabilities recorded for each."
+    "ar": "الأجهزة المكشوفة على الإنترنت في الكويت والثغرات المسجلة عليها.",
+    "en": "Devices in Kuwait exposed to the internet, and the vulnerabilities recorded on them."
    },
+   "more": "CVEDB API Dashboard صفحة تعرض الأجهزة التي يراها Shodan مكشوفة على الإنترنت في الكويت، وأمام كل جهاز ما سجل عليه من ثغرات معروفة. CVEDB API Dashboard shows a security team the devices in Kuwait that Shodan sees from the internet, with the known vulnerabilities recorded for each.",
    "site": "https://siteq8.github.io/cvedb-api-dashboard/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cvedb-api-dashboard/about/ar/",
+    "en": "https://siteq8.github.io/cvedb-api-dashboard/about/"
+   },
    "lang": "en",
    "topic": "intel",
    "mark": true,
@@ -929,11 +1110,15 @@
     "en": "CyberArsenal"
    },
    "what": {
-    "ar": "CyberArsenal فهرس لأدوات أمن المعلومات مرتبة بحسب استعمالها، ومع كل أداة سطر يقول ما تفعله ورابط إلى موقعها وشيفرتها.",
-    "en": "CyberArsenal is an index of security tools sorted by what they are for, with one line on what each tool does and links to its site and its code."
+    "ar": "تبحث عن أداة؟ ابحث بالمهمة التي تريدها.",
+    "en": "Need a tool for a job? Search by the job."
    },
+   "more": "CyberArsenal فهرس لأدوات أمن المعلومات مرتبة بحسب استعمالها، ومع كل أداة سطر يقول ما تفعله ورابط إلى موقعها وشيفرتها. CyberArsenal is an index of security tools sorted by what they are for, with one line on what each tool does and links to its site and its code.",
    "site": "https://siteq8.github.io/CyberArsenal/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CyberArsenal/about/ar/",
+    "en": "https://siteq8.github.io/CyberArsenal/about/"
+   },
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -946,11 +1131,15 @@
     "en": "CyberPolicy-KW"
    },
    "what": {
-    "ar": "مكتبة من 30 وثيقة لأمن المعلومات بالعربية والإنجليزية، لمن يكتب سياسات مؤسسته في الكويت.",
-    "en": "A library of 30 information security documents in Arabic and English, for the people who write policy in Kuwaiti organisations."
+    "ar": "ثلاثون وثيقة لأمن المعلومات تبدأ منها سياسات مؤسستك.",
+    "en": "Thirty policy documents, in Arabic and English, to start your own from."
    },
+   "more": "مكتبة من 30 وثيقة لأمن المعلومات بالعربية والإنجليزية، لمن يكتب سياسات مؤسسته في الكويت. A library of 30 information security documents in Arabic and English, for the people who write policy in Kuwaiti organizations.",
    "site": "https://siteq8.github.io/CyberPolicy-KW/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/CyberPolicy-KW/about/",
+    "en": "https://siteq8.github.io/CyberPolicy-KW/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -963,11 +1152,15 @@
     "en": "CyberSec Toolkit"
    },
    "what": {
-    "ar": "CyberSec Toolkit دليل إلى عشرين أداة في أمن المعلومات، يبين فائدة كل منها وما تجربه فيها أولا وكيف تبدأ بها من غير أن تمس نظاما ليس لك.",
-    "en": "CyberSec Toolkit is a guide to twenty security tools for people who are starting out, with what each one is for, what to try first and how to start it safely."
+    "ar": "عشرون أداة لمن يبدأ، وما تجربه في كل منها أولا.",
+    "en": "Twenty tools for a beginner, and what to try first in each."
    },
+   "more": "CyberSec Toolkit دليل إلى عشرين أداة في أمن المعلومات، يبين فائدة كل منها وما تجربه فيها أولا وكيف تبدأ بها من غير أن تمس نظاما ليس لك. CyberSec Toolkit is a guide to twenty security tools for people who are starting out, with what each one is for, what to try first and how to start it safely.",
    "site": "https://siteq8.github.io/cybersec-toolkit/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cybersec-toolkit/about/ar/",
+    "en": "https://siteq8.github.io/cybersec-toolkit/about/"
+   },
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -983,8 +1176,9 @@
     "ar": "رفيق الكتاب الإنجليزي، وفيه خطة المقرر والتمارين والتصويبات.",
     "en": "The companion of the English textbook: course map, exercises and errata."
    },
+   "more": "رفيق الكتاب الإنجليزي، وفيه خطة المقرر والتمارين والتصويبات. The companion of the English textbook: course map, exercises and errata.",
    "site": "https://cyberingulf.3li.info/",
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -997,11 +1191,15 @@
     "en": "CyberStrategy Workbench"
    },
    "what": {
-    "ar": "خمس أوراق عمل لمن يقود أمن المعلومات في مؤسسته، من خطة أول 90 يوما إلى الموجز الذي يعرض على المجلس.",
-    "en": "Five worksheets for the person who leads security in an organisation, from the first 90 days to the brief that goes to the board."
+    "ar": "من أول 90 يوما لك في المنصب إلى موجز مجلس الإدارة.",
+    "en": "From your first 90 days in the job to the brief for the board."
    },
+   "more": "خمس أوراق عمل لمن يقود أمن المعلومات في مؤسسته، من خطة أول 90 يوما إلى الموجز الذي يعرض على المجلس. Five worksheets for the person who leads security in an organization, from the first 90 days to the brief that goes to the board.",
    "site": "https://siteq8.github.io/cyberstrategy-workbench/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/cyberstrategy-workbench/about/ar/",
+    "en": "https://siteq8.github.io/cyberstrategy-workbench/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -1015,11 +1213,15 @@
     "en": "Daily Ayah"
    },
    "what": {
-    "ar": "آية اليوم صفحة تعرض كل يوم آية واحدة بالرسم العثماني مع ترجمة معناها بالإنجليزية، ومنها تقرأ سور القرآن كلها.",
-    "en": "Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read."
+    "ar": "آية كل يوم.",
+    "en": "One verse a day."
    },
+   "more": "آية اليوم صفحة تعرض كل يوم آية واحدة بالرسم العثماني مع ترجمة معناها بالإنجليزية، ومنها تقرأ سور القرآن كلها. Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read.",
    "site": "https://siteq8.github.io/daily-ayah/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/daily-ayah/about/",
+    "en": "https://siteq8.github.io/daily-ayah/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -1033,11 +1235,15 @@
     "en": "Digital inventory"
    },
    "what": {
-    "ar": "أداة تجرد بها الأسرة حساباتها وأجهزتها، فتحدد من يستلم كل أصل وماذا يراد له وأين حفظت طريقة الدخول إليه، ثم تطبع ورقة تحفظ مع الوصية ودليلا للأهل.",
-    "en": "A tool for a family to list its accounts and devices, who receives each one and where the way in is kept. It prints a sheet to keep with the will and a guide for the first days."
+    "ar": "حسابات العائلة وأجهزتها ومن يستلمها، في ورقة تحفظ مع الوصية.",
+    "en": "The family’s accounts and devices and who receives them, on a sheet to keep with the will."
    },
+   "more": "أداة تجرد بها الأسرة حساباتها وأجهزتها، فتحدد من يستلم كل أصل وماذا يراد له وأين حفظت طريقة الدخول إليه، ثم تطبع ورقة تحفظ مع الوصية ودليلا للأهل. A tool for a family to list its accounts and devices, who receives each one and where the way in is kept. It prints a sheet to keep with the will and a guide for the first days.",
    "site": "https://siteq8.github.io/digital-inventory/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/digital-inventory/about/",
+    "en": "https://siteq8.github.io/digital-inventory/about/en/"
+   },
    "lang": "ar",
    "topic": "learn",
    "mark": true,
@@ -1051,13 +1257,17 @@
     "en": "Diwan"
    },
    "what": {
-    "ar": "يجمع ديوان سجلات الفريق الأمني الصغير في صفحة واحدة، من المخاطر والأصول إلى الحوادث والموردين وخطة العمل، وفيه مسودات ثماني سياسات وتقرير يرفع إلى الإدارة.",
-    "en": "Diwan keeps the registers of a small security team in one page, from risks and assets to incidents, vendors and actions, with drafts of eight policies and a report for leadership."
+    "ar": "سجلات فريق أمني صغير في صفحة واحدة، من المخاطر إلى السياسات.",
+    "en": "A small security team’s registers on one page, from risks to policies."
    },
+   "more": "يجمع ديوان سجلات الفريق الأمني الصغير في صفحة واحدة، من المخاطر والأصول إلى الحوادث والموردين وخطة العمل، وفيه مسودات ثماني سياسات وتقرير يرفع إلى الإدارة. Diwan keeps the registers of a small security team in one page, from risks and assets to incidents, vendors and actions, with drafts of eight policies and a report for leadership.",
    "site": "https://siteq8.github.io/Diwan/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Diwan/about/ar/",
+    "en": "https://siteq8.github.io/Diwan/about/"
+   },
    "lang": "en",
-   "topic": "ai",
+   "topic": "arch",
    "mark": true,
    "book": null,
    "first": null
@@ -1068,11 +1278,15 @@
     "en": "Phishing Detector"
    },
    "what": {
-    "ar": "صفحة تلصق فيها قائمة بأسماء النطاقات وتكتب العلامات التي تحميها، فتبين لك الأسماء التي تقلدها وطريقة كل منها.",
-    "en": "Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how."
+    "ar": "الصق قائمة نطاقات، وتعرف أيها يقلد اسمك وبأي حيلة.",
+    "en": "Paste a list of domains and see which ones imitate your name, and by what trick."
    },
+   "more": "صفحة تلصق فيها قائمة بأسماء النطاقات وتكتب العلامات التي تحميها، فتبين لك الأسماء التي تقلدها وطريقة كل منها. Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how.",
    "site": "https://siteq8.github.io/domain-squatting/",
-   "about": true,
+   "how": {
+    "en": "https://siteq8.github.io/domain-squatting/about/",
+    "ar": "https://siteq8.github.io/domain-squatting/about/ar/"
+   },
    "lang": "en",
    "topic": "phish",
    "mark": true,
@@ -1086,11 +1300,15 @@
     "en": "Dua Collection"
    },
    "what": {
-    "ar": "مجموعة الأدعية صفحة فيها 337 دعاء وذكرا من القرآن والسنة وحصن المسلم، مرتبة في 19 بابا ومع كل منها مصدره.",
-    "en": "Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one."
+    "ar": "أدعية من القرآن والسنة ومع كل دعاء مصدره.",
+    "en": "Supplications from the Quran and Sunnah, each with its source."
    },
+   "more": "مجموعة الأدعية صفحة فيها 337 دعاء وذكرا من القرآن والسنة وحصن المسلم، مرتبة في 19 بابا ومع كل منها مصدره. Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one.",
    "site": "https://siteq8.github.io/duaarepo/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/duaarepo/about/",
+    "en": "https://siteq8.github.io/duaarepo/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -1103,11 +1321,15 @@
     "en": "FalconOT"
    },
    "what": {
-    "ar": "قائمة بأجهزة المصنع مرتبة على مستويات نموذج بيردو، تبين نقاط الضعف في كل جهاز، وتكتب لمن يؤمن الشبكات الصناعية خطة فحص بطيئة يراجعها قبل أن يشغلها.",
-    "en": "A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it."
+    "ar": "أجهزة المصنع مرتبة على مستويات بيردو، ونقطة الضعف في كل منها.",
+    "en": "The plant’s devices by Purdue level, and the weakness of each."
    },
+   "more": "قائمة بأجهزة المصنع مرتبة على مستويات نموذج بيردو، تبين نقاط الضعف في كل جهاز، وتكتب لمن يؤمن الشبكات الصناعية خطة فحص بطيئة يراجعها قبل أن يشغلها. A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.",
    "site": "https://siteq8.github.io/FalconOT/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/FalconOT/about/ar/",
+    "en": "https://siteq8.github.io/FalconOT/about/"
+   },
    "lang": "en",
    "topic": "ot",
    "mark": true,
@@ -1120,11 +1342,15 @@
     "en": "Field Manual"
    },
    "what": {
-    "ar": "Field Manual مرجع أوامر للفريقين الأزرق والأحمر، تبحث فيه باسم الأداة أو بجزء من الأمر وتنسخ ما تحتاج إليه، ويعمل من غير اتصال بالإنترنت.",
-    "en": "Field Manual is a command reference for blue and red teams, in the browser and in the terminal, and it works without a connection."
+    "ar": "دليل أوامر ترجع إليه وقت العمل، ويعمل بلا إنترنت.",
+    "en": "The command you need in the middle of the job, and it works offline."
    },
+   "more": "Field Manual مرجع أوامر للفريقين الأزرق والأحمر، تبحث فيه باسم الأداة أو بجزء من الأمر وتنسخ ما تحتاج إليه، ويعمل من غير اتصال بالإنترنت. Field Manual is a command reference for blue and red teams, in the browser and in the terminal, and it works without a connection.",
    "site": "https://siteq8.github.io/field-manual/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/field-manual/about/ar/",
+    "en": "https://siteq8.github.io/field-manual/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1138,11 +1364,15 @@
     "en": "Ghirbal"
    },
    "what": {
-    "ar": "غربال أداة للمحلل يلصق فيها سجلا أو تقريرا أو رسالة مشبوهة، فتستخرج منها مؤشرات الاختراق مرتبة بأنواعها وتكتبها كتابة آمنة لا تفتح بالضغط.",
-    "en": "Ghirbal is for analysts. Paste a log, a report or a suspicious email and it picks out the indicators of compromise, sorted by type and written so that nobody can click them."
+    "ar": "الصق السجل أو الرسالة فيستخرج لك العناوين والروابط والبصمات.",
+    "en": "Paste a log or an email and it pulls out the addresses, links and hashes."
    },
+   "more": "غربال أداة للمحلل يلصق فيها سجلا أو تقريرا أو رسالة مشبوهة، فتستخرج منها مؤشرات الاختراق مرتبة بأنواعها وتكتبها كتابة آمنة لا تفتح بالضغط. Ghirbal is for analysts. Paste a log, a report or a suspicious email and it picks out the indicators of compromise, sorted by type and written so that nobody can click them.",
    "site": "https://siteq8.github.io/Ghirbal/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Ghirbal/about/ar/",
+    "en": "https://siteq8.github.io/Ghirbal/about/"
+   },
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -1159,8 +1389,9 @@
     "ar": "تدريبات الكتاب العربي وقوائم التحقق وموقعه.",
     "en": "The labs, checklists and website of the Arabic reference book."
    },
+   "more": "تدريبات الكتاب العربي وقوائم التحقق وموقعه. The labs, checklists and website of the Arabic reference book.",
    "site": "https://gulfcyber.3li.info/",
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -1173,13 +1404,17 @@
     "en": "HardHat"
    },
    "what": {
-    "ar": "HardHat أداة لمدير الخوادم تفحص خادم Red Hat على 127 نقطة من معيار CIS وتكتب تقريرا بها، ثم تعالج ما يمكن علاجه إذا أذنت لها.",
-    "en": "HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can."
+    "ar": "افحص خادم Red Hat على معيار CIS، وأصلح منه ما تختاره.",
+    "en": "Check a Red Hat server against the CIS Benchmark, and close the findings you choose."
    },
+   "more": "HardHat أداة لمدير الخوادم تفحص خادم Red Hat على 127 نقطة من معيار CIS وتكتب تقريرا بها، ثم تعالج ما يمكن علاجه إذا أذنت لها. HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.",
    "site": "https://siteq8.github.io/HardHat/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/HardHat/about/ar/",
+    "en": "https://siteq8.github.io/HardHat/about/"
+   },
    "lang": "en",
-   "topic": "app",
+   "topic": "net",
    "mark": true,
    "book": null,
    "first": null
@@ -1190,11 +1425,15 @@
     "en": "HardNix"
    },
    "what": {
-    "ar": "أمر بلغة Bash يقرأ إعدادات خادم لينكس ويعرضها على 107 فحوص في 12 مجموعة، ثم يعطي الخادم درجة من 100 دون أن يغير فيه شيئا.",
-    "en": "HardNix is a Bash script that reads the settings of a Linux host, holds them against 107 checks and gives the host a score out of 100. It changes nothing on the host."
+    "ar": "درجة من 100 لأمان خادم لينكس، وسبب كل نقطة خسرها.",
+    "en": "A score out of 100 for a Linux server, with the reason for every point."
    },
+   "more": "أمر بلغة Bash يقرأ إعدادات خادم لينكس ويعرضها على 107 فحوص في 12 مجموعة، ثم يعطي الخادم درجة من 100 دون أن يغير فيه شيئا. HardNix is a Bash script that reads the settings of a Linux host, holds them against 107 checks and gives the host a score out of 100. It changes nothing on the host.",
    "site": "https://siteq8.github.io/hardnix/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/hardnix/about/ar/",
+    "en": "https://siteq8.github.io/hardnix/about/"
+   },
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -1208,11 +1447,15 @@
     "en": "Hawqala"
    },
    "what": {
-    "ar": "الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال وعداد للذكر.",
-    "en": "Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it."
+    "ar": "معنى «لا حول ولا قوة إلا بالله» ومتى تقال، مع عداد.",
+    "en": "The meaning of “La hawla wa la quwwata illa billah” and when to say it, with a counter."
    },
+   "more": "الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال وعداد للذكر. Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it.",
    "site": "https://siteq8.github.io/Hawqala/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Hawqala/about/",
+    "en": "https://siteq8.github.io/Hawqala/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -1225,11 +1468,15 @@
     "en": "eWorld Help"
    },
    "what": {
-    "ar": "موقع يساعدك في مشكلات الحاسوب والهاتف والموقع الإلكتروني، فيه أدلة بالعربية والإنجليزية تتبعها بنفسك وسؤالان يقربانك من السبب.",
-    "en": "A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause."
+    "ar": "مشكلة في الكمبيوتر أو الهاتف؟ حلها بنفسك.",
+    "en": "A problem with your computer or phone? Fix it yourself."
    },
+   "more": "موقع يساعدك في مشكلات الحاسوب والهاتف والموقع الإلكتروني، فيه أدلة بالعربية والإنجليزية تتبعها بنفسك وسؤالان يقربانك من السبب. A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause.",
    "site": "https://help.eworldq8.com/",
-   "about": true,
+   "how": {
+    "ar": "https://help.eworldq8.com/about/ar/",
+    "en": "https://help.eworldq8.com/about/"
+   },
    "lang": "en",
    "topic": "people",
    "mark": true,
@@ -1243,11 +1490,15 @@
     "en": "Hisn"
    },
    "what": {
-    "ar": "حصن أداة لمهندس الأمن يصف فيها النظام في سطور قليلة، فترسم مناطقه وجدرانها والبيانات التي تنتقل بينها، ثم تبين كل موضع لم يذكر له ضابط.",
-    "en": "Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their walls and the data between them, then lists every place that names no control."
+    "ar": "اكتب نظامك في سطور، فيرسمه لك ويشير إلى ما نسيت حمايته.",
+    "en": "Write your system in a few lines. It draws it and points at what you forgot to protect."
    },
+   "more": "حصن أداة لمهندس الأمن يصف فيها النظام في سطور قليلة، فترسم مناطقه وجدرانها والبيانات التي تنتقل بينها، ثم تبين كل موضع لم يذكر له ضابط. Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their walls and the data between them, then lists every place that names no control.",
    "site": "https://siteq8.github.io/Hisn/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Hisn/about/ar/",
+    "en": "https://siteq8.github.io/Hisn/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -1260,30 +1511,14 @@
     "en": "ics-iot-ot-framework"
    },
    "what": {
-    "ar": "عشرون ضابطا وقائمة فحص من 64 سطرا ودليل عملي خطوة بخطوة لتحصين خادم SCADA، كتبت لينقلها من يؤمن المصنع إلى معياره الداخلي، وتعينه على ملء القائمة أداتان صغيرتان بلغة بايثون.",
-    "en": "Twenty controls, a checklist of 64 lines and a step-by-step guide for a SCADA server, written so that the people who secure a plant can copy them into its own standard. Two small Python tools help to fill the checklist."
+    "ar": "ضوابط جاهزة لتحصين خادم SCADA تنقلها إلى معيار مصنعك.",
+    "en": "Controls for hardening a SCADA server, ready to copy into your plant’s own standard."
    },
+   "more": "عشرون ضابطا وقائمة فحص من 64 سطرا ودليل عملي خطوة بخطوة لتحصين خادم SCADA، كتبت لينقلها من يؤمن المصنع إلى معياره الداخلي، وتعينه على ملء القائمة أداتان صغيرتان بلغة بايثون. Twenty controls, a checklist of 64 lines and a step-by-step guide for a SCADA server, written so that the people who secure a plant can copy them into its own standard. Two small Python tools help to fill the checklist.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "ot",
-   "mark": true,
-   "book": null,
-   "first": null
-  },
-  {
-   "repo": "InfoSecPython",
-   "name": {
-    "en": "InfoSecPython"
-   },
-   "what": {
-    "ar": "InfoSecPython صفحة تدل على أدوات أمن المعلومات المكتوبة بلغة بايثون، وليس فيها شيفرة.",
-    "en": "InfoSecPython is a page that points to the security tools written in Python, and holds no code."
-   },
-   "site": null,
-   "about": false,
-   "lang": "en",
-   "topic": "test",
    "mark": true,
    "book": null,
    "first": null
@@ -1294,13 +1529,14 @@
     "en": "InfraCode"
    },
    "what": {
-    "ar": "أداة تقرأ وصف البنية التحتية من ملف فتدققه وتعرض ما سيتغير وتكشف أخطاءه الأمنية، ولا تنشئ شيئا في السحابة، لذلك تصلح لمن يتعلم البنية التحتية كشفرة أو يعلمها أو يجرب تصميما قبل تنفيذه.",
-    "en": "InfraCode reads a description of infrastructure from a file, checks it, shows what would change and finds the security mistakes in it. It creates nothing in a cloud, so it is a safe place to learn, to teach, or to try a design."
+    "ar": "اكتب بنيتك السحابية في ملف واكتشف أخطاءها قبل أن تنشئ شيئا.",
+    "en": "Write your cloud setup in a file and find its mistakes before anything is created."
    },
+   "more": "أداة تقرأ وصف البنية التحتية من ملف فتدققه وتعرض ما سيتغير وتكشف أخطاءه الأمنية، ولا تنشئ شيئا في السحابة، لذلك تصلح لمن يتعلم البنية التحتية كشفرة أو يعلمها أو يجرب تصميما قبل تنفيذه. InfraCode reads a description of infrastructure from a file, checks it, shows what would change and finds the security mistakes in it. It creates nothing in a cloud, so it is a safe place to learn, to teach, or to try a design.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
-   "topic": "arch",
+   "topic": "app",
    "mark": true,
    "book": null,
    "first": null
@@ -1311,11 +1547,15 @@
     "en": "KaliMCP"
    },
    "what": {
-    "ar": "KaliMCP خادم صغير يضع 28 أداة من Kali Linux خلف عنوان واحد، فيستدعيها برنامج أو نموذج لغوي بأسمائها، وهو للتدريب والاختبارات المصرح بها.",
-    "en": "KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests."
+    "ar": "شغل أدوات Kali من برنامجك أو من نموذج لغوي.",
+    "en": "Run Kali’s tools from a script or a language model."
    },
+   "more": "KaliMCP خادم صغير يضع 28 أداة من Kali Linux خلف عنوان واحد، فيستدعيها برنامج أو نموذج لغوي بأسمائها، وهو للتدريب والاختبارات المصرح بها. KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.",
    "site": "https://siteq8.github.io/KaliMCP/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/KaliMCP/about/ar/",
+    "en": "https://siteq8.github.io/KaliMCP/about/"
+   },
    "lang": "en",
    "topic": "ai",
    "mark": true,
@@ -1329,11 +1569,15 @@
     "en": "Kashif"
    },
    "what": {
-    "ar": "كاشف صفحة تلصق فيها شيفرة أو سجلا أو محادثة قبل أن ترسلها، فتدلك على ما تتعرف عليه من مفاتيح وكلمات مرور وأرقام بطاقات وتبين ما تفعله بكل منها، والفحص كله داخل متصفحك.",
-    "en": "Kashif is a page where you paste code, a log or a chat before you send it. It points to every key, password and card number it recognises and says what to do about each, and the scan stays in your browser."
+    "ar": "افحص النص قبل أن ترسله، فقد يكون فيه مفتاح سري أو رقم بطاقة.",
+    "en": "Check a text before you send it. There may be a key or a card number in it."
    },
+   "more": "كاشف صفحة تلصق فيها شيفرة أو سجلا أو محادثة قبل أن ترسلها، فتدلك على ما تتعرف عليه من مفاتيح وكلمات مرور وأرقام بطاقات وتبين ما تفعله بكل منها، والفحص كله داخل متصفحك. Kashif is a page where you paste code, a log or a chat before you send it. It points to every key, password and card number it recognizes and says what to do about each, and the scan stays in your browser.",
    "site": "https://siteq8.github.io/Kashif/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Kashif/about/ar/",
+    "en": "https://siteq8.github.io/Kashif/about/"
+   },
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -1346,11 +1590,12 @@
     "en": "Kuwait Financial & Fintech Frameworks"
    },
    "what": {
-    "ar": "قائمة بما تلتزم به البنوك وشركات المدفوعات في الكويت من أطر وقوانين ومعايير للأمن السيبراني، مرتبة بحسب الجهة التي أصدرتها، ومع كل وثيقة تاريخها والموضع الذي نشرت فيه.",
-    "en": "A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published."
+    "ar": "ما يلزم البنوك وشركات الدفع في الكويت من قوانين ومعايير، ومن أصدره وأين تجده.",
+    "en": "Which laws and standards bind banks and payment firms in Kuwait, who issued each and where to find it."
    },
+   "more": "قائمة بما تلتزم به البنوك وشركات المدفوعات في الكويت من أطر وقوانين ومعايير للأمن السيبراني، مرتبة بحسب الجهة التي أصدرتها، ومع كل وثيقة تاريخها والموضع الذي نشرت فيه. A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -1363,11 +1608,15 @@
     "en": "KW-OS"
    },
    "what": {
-    "ar": "دليل للمشاريع التي نشر مطورون في الكويت شيفرتها على GitHub، لمن يريد أن يتعلم منها أو يعرف ما يعمل عليه كل مطور.",
-    "en": "A directory of the projects that developers in Kuwait have published on GitHub, for anyone who wants to learn from them or see who works on what."
+    "ar": "ما ينشره المطورون في الكويت على GitHub.",
+    "en": "What developers in Kuwait publish on GitHub."
    },
+   "more": "دليل للمشاريع التي نشر مطورون في الكويت شيفرتها على GitHub، لمن يريد أن يتعلم منها أو يعرف ما يعمل عليه كل مطور. A directory of the projects that developers in Kuwait have published on GitHub, for anyone who wants to learn from them or see who works on what.",
    "site": "https://siteq8.github.io/KW-OS/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/KW-OS/about/ar/",
+    "en": "https://siteq8.github.io/KW-OS/about/"
+   },
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -1380,13 +1629,14 @@
     "en": "KWT5H13LD"
    },
    "what": {
-    "ar": "أداة من سطر الأوامر تفحص خادم لينكس وشبكته وحساباته السحابية في 30 وحدة، وتكتب ما يحتاج إلى مراجعة دون أن تغير أي إعداد.",
-    "en": "KWT5H13LD is a command-line tool that checks a Linux server, its network and its cloud accounts in 30 modules, and reports what needs a look without changing any setting."
+    "ar": "يفحص خادم لينكس وشبكته وحساباته السحابية ولا يغير فيها شيئا.",
+    "en": "Checks a Linux server, its network and its cloud accounts, and changes nothing."
    },
+   "more": "أداة من سطر الأوامر تفحص خادم لينكس وشبكته وحساباته السحابية في 30 وحدة، وتكتب ما يحتاج إلى مراجعة دون أن تغير أي إعداد. KWT5H13LD is a command-line tool that checks a Linux server, its network and its cloud accounts in 30 modules, and reports what needs a look without changing any setting.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
-   "topic": "phish",
+   "topic": "net",
    "mark": true,
    "book": null,
    "first": null
@@ -1397,11 +1647,15 @@
     "en": "KWTWatch"
    },
    "what": {
-    "ar": "صفحة تقرأ ما تعلنه عصابات الفدية عن ضحاياها وتضع ما يخص الخليج العربي في أعلاها، وفيها دليل بالمجموعات وما قالته التقارير المنشورة عن كل منها.",
-    "en": "KWTWatch is a page that reads what ransomware groups claim, puts the Gulf first and keeps a directory of groups with what public reports say about each one."
+    "ar": "ما تعلنه عصابات الفدية عن ضحاياها، والخليج العربي أولا.",
+    "en": "What ransomware groups claim about their victims, with the Gulf first."
    },
+   "more": "صفحة تقرأ ما تعلنه عصابات الفدية عن ضحاياها وتضع ما يخص الخليج العربي في أعلاها، وفيها دليل بالمجموعات وما قالته التقارير المنشورة عن كل منها. KWTWatch is a page that reads what ransomware groups claim, puts the Gulf first and keeps a directory of groups with what public reports say about each one.",
    "site": "https://siteq8.github.io/KWTWatch/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/KWTWatch/about/ar/",
+    "en": "https://siteq8.github.io/KWTWatch/about/"
+   },
    "lang": "en",
    "topic": "phish",
    "mark": true,
@@ -1414,11 +1668,12 @@
     "en": "LANEye"
    },
    "what": {
-    "ar": "تراقب LANEye شبكة فرعية واحدة، فتسجل الأجهزة التي تجيب فيها وتحفظ ما رأته في قاعدة بيانات محلية، وترسل تنبيها حين يظهر جهاز جديد أو يغيب جهاز معروف.",
-    "en": "LANEye watches one subnet. It lists the hosts that answer, keeps what it has seen in a local database, and sends a message when a new one appears or a known one stops answering."
+    "ar": "رسالة تصلك حين يدخل شبكتك جهاز جديد.",
+    "en": "A message when a new device joins your network."
    },
+   "more": "تراقب LANEye شبكة فرعية واحدة، فتسجل الأجهزة التي تجيب فيها وتحفظ ما رأته في قاعدة بيانات محلية، وترسل تنبيها حين يظهر جهاز جديد أو يغيب جهاز معروف. LANEye watches one subnet. It lists the hosts that answer, keeps what it has seen in a local database, and sends a message when a new one appears or a known one stops answering.",
    "site": "https://siteq8.github.io/LANEye/",
-   "about": true,
+   "how": null,
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -1431,11 +1686,15 @@
     "en": "LeakHound"
    },
    "what": {
-    "ar": "أداة بلغة بايثون تبحث عن المفاتيح وكلمات المرور المنسية في الشيفرة وفي تاريخها على git، فتدل على الملف والسطر وتخفي أكثر السر في تقريرها.",
-    "en": "LeakHound is a Python tool that looks for keys and passwords left behind in code and in its git history. It points to the file and the line, and hides most of the secret in its report."
+    "ar": "حذفت المفتاح من الملف، فهل بقي في تاريخ git؟ هذا الأمر يجده.",
+    "en": "You deleted the key from the file. This finds it in the git history."
    },
+   "more": "أداة بلغة بايثون تبحث عن المفاتيح وكلمات المرور المنسية في الشيفرة وفي تاريخها على git، فتدل على الملف والسطر وتخفي أكثر السر في تقريرها. LeakHound is a Python tool that looks for keys and passwords left behind in code and in its git history. It points to the file and the line, and hides most of the secret in its report.",
    "site": null,
-   "about": false,
+   "how": {
+    "en": "https://github.3li.info/leakhound/",
+    "ar": "https://github.3li.info/leakhound/ar/"
+   },
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -1448,11 +1707,15 @@
     "en": "LLM-DFIR"
    },
    "what": {
-    "ar": "LLM-DFIR أداة للمحقق الرقمي تجد ما تتركه أدوات النماذج اللغوية في الجهاز من محادثات ومفاتيح وسجلات، ثم ترتبه له في قضية واحدة.",
-    "en": "LLM-DFIR is for the digital investigator. It finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case."
+    "ar": "ماذا تركت أدوات الذكاء الاصطناعي على الجهاز؟ يجمع محادثاتها ومفاتيحها وسجلاتها في ملف قضية واحد.",
+    "en": "What AI tools leave on a machine, their chats, keys and logs, gathered into one case."
    },
+   "more": "LLM-DFIR أداة للمحقق الرقمي تجد ما تتركه أدوات النماذج اللغوية في الجهاز من محادثات ومفاتيح وسجلات، ثم ترتبه له في قضية واحدة. LLM-DFIR is for the digital investigator. It finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case.",
    "site": "https://siteq8.github.io/LLM-DFIR/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/LLM-DFIR/about/ar/",
+    "en": "https://siteq8.github.io/LLM-DFIR/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1465,11 +1728,12 @@
     "en": "M365-Defender-Hunting"
    },
    "what": {
-    "ar": "ستة وخمسون استعلاما بلغة KQL يبحث بها المحلل عن أثر الهجوم في سجلات Microsoft Defender وMicrosoft Sentinel، من أجهزة الصراف والبريد إلى تسجيل الدخول والملفات المشتركة.",
-    "en": "Fifty-six queries in KQL with which an analyst looks for the trace of an attack in Microsoft Defender and Microsoft Sentinel, from ATMs and mail to sign-ins and shared files."
+    "ar": "استعلامات جاهزة تبحث بها عن المهاجم في Defender وSentinel.",
+    "en": "Ready queries for finding an attacker in Defender and Sentinel."
    },
+   "more": "ستة وخمسون استعلاما بلغة KQL يبحث بها المحلل عن أثر الهجوم في سجلات Microsoft Defender وMicrosoft Sentinel، من أجهزة الصراف والبريد إلى تسجيل الدخول والملفات المشتركة. Fifty-six queries in KQL with which an analyst looks for the trace of an attack in Microsoft Defender and Microsoft Sentinel, from ATMs and mail to sign-ins and shared files.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1482,11 +1746,12 @@
     "en": "M365-Defender-Kuwait-Hunting"
    },
    "what": {
-    "ar": "خمسون استعلاما بلغة KQL تبحث في سجلات Microsoft Defender وMicrosoft Sentinel عن الاحتيال الموجه إلى الكويت، من رسالة باسم وزارة أو بنك إلى رقم مدني ظهر في غير مكانه.",
-    "en": "Fifty queries in KQL that search Microsoft Defender and Microsoft Sentinel for fraud aimed at Kuwait, from a message in the name of a ministry or a bank to a Civil ID in the wrong place."
+    "ar": "استعلامات جاهزة تكشف الاحتيال الموجه إلى الكويت، من رسائل البنوك المزيفة إلى تسرب الرقم المدني.",
+    "en": "Ready queries for fraud aimed at Kuwait, from fake bank messages to exposed Civil IDs."
    },
+   "more": "خمسون استعلاما بلغة KQL تبحث في سجلات Microsoft Defender وMicrosoft Sentinel عن الاحتيال الموجه إلى الكويت، من رسالة باسم وزارة أو بنك إلى رقم مدني ظهر في غير مكانه. Fifty queries in KQL that search Microsoft Defender and Microsoft Sentinel for fraud aimed at Kuwait, from a message in the name of a ministry or a bank to a Civil ID in the wrong place.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1499,11 +1764,12 @@
     "en": "M365-PCI-Kuwait-Scanner"
    },
    "what": {
-    "ar": "كاشف بلغة بايثون يبحث في نصوص الملفات عن أرقام البطاقات وبيانات الشريط المغناطيسي ورمز التحقق والآيبان الكويتي، ويخفي الأرقام في نتائجه، أما ما يصله بخدمات Microsoft 365 فيكتبه من يستخدمه.",
-    "en": "A detector in Python that searches the text of files for card numbers, the magnetic stripe, the code on the back and the Kuwaiti IBAN, and hides the digits in its results. The connection to Microsoft 365 is left to whoever uses it."
+    "ar": "يجد أرقام البطاقات وأرقام الآيبان الكويتية المنسية داخل الملفات.",
+    "en": "Finds card numbers and Kuwaiti IBANs forgotten inside files."
    },
+   "more": "كاشف بلغة بايثون يبحث في نصوص الملفات عن أرقام البطاقات وبيانات الشريط المغناطيسي ورمز التحقق والآيبان الكويتي، ويخفي الأرقام في نتائجه، أما ما يصله بخدمات Microsoft 365 فيكتبه من يستخدمه. A detector in Python that searches the text of files for card numbers, the magnetic stripe, the code on the back and the Kuwaiti IBAN, and hides the digits in its results. The connection to Microsoft 365 is left to whoever uses it.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1516,11 +1782,12 @@
     "en": "m365-pci-pan-hunt"
    },
    "what": {
-    "ar": "استعلامات بلغة KQL تبحث عن أرقام البطاقات في سجلات Microsoft Defender، في عنوان رسالة أو اسم ملف أو رابط أو سطر أوامر، وهي مواضع يمر بها الرقم ولا يعدها أحد من بيانات البطاقات.",
-    "en": "Queries in KQL that look for card numbers in the logs of Microsoft Defender: in a subject line, a file name, a link or a command line. A number passes through these places and nobody counts them as card data."
+    "ar": "هل مر رقم بطاقة في عنوان رسالة أو اسم ملف؟ هذه الاستعلامات تكشفه.",
+    "en": "Did a card number pass through a subject line or a file name? Queries that catch it."
    },
+   "more": "استعلامات بلغة KQL تبحث عن أرقام البطاقات في سجلات Microsoft Defender، في عنوان رسالة أو اسم ملف أو رابط أو سطر أوامر، وهي مواضع يمر بها الرقم ولا يعدها أحد من بيانات البطاقات. Queries in KQL that look for card numbers in the logs of Microsoft Defender: in a subject line, a file name, a link or a command line. A number passes through these places and nobody counts them as card data.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1534,11 +1801,15 @@
     "en": "MAI"
    },
    "what": {
-    "ar": "نموذج بالعربية والإنجليزية لتطبيق يجمع شركات توصيل الماء في الكويت، تختار منه الشركة والمنتج ثم تتابع طلبك.",
-    "en": "A prototype, in Arabic and English, of an app that brings the water delivery companies of Kuwait together. You choose a company and a product, then follow the order."
+    "ar": "تطبيق واحد تطلب منه الماء من شركات التوصيل، وهو نموذج تجريبي.",
+    "en": "Order drinking water from one app. A prototype."
    },
+   "more": "نموذج بالعربية والإنجليزية لتطبيق يجمع شركات توصيل الماء في الكويت، تختار منه الشركة والمنتج ثم تتابع طلبك. A prototype, in Arabic and English, of an app that brings the water delivery companies of Kuwait together. You choose a company and a product, then follow the order.",
    "site": "https://siteq8.github.io/MAI/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/MAI/about/",
+    "en": "https://siteq8.github.io/MAI/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -1552,13 +1823,17 @@
     "en": "Manara"
    },
    "what": {
-    "ar": "تضم منارة 12 درسا قصيرا في أمن المعلومات للمبتدئين، يشرح كل درس فكرة ثم يعطيك ما تجربه بيدك في المتصفح، وينتهي بالعادة التي تحميك.",
-    "en": "Manara is twelve short security lessons for people who are starting out. Each one explains an idea, gives you something to try in the browser and ends with the habit that protects you."
+    "ar": "اثنا عشر درسا قصيرا تحمي بها نفسك، وفي كل درس شيء تجربه.",
+    "en": "Twelve short lessons on protecting yourself, each with something to try."
    },
+   "more": "تضم منارة 12 درسا قصيرا في أمن المعلومات للمبتدئين، يشرح كل درس فكرة ثم يعطيك ما تجربه بيدك في المتصفح، وينتهي بالعادة التي تحميك. Manara is twelve short security lessons for people who are starting out. Each one explains an idea, gives you something to try in the browser and ends with the habit that protects you.",
    "site": "https://siteq8.github.io/Manara/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Manara/about/ar/",
+    "en": "https://siteq8.github.io/Manara/about/"
+   },
    "lang": "en",
-   "topic": "app",
+   "topic": "learn",
    "mark": true,
    "book": null,
    "first": null
@@ -1570,11 +1845,15 @@
     "en": "Marsad"
    },
    "what": {
-    "ar": "مرصد أداة لفريق إدارة الثغرات في المؤسسة، تأخذ نتائج الفحص وترتبها بحسب أهمية الجهاز الذي وجدت عليه، وتحدد لكل ثغرة موعدا لإصلاحها وتظهر ما تأخر منها.",
-    "en": "Marsad is for the team that manages vulnerabilities in an organisation. It takes in scan results, ranks each finding by the asset it is on, gives it a date to be fixed by and shows what is late."
+    "ar": "أي ثغرة تعالج أولا؟ نتائج الفحص مرتبة بمواعيدها وما تأخر منها.",
+    "en": "Which vulnerability to fix first, by when, and what is already late."
    },
+   "more": "مرصد أداة لفريق إدارة الثغرات في المؤسسة، تأخذ نتائج الفحص وترتبها بحسب أهمية الجهاز الذي وجدت عليه، وتحدد لكل ثغرة موعدا لإصلاحها وتظهر ما تأخر منها. Marsad is for the team that manages vulnerabilities in an organisation. It takes in scan results, ranks each finding by the asset it is on, gives it a date to be fixed by and shows what is late.",
    "site": "https://siteq8.github.io/Marsad/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Marsad/about/ar/",
+    "en": "https://siteq8.github.io/Marsad/about/"
+   },
    "lang": "en",
    "topic": "intel",
    "mark": true,
@@ -1587,11 +1866,15 @@
     "en": "MCP-CTF-Demo"
    },
    "what": {
-    "ar": "MCP-CTF-Demo خادم صغير فيه ستة فحوص أمنية يستدعيها نموذج لغوي بأسمائها، وتعرض صفحته جولة واحدة منها خطوة بخطوة، فترى ما يطلبه الوكيل وما يراه المدافع.",
-    "en": "MCP-CTF-Demo is a small server with six security checks that a language model can call by name. Its page shows one run of them, with what the agent asks and what the defender sees."
+    "ar": "شاهد وكيلا ذكيا يفحص هدفا خطوة خطوة، وما يراه المدافع.",
+    "en": "Watch an AI agent test a target step by step, and what the defender sees."
    },
+   "more": "MCP-CTF-Demo خادم صغير فيه ستة فحوص أمنية يستدعيها نموذج لغوي بأسمائها، وتعرض صفحته جولة واحدة منها خطوة بخطوة، فترى ما يطلبه الوكيل وما يراه المدافع. MCP-CTF-Demo is a small server with six security checks that a language model can call by name. Its page shows one run of them, with what the agent asks and what the defender sees.",
    "site": "https://siteq8.github.io/MCP-CTF-Demo/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/MCP-CTF-Demo/about/ar/",
+    "en": "https://siteq8.github.io/MCP-CTF-Demo/about/"
+   },
    "lang": "en",
    "topic": "ai",
    "mark": true,
@@ -1604,11 +1887,15 @@
     "en": "MGH-900"
    },
    "what": {
-    "ar": "موقع طلاب دورة MGH-900 في أساسيات GitHub، وفيه خطة اليوم وأربعة مختبرات وقائمة تحقق وأوامر Git ومعاني المصطلحات.",
-    "en": "The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary."
+    "ar": "مواد دورة GitHub في يوم واحد.",
+    "en": "The materials of a one-day GitHub course."
    },
+   "more": "موقع طلاب دورة MGH-900 في أساسيات GitHub، وفيه خطة اليوم وأربعة مختبرات وقائمة تحقق وأوامر Git ومعاني المصطلحات. The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.",
    "site": "https://siteq8.github.io/mgh-900-github-foundations/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/mgh-900-github-foundations/about/ar/",
+    "en": "https://siteq8.github.io/mgh-900-github-foundations/about/"
+   },
    "lang": "en",
    "topic": "learn",
    "mark": true,
@@ -1622,11 +1909,15 @@
     "en": "Mimar"
    },
    "what": {
-    "ar": "معمار أداة لمن يصمم الأنظمة أو يراجع تصميمها، تكتب لها مناطق النظام ومكوناته وما يجري بينها من بيانات، فترسمه وتبين أين يضعف التصميم وكيف يعالج.",
-    "en": "Mimar is for people who design systems or review designs. You write the zones, the components and the data that moves between them, and it draws the system and shows where the design is weak and what fixes it."
+    "ar": "ارسم نظامك من نص، واعرف أين يضعف وكيف تعالجه.",
+    "en": "Draw your system from text, and see where it is weak and what fixes it."
    },
+   "more": "معمار أداة لمن يصمم الأنظمة أو يراجع تصميمها، تكتب لها مناطق النظام ومكوناته وما يجري بينها من بيانات، فترسمه وتبين أين يضعف التصميم وكيف يعالج. Mimar is for people who design systems or review designs. You write the zones, the components and the data that moves between them, and it draws the system and shows where the design is weak and what fixes it.",
    "site": "https://siteq8.github.io/Mimar/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Mimar/about/ar/",
+    "en": "https://siteq8.github.io/Mimar/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -1640,11 +1931,15 @@
     "en": "Naqsha"
    },
    "what": {
-    "ar": "نقشة أداة للمهندس الذي يريد مخططا يتغير مع نظامه، يكتب المكونات وما يصل بينها في بضعة أسطر، فترسمها مخططا يبحث فيه ويتتبع منه أثر كل مكون.",
-    "en": "Naqsha is for engineers who want a diagram that changes with the system. You write the parts and the arrows between them in a few lines, and it draws them as a diagram you can search and trace."
+    "ar": "مخططات تكتبها ولا ترسمها.",
+    "en": "Diagrams you write instead of draw."
    },
+   "more": "نقشة أداة للمهندس الذي يريد مخططا يتغير مع نظامه، يكتب المكونات وما يصل بينها في بضعة أسطر، فترسمها مخططا يبحث فيه ويتتبع منه أثر كل مكون. Naqsha is for engineers who want a diagram that changes with the system. You write the parts and the arrows between them in a few lines, and it draws them as a diagram you can search and trace.",
    "site": "https://siteq8.github.io/Naqsha/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Naqsha/about/ar/",
+    "en": "https://siteq8.github.io/Naqsha/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -1657,11 +1952,15 @@
     "en": "NCA ECC Crosswalk"
    },
    "what": {
-    "ar": "جدول يضع الضوابط الأساسية للأمن السيبراني في السعودية أمام ما يقابلها في خمسة أطر ومعايير دولية، لمن يحلل الفجوات أو يستعد لتدقيق.",
-    "en": "A table that sets the Saudi Essential Cybersecurity Controls beside the matching references in five international frameworks, for anyone planning a gap analysis or an audit."
+    "ar": "الضوابط الأساسية السعودية وما يقابلها في خمسة معايير دولية.",
+    "en": "Saudi Arabia’s ECC beside the matching clauses of five international standards."
    },
+   "more": "جدول يضع الضوابط الأساسية للأمن السيبراني في السعودية أمام ما يقابلها في خمسة أطر ومعايير دولية، لمن يحلل الفجوات أو يستعد لتدقيق. A table that sets the Saudi Essential Cybersecurity Controls beside the matching references in five international frameworks, for anyone planning a gap analysis or an audit.",
    "site": "https://siteq8.github.io/NCA-ECC-Crosswalk/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/NCA-ECC-Crosswalk/about/ar/",
+    "en": "https://siteq8.github.io/NCA-ECC-Crosswalk/about/"
+   },
    "lang": "en",
    "topic": "law",
    "mark": true,
@@ -1674,11 +1973,15 @@
     "en": "NetHawk"
    },
    "what": {
-    "ar": "NetHawk أداة لمحلل الأمن تقرأ ملف الحزم الملتقطة من الشبكة (pcap) وتعيد ترتيب الهجوم كما وقع: أي جهاز بدأه، وماذا فعل، ومتى.",
-    "en": "NetHawk is a tool for security analysts. It reads a packet capture and rebuilds the attack in it: which host started it, what it did, and when."
+    "ar": "أعطه تسجيلا لحركة الشبكة فيروي لك الهجوم بالترتيب.",
+    "en": "Give it a packet capture and it tells you the attack in order."
    },
+   "more": "NetHawk أداة لمحلل الأمن تقرأ ملف الحزم الملتقطة من الشبكة (pcap) وتعيد ترتيب الهجوم كما وقع: أي جهاز بدأه، وماذا فعل، ومتى. NetHawk is a tool for security analysts. It reads a packet capture and rebuilds the attack in it: which host started it, what it did, and when.",
    "site": "https://siteq8.github.io/NetHawk/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/NetHawk/about/ar/",
+    "en": "https://siteq8.github.io/NetHawk/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -1691,28 +1994,15 @@
     "en": "NetMap"
    },
    "what": {
-    "ar": "NetMap سجل لأصول تقنية المعلومات يعمل في المتصفح وتحفظ بياناته فيه، يدون الأجهزة وبرامجها وحساباتها وشبكاتها، وصاحب كل جهاز.",
-    "en": "NetMap is an IT asset register that runs in the browser and keeps its data there. It records devices, the software and accounts on them, their networks, and who has each one."
+    "ar": "سجل لأجهزة المؤسسة ومن في عهدته كل جهاز.",
+    "en": "A register of your devices and who holds each one."
    },
+   "more": "NetMap سجل لأصول تقنية المعلومات يعمل في المتصفح وتحفظ بياناته فيه، يدون الأجهزة وبرامجها وحساباتها وشبكاتها، وصاحب كل جهاز. NetMap is an IT asset register that runs in the browser and keeps its data there. It records devices, the software and accounts on them, their networks, and who has each one.",
    "site": "https://siteq8.github.io/NetMap/",
-   "about": true,
-   "lang": "en",
-   "topic": "net",
-   "mark": true,
-   "book": null,
-   "first": null
-  },
-  {
-   "repo": "nmap",
-   "name": {
-    "en": "The nmap index"
+   "how": {
+    "ar": "https://siteq8.github.io/NetMap/about/ar/",
+    "en": "https://siteq8.github.io/NetMap/about/"
    },
-   "what": {
-    "ar": "فهرس للأدوات التي تشغل nmap في هذا الحساب، وفيه ما تطلبه كل أداة منه والأمر الذي تبدأ به.",
-    "en": "An index of the tools in this account that run nmap, with what each one asks it for and the command that starts it."
-   },
-   "site": null,
-   "about": false,
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -1726,11 +2016,15 @@
     "en": "Nokhatha"
    },
    "what": {
-    "ar": "نوخذة يذكرك بصيانة البيت والسيارة وبتجديد الاشتراكات والأوراق، ومواعيده مضبوطة على مواسم الخليج العربي من سهيل إلى الكليبين.",
-    "en": "Nokhatha reminds you to look after your home and car and to renew subscriptions and documents, on dates set by the seasons of the Arabian Gulf."
+    "ar": "يذكرك بصيانة البيت والسيارة على مواسم الخليج العربي.",
+    "en": "Reminders for your home and car, set by the seasons of the Gulf."
    },
+   "more": "نوخذة يذكرك بصيانة البيت والسيارة وبتجديد الاشتراكات والأوراق، ومواعيده مضبوطة على مواسم الخليج العربي من سهيل إلى الكليبين. Nokhatha reminds you to look after your home and car and to renew subscriptions and documents, on dates set by the seasons of the Arabian Gulf.",
    "site": "https://nokhatha.3li.info/",
-   "about": true,
+   "how": {
+    "ar": "https://nokhatha.3li.info/about/",
+    "en": "https://nokhatha.3li.info/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -1743,11 +2037,15 @@
     "en": "OpenICS-Atlas"
    },
    "what": {
-    "ar": "أطلس لثمانية بروتوكولات تدار بها محطات الماء والكهرباء والمصانع والمباني، يبين لمن يحميها ما ينقص كل بروتوكول منها وكيف يحمى.",
-    "en": "An atlas of eight protocols that run water, power, factories and buildings. It shows the people who protect them what each protocol lacks and how to make up for it."
+    "ar": "ثمانية بروتوكولات تشغل المصانع والمحطات، وما ينقص كلا منها من حماية.",
+    "en": "Eight protocols that run plants, and the protection each one lacks."
    },
+   "more": "أطلس لثمانية بروتوكولات تدار بها محطات الماء والكهرباء والمصانع والمباني، يبين لمن يحميها ما ينقص كل بروتوكول منها وكيف يحمى. An atlas of eight protocols that run water, power, factories and buildings. It shows the people who protect them what each protocol lacks and how to make up for it.",
    "site": "https://siteq8.github.io/OpenICS-Atlas/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/OpenICS-Atlas/about/ar/",
+    "en": "https://siteq8.github.io/OpenICS-Atlas/about/"
+   },
    "lang": "en",
    "topic": "ot",
    "mark": true,
@@ -1760,11 +2058,12 @@
     "en": "OpenShift Secure Architecture"
    },
    "what": {
-    "ar": "ملفات إعداد لعنقود OpenShift يستقبل مدفوعات البطاقات، وهي تتبع عملية دفع واحدة من المتصفح إلى معالج البطاقات، فتفتح الاتصالات التي تحتاج إليها وتغلق ما سواها.",
-    "en": "Manifests for an OpenShift cluster that takes card payments. They follow one payment from the browser to the card processor, open the connections it needs and keep the rest closed."
+    "ar": "إعداد OpenShift لاستقبال بطاقات الدفع، لا يفتح من الاتصالات إلا ما تحتاجه العملية.",
+    "en": "An OpenShift setup for card payments that opens only the connections a payment needs."
    },
+   "more": "ملفات إعداد لعنقود OpenShift يستقبل مدفوعات البطاقات، وهي تتبع عملية دفع واحدة من المتصفح إلى معالج البطاقات، فتفتح الاتصالات التي تحتاج إليها وتغلق ما سواها. Manifests for an OpenShift cluster that takes card payments. They follow one payment from the browser to the card processor, open the connections it needs and keep the rest closed.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -1777,11 +2076,15 @@
     "en": "OSINT"
    },
    "what": {
-    "ar": "شاشة تدريب على جمع المعلومات من المصادر العلنية، تتتبع فيها اسما مشبوها من شهادته إلى تسجيله وعنوانه وبريده، وأمام كل جواب مصدره.",
-    "en": "OSINT is a practice console where you follow a suspicious name through its certificate, registration, address and mailbox, and see which public source gives each answer."
+    "ar": "تدرب على تتبع نطاق مشبوه من شهادته إلى بريده.",
+    "en": "Practise following a suspicious domain from its certificate to its mailbox."
    },
+   "more": "شاشة تدريب على جمع المعلومات من المصادر العلنية، تتتبع فيها اسما مشبوها من شهادته إلى تسجيله وعنوانه وبريده، وأمام كل جواب مصدره. OSINT is a practice console where you follow a suspicious name through its certificate, registration, address and mailbox, and see which public source gives each answer.",
    "site": "https://siteq8.github.io/osint/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/osint/about/ar/",
+    "en": "https://siteq8.github.io/osint/about/"
+   },
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -1794,11 +2097,12 @@
     "en": "OSINT Tools"
    },
    "what": {
-    "ar": "قائمة من 12 موقعا لمن يبدأ في جمع المعلومات من المصادر العلنية أو يدخل مسابقاتها، بعضها للتعلم وبعضها للبحث.",
-    "en": "OSINT Tools is a list of twelve sites for people who begin in open source intelligence or enter its competitions, some to learn from and some to look things up in."
+    "ar": "مواقع تبدأ منها البحث في المصادر العلنية.",
+    "en": "Sites to start from in open source research."
    },
+   "more": "قائمة من 12 موقعا لمن يبدأ في جمع المعلومات من المصادر العلنية أو يدخل مسابقاتها، بعضها للتعلم وبعضها للبحث. OSINT Tools is a list of twelve sites for people starting out in open source intelligence or entering its competitions, some to learn from and some to look things up in.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -1811,11 +2115,15 @@
     "en": "OTAUD"
    },
    "what": {
-    "ar": "أداة من سطر الأوامر تفحص جهازا واحدا في المصنع عبر الشبكة، فتبين ما يجيب من الخدمات الصناعية وما بقي من الخدمات القديمة وما العمل في كل منها، وهي لمن يؤمن المصنع ومعه إذن بفحصه.",
-    "en": "A command-line tool that checks one device of a plant from the network. It shows which industrial services answer, which old ones are still on and what to do about each, for people who secure a plant and may test it."
+    "ar": "ماذا يكشف جهاز التحكم لمن يسأله من الشبكة؟",
+    "en": "What a controller gives away to anyone who asks it over the network."
    },
+   "more": "أداة من سطر الأوامر تفحص جهازا واحدا في المصنع عبر الشبكة، فتبين ما يجيب من الخدمات الصناعية وما بقي من الخدمات القديمة وما العمل في كل منها، وهي لمن يؤمن المصنع ومعه إذن بفحصه. A command-line tool that checks one device of a plant from the network. It shows which industrial services answer, which old ones are still on and what to do about each, for people who secure a plant and may test it.",
    "site": "https://siteq8.github.io/OTAUD/gui/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/OTAUD/gui/about/ar/",
+    "en": "https://siteq8.github.io/OTAUD/gui/about/"
+   },
    "lang": "en",
    "topic": "ot",
    "mark": true,
@@ -1828,11 +2136,12 @@
     "en": "OWASP Top 10 Scanner"
    },
    "what": {
-    "ar": "برنامج بلغة بايثون يبدأ بمنافذ خادم الويب ثم يبحث فيه عن ثغرات ست فئات من العشر التي نشرتها OWASP عام 2021، ويحفظ ما وجده في ملف.",
-    "en": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file."
+    "ar": "فحص سريع لموقعك بحثا عن أشهر ثغرات الويب.",
+    "en": "A quick check of your site for the best-known web flaws."
    },
+   "more": "برنامج بلغة بايثون يبدأ بمنافذ خادم الويب ثم يبحث فيه عن ثغرات ست فئات من العشر التي نشرتها OWASP عام 2021، ويحفظ ما وجده في ملف. OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -1845,11 +2154,12 @@
     "en": "Password Cracking"
    },
    "what": {
-    "ar": "Password Cracking ورقة ملاحظات عن Hydra، وهو برنامج يجرب كلمات المرور واحدة بعد أخرى على خدمة تطلب الدخول، وفيها 13 أمرا لعشر خدمات.",
-    "en": "Password Cracking is a page of notes on Hydra, a program that tries passwords one after another on a login. It holds 13 commands for ten kinds of service."
+    "ar": "أوامر Hydra التي تحتاجها في المختبر.",
+    "en": "The Hydra commands you need in a lab."
    },
+   "more": "Password Cracking ورقة ملاحظات عن Hydra، وهو برنامج يجرب كلمات المرور واحدة بعد أخرى على خدمة تطلب الدخول، وفيها 13 أمرا لعشر خدمات. Password Cracking is a page of notes on Hydra, a program that tries passwords one after another on a login. It holds 13 commands for ten kinds of service.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -1862,11 +2172,12 @@
     "en": "PhishBOT"
    },
    "what": {
-    "ar": "أداة تفحص الرابط أو الرسالة وتبين درجة الاشتباه وأسبابها، ولها واجهة برمجة ولوحة متابعة وبوت في تيليجرام.",
-    "en": "PhishBOT checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot."
+    "ar": "أرسل إليه الرابط في تيليجرام فيرد عليك بدرجة الاشتباه وأسبابها.",
+    "en": "Send it a link on Telegram and it answers with how suspicious it is, and why."
    },
+   "more": "أداة تفحص الرابط أو الرسالة وتبين درجة الاشتباه وأسبابها، ولها واجهة برمجة ولوحة متابعة وبوت في تيليجرام. PhishBOT checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "phish",
    "mark": true,
@@ -1879,11 +2190,12 @@
     "en": "PhishHunter"
    },
    "what": {
-    "ar": "برنامج بلغة بايثون يفحص الرابط المشبوه من ستة جوانب، ويعطي كل جانب درجة مع أسبابها.",
-    "en": "PhishHunter is a Python program that looks at a suspicious link from six sides and gives each side a score with its reasons."
+    "ar": "يفحص الرابط المشبوه من ستة جوانب ويشرح درجته.",
+    "en": "Looks at a suspicious link from six sides and explains its score."
    },
+   "more": "برنامج بلغة بايثون يفحص الرابط المشبوه من ستة جوانب، ويعطي كل جانب درجة مع أسبابها. PhishHunter is a Python program that looks at a suspicious link from six sides and gives each side a score with its reasons.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "phish",
    "mark": true,
@@ -1896,11 +2208,15 @@
     "en": "Phishing Monitor"
    },
    "what": {
-    "ar": "صفحة تراقب الشهادات الجديدة وأسماء المواقع المسجلة حديثا، وتعرض ما يحمل منها كلمة تخصك مثل اسم شركتك.",
-    "en": "Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company."
+    "ar": "كل شهادة جديدة أو نطاق جديد يحمل اسم شركتك.",
+    "en": "Every new certificate and new domain that carries your company’s name."
    },
+   "more": "صفحة تراقب الشهادات الجديدة وأسماء المواقع المسجلة حديثا، وتعرض ما يحمل منها كلمة تخصك مثل اسم شركتك. Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
    "site": "https://siteq8.github.io/phishing/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/phishing/about/ar/",
+    "en": "https://siteq8.github.io/phishing/about/"
+   },
    "lang": "en",
    "topic": "phish",
    "mark": true,
@@ -1913,11 +2229,15 @@
     "en": "PhishWatch"
    },
    "what": {
-    "ar": "أداة تتابع سجلات الشهادات لحظة بلحظة، فتلتقط أسماء المواقع التي تحمل اسم علامة تجارية تحميها وتعطي كل اسم درجة خطورة من 0 إلى 100.",
-    "en": "PhishWatch follows the public certificate logs, keeps the names that carry a brand you watch and gives each one a risk score from 0 to 100."
+    "ar": "يتابع سجلات الشهادات، ويعطي كل اسم يشبه علامتك درجة خطورة.",
+    "en": "Follows the certificate logs and scores every name that looks like your brand."
    },
+   "more": "أداة تتابع سجلات الشهادات لحظة بلحظة، فتلتقط أسماء المواقع التي تحمل اسم علامة تجارية تحميها وتعطي كل اسم درجة خطورة من 0 إلى 100. PhishWatch follows the public certificate logs, keeps the names that carry a brand you watch and gives each one a risk score from 0 to 100.",
    "site": "https://siteq8.github.io/PhishWatch/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/PhishWatch/about/ar/",
+    "en": "https://siteq8.github.io/PhishWatch/about/"
+   },
    "lang": "en",
    "topic": "phish",
    "mark": true,
@@ -1925,20 +2245,21 @@
    "first": null
   },
   {
-   "repo": "powershell",
+   "repo": null,
+   "id": "playbooks",
    "name": {
-    "en": "PowerShell Scripts"
+    "ar": "أدلة الاستجابة",
+    "en": "Playbooks"
    },
    "what": {
-    "ar": "PowerShell Scripts صفحة تدل على ثلاثة برامج لأنظمة ويندوز مكتوبة بلغة PowerShell، وليس فيها شيفرة.",
-    "en": "PowerShell Scripts is a page that points to three scripts for Windows, and holds no code."
+    "ar": "الساعات الأولى من خمس حوادث خطوة خطوة، من برامج الفدية إلى اختراق الحساب السحابي، بالإنجليزية.",
+    "en": "The first hours of five incidents, step by step, from ransomware to a compromised cloud account."
    },
-   "site": null,
-   "about": false,
+   "site": "https://github.com/SiteQ8/SiteQ8/tree/main/playbooks",
+   "topic": "soc",
    "lang": "en",
-   "topic": "net",
-   "mark": true,
-   "book": null,
+   "how": null,
+   "mark": false,
    "first": null
   },
   {
@@ -1947,11 +2268,15 @@
     "en": "PowerShield"
    },
    "what": {
-    "ar": "PowerShield أداة لمدير الخوادم تقرأ 126 إعدادا في خادم ويندوز وتبين القيمة التي ينبغي أن يكون عليها كل إعداد، ثم تغير 48 منها إذا طلبت ذلك.",
-    "en": "PowerShield is for administrators. It reads 126 settings of a Windows server, says what each should be and, when asked, changes 48 of them."
+    "ar": "يقرأ إعدادات خادم ويندوز ويبين لك الصحيح منها، ويعدل ما تختاره.",
+    "en": "Reads the settings of a Windows server, says what each should be and changes the ones you choose."
    },
+   "more": "PowerShield أداة لمدير الخوادم تقرأ 126 إعدادا في خادم ويندوز وتبين القيمة التي ينبغي أن يكون عليها كل إعداد، ثم تغير 48 منها إذا طلبت ذلك. PowerShield is for administrators. It reads 126 settings of a Windows server, says what each should be and, when asked, changes 48 of them.",
    "site": "https://siteq8.github.io/PowerShield/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/PowerShield/about/ar/",
+    "en": "https://siteq8.github.io/PowerShield/about/"
+   },
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -1964,11 +2289,15 @@
     "en": "PublicEye"
    },
    "what": {
-    "ar": "صفحة وأمر بلغة بايثون يسألان الخدمات العلنية عن نطاق أو عنوان أو اسم، ويضعان الأجوبة في مكان واحد، فترى جهتك كما يراها الغريب.",
-    "en": "PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organisation the way a stranger does."
+    "ar": "ابحث عن جهتك وانظر ما يعرفه الغريب عنها.",
+    "en": "Look your organisation up and see what a stranger sees."
    },
+   "more": "صفحة وأمر بلغة بايثون يسألان الخدمات العلنية عن نطاق أو عنوان أو اسم، ويضعان الأجوبة في مكان واحد، فترى جهتك كما يراها الغريب. PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organization the way a stranger does.",
    "site": "https://siteq8.github.io/PublicEye/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/PublicEye/about/ar/",
+    "en": "https://siteq8.github.io/PublicEye/about/"
+   },
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -1981,11 +2310,12 @@
     "en": "Python Network"
    },
    "what": {
-    "ar": "Python Network برنامجان صغيران بلغة بايثون لدروس الشبكات، يضبط الأول موجها باتصال Telnet ويبحث الآخر عن الأسماء الفرعية لنطاق.",
-    "en": "Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain."
+    "ar": "برنامجان صغيران لدروس الشبكات.",
+    "en": "Two scripts for networking lessons."
    },
+   "more": "Python Network برنامجان صغيران بلغة بايثون لدروس الشبكات، يضبط الأول موجها باتصال Telnet ويبحث الآخر عن الأسماء الفرعية لنطاق. Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -1998,11 +2328,12 @@
     "en": "Python Pentools"
    },
    "what": {
-    "ar": "Python Pentools برنامجان صغيران بلغة بايثون لأول خطوة في الاختبار، وهي معرفة ما يظهره الموقع لكل من يسأل: عنوانه وأسماؤه الفرعية وترويسات استجابته.",
-    "en": "Python Pentools is a small set of scripts for the first step of a test, finding out what a site shows to anyone who asks: its address, its subdomains and its response headers."
+    "ar": "أول ما تجمعه عن الموقع قبل اختباره.",
+    "en": "The first things to learn about a site before testing it."
    },
+   "more": "Python Pentools برنامجان صغيران بلغة بايثون لأول خطوة في الاختبار، وهي معرفة ما يظهره الموقع لكل من يسأل: عنوانه وأسماؤه الفرعية وترويسات استجابته. Python Pentools is a small set of scripts for the first step of a test, finding out what a site shows to anyone who asks: its address, its subdomains and its response headers.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -2016,11 +2347,15 @@
     "en": "Raqib"
    },
    "what": {
-    "ar": "راقب أداة لمن يدير السحابة في مؤسسته، تقرأ الصلاحيات في AWS وAzure وGCP وKubernetes ولا تغير فيها شيئا، وتبين إلى أين يصل المهاجم لو سرق أحد الحسابات.",
-    "en": "Raqib is for the team that runs the cloud in an organisation. It reads the permissions in AWS, Azure, GCP or Kubernetes, changes nothing, and shows how far an attacker would get with one stolen account."
+    "ar": "لو سرق حساب واحد في سحابتك، إلى أين يصل السارق؟",
+    "en": "If one account in your cloud is stolen, how far does the thief get?"
    },
+   "more": "راقب أداة لمن يدير السحابة في مؤسسته، تقرأ الصلاحيات في AWS وAzure وGCP وKubernetes ولا تغير فيها شيئا، وتبين إلى أين يصل المهاجم لو سرق أحد الحسابات. Raqib is for the team that runs the cloud in an organisation. It reads the permissions in AWS, Azure, GCP or Kubernetes, changes nothing, and shows how far an attacker would get with one stolen account.",
    "site": "https://siteq8.github.io/Raqib/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Raqib/about/ar/",
+    "en": "https://siteq8.github.io/Raqib/about/"
+   },
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -2034,11 +2369,12 @@
     "en": "S7aba"
    },
    "what": {
-    "ar": "سحابة تنظر إلى الحساب السحابي بعين من اخترقه، فتبين ما تراه الهوية المسروقة وكيف ترفع صلاحياتها وإلى أين يمكن أن تصل، وهي لمن يختبر حسابا يملكه أو معه إذن مكتوب باختباره.",
-    "en": "S7aba looks at a cloud account the way someone who broke into it would. It is for testing an account you own, or one you have written permission to test."
+    "ar": "انظر إلى حسابك السحابي بعين المخترق.",
+    "en": "See your cloud account the way an intruder would."
    },
+   "more": "سحابة تنظر إلى الحساب السحابي بعين من اخترقه، فتبين ما تراه الهوية المسروقة وكيف ترفع صلاحياتها وإلى أين يمكن أن تصل، وهي لمن يختبر حسابا يملكه أو معه إذن مكتوب باختباره. S7aba looks at a cloud account the way someone who broke into it would. It is for testing an account you own, or one you have written permission to test.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -2051,11 +2387,15 @@
     "en": "SAMA CSF Assessment"
    },
    "what": {
-    "ar": "ثمانية وخمسون سؤالا بالعربية والإنجليزية تقيس بها المؤسسة المالية نضج أمنها السيبراني وفق إطار البنك المركزي السعودي، فترى أين تقل عن الحد الأدنى.",
-    "en": "Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum."
+    "ar": "قس نضج مؤسستك على إطار البنك المركزي السعودي واعرف أين تقل عن الحد الأدنى.",
+    "en": "Measure your maturity against the Saudi Central Bank’s framework and see where you fall short."
    },
+   "more": "ثمانية وخمسون سؤالا بالعربية والإنجليزية تقيس بها المؤسسة المالية نضج أمنها السيبراني وفق إطار البنك المركزي السعودي، فترى أين تقل عن الحد الأدنى. Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum.",
    "site": "https://siteq8.github.io/sama-csf-assessment/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/sama-csf-assessment/about/",
+    "en": "https://siteq8.github.io/sama-csf-assessment/about/en/"
+   },
    "lang": "ar",
    "topic": "law",
    "mark": true,
@@ -2069,11 +2409,15 @@
     "en": "Scam Detective"
    },
    "what": {
-    "ar": "لعبة مجانية لكل من يحمل هاتفا، تعرض عليه رسائل ومكالمات كالتي تصله كل يوم ليحكم على كل منها، ثم تبين له ما كان يكشف المحتال.",
-    "en": "Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away."
+    "ar": "احتيال أم رسالة حقيقية؟ جرب عينك.",
+    "en": "Scam or genuine? Test your eye."
    },
+   "more": "لعبة مجانية لكل من يحمل هاتفا، تعرض عليه رسائل ومكالمات كالتي تصله كل يوم ليحكم على كل منها، ثم تبين له ما كان يكشف المحتال. Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away.",
    "site": "https://siteq8.github.io/scam-game/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/scam-game/about/",
+    "en": "https://siteq8.github.io/scam-game/about/en/"
+   },
    "lang": "ar",
    "topic": "learn",
    "mark": true,
@@ -2086,13 +2430,14 @@
     "en": "SecAudit"
    },
    "what": {
-    "ar": "أداة بلغة بايثون تفحص موقعا واحدا وتكتب عنه تقريرين، صفحة للمدير الذي يقرر وصفحة للمهندس الذي يصلح.",
-    "en": "SecAudit is a Python tool that assesses one web site and writes two reports about it, a page for the manager who decides and a page for the engineer who fixes."
+    "ar": "تقرير عن موقعك، صفحة للمدير وصفحة للمهندس.",
+    "en": "A report on your site, one page for the manager and one for the engineer."
    },
+   "more": "أداة بلغة بايثون تفحص موقعا واحدا وتكتب عنه تقريرين، صفحة للمدير الذي يقرر وصفحة للمهندس الذي يصلح. SecAudit is a Python tool that assesses one web site and writes two reports about it, a page for the manager who decides and a page for the engineer who fixes.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
-   "topic": "net",
+   "topic": "app",
    "mark": true,
    "book": null,
    "first": null
@@ -2103,11 +2448,15 @@
     "en": "SecOpsDash"
    },
    "what": {
-    "ar": "شاشة لنوبة العمل في مركز عمليات الأمن، فيها التنبيهات مرتبة بحسب خطورتها وما يفحص أولا في كل تنبيه، ثم مذكرة تسلم بها النوبة إلى التي بعدها.",
-    "en": "SecOpsDash is a screen for a shift in a security operations center. It has the alerts in order of severity, what to check first in each one, and a note to hand over to the next shift."
+    "ar": "شاشة نوبة المراقبة، من أشد تنبيه إلى ورقة التسليم.",
+    "en": "The shift’s screen, from the worst alert to the handover note."
    },
+   "more": "شاشة لنوبة العمل في مركز عمليات الأمن، فيها التنبيهات مرتبة بحسب خطورتها وما يفحص أولا في كل تنبيه، ثم مذكرة تسلم بها النوبة إلى التي بعدها. SecOpsDash is a screen for a shift in a security operations center. It has the alerts in order of severity, what to check first in each one, and a note to hand over to the next shift.",
    "site": "https://siteq8.github.io/secopsdash/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/secopsdash/about/ar/",
+    "en": "https://siteq8.github.io/secopsdash/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -2120,11 +2469,12 @@
     "en": "Secure API Service"
    },
    "what": {
-    "ar": "واجهة برمجة صغيرة يقرأ المطور أمنها من أوله إلى آخره: تسجيل الدخول والرموز والأدوار وحدود الطلبات، ومع كل ضابط اختبار يهاجمه.",
-    "en": "A small API whose security can be read from top to bottom, with signing in, tokens, roles and limits, and a test that attacks each control."
+    "ar": "واجهة برمجية صغيرة تتعلم منها أين يوضع كل ضابط وأي هجوم يوقفه.",
+    "en": "A small API to learn from: where each control goes and the attack it stops."
    },
+   "more": "واجهة برمجة صغيرة يقرأ المطور أمنها من أوله إلى آخره: تسجيل الدخول والرموز والأدوار وحدود الطلبات، ومع كل ضابط اختبار يهاجمه. A small API whose security can be read from top to bottom, with signing in, tokens, roles and limits, and a test that attacks each control.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "app",
    "mark": true,
@@ -2137,11 +2487,12 @@
     "en": "Secure Architecture Blueprints"
    },
    "what": {
-    "ar": "أربع معماريات مرجعية يبدأ منها تصميم نظام جديد، لبنك ومنشأة صناعية وخدمة سحابية ومنصة مدفوعات، وفي كل منها المناطق والتدفقات ومواضع الضوابط وما لم يدخل في الرسم.",
-    "en": "Four reference architectures to start a design from: a bank, an industrial site, a cloud service and a payment platform. Each has its zones, its flows, the place of every control and what the drawing leaves out."
+    "ar": "ابدأ تصميمك من بنك أو مصنع أو منصة دفع مرسومة بضوابطها.",
+    "en": "Start your design from a bank, a plant or a payment platform drawn with its controls."
    },
+   "more": "أربع معماريات مرجعية يبدأ منها تصميم نظام جديد، لبنك ومنشأة صناعية وخدمة سحابية ومنصة مدفوعات، وفي كل منها المناطق والتدفقات ومواضع الضوابط وما لم يدخل في الرسم. Four reference architectures to start a design from: a bank, an industrial site, a cloud service and a payment platform. Each has its zones, its flows, the place of every control and what the drawing leaves out.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -2154,11 +2505,15 @@
     "en": "SecureArch"
    },
    "what": {
-    "ar": "SecureArch لوحة رسم في المتصفح لمن يخطط نظاما، يضع عليها المكونات في مناطقها ويصل بينها، فتعرض له تهديداتها وتكتب تقريرا بمخاطرها.",
-    "en": "SecureArch is a drawing board in the browser for anyone planning a system. Place the components in their zones and connect them, and it lists the threats they face and writes a risk report."
+    "ar": "ضع مكونات نظامك على اللوحة تظهر لك التهديدات التي يواجهها.",
+    "en": "Put your components on the board and see the threats they face."
    },
+   "more": "SecureArch لوحة رسم في المتصفح لمن يخطط نظاما، يضع عليها المكونات في مناطقها ويصل بينها، فتعرض له تهديداتها وتكتب تقريرا بمخاطرها. SecureArch is a drawing board in the browser for anyone planning a system. Place the components in their zones and connect them, and it lists the threats they face and writes a risk report.",
    "site": "https://siteq8.github.io/SecureArch/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/SecureArch/about/ar/",
+    "en": "https://siteq8.github.io/SecureArch/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -2171,11 +2526,12 @@
     "en": "SecureOps Compass"
    },
    "what": {
-    "ar": "أداة تقيم حماية المؤسسة من 26 سؤالا عن الشبكة والهوية والصلاحيات الحساسة وخوادم يونكس وتطوير البرمجيات والحوكمة، فتعطي كل مجال درجة وترتب الفجوات من الأشد إلى الأخف مع علاج كل منها.",
-    "en": "SecureOps Compass scores how an organisation is protected from 26 answers about its network, identity, privileged access, Unix servers, software delivery and governance, and says what to fix first."
+    "ar": "ستة وعشرون سؤالا تعرف في آخرها ما تصلحه أولا.",
+    "en": "Twenty-six questions that end with what to fix first."
    },
+   "more": "أداة تقيم حماية المؤسسة من 26 سؤالا عن الشبكة والهوية والصلاحيات الحساسة وخوادم يونكس وتطوير البرمجيات والحوكمة، فتعطي كل مجال درجة وترتب الفجوات من الأشد إلى الأخف مع علاج كل منها. SecureOps Compass scores how an organisation is protected from 26 answers about its network, identity, privileged access, Unix servers, software delivery and governance, and says what to fix first.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -2188,11 +2544,15 @@
     "en": "Security Architecture Motion Lab"
    },
    "what": {
-    "ar": "أحد عشر مشهدا متحركا لمن يشرح المعمارية الأمنية أو يتعلمها، يرى فيها ما يحدث لطلب أو لهجوم حين يصل إلى حد من حدود الثقة، وتليها خمسة مخططات مرجعية وقائمة لمراجعة التصميم.",
-    "en": "Eleven animated scenes for anyone who explains security architecture or is learning it. They show what a request or an attack meets at a trust boundary. Five blueprints and a list for reviewing a design come with them."
+    "ar": "شاهد الهجوم وهو يبلغ كل حاجز، وما الذي يوقفه.",
+    "en": "Watch an attack reach each boundary, and what stops it."
    },
+   "more": "أحد عشر مشهدا متحركا لمن يشرح المعمارية الأمنية أو يتعلمها، يرى فيها ما يحدث لطلب أو لهجوم حين يصل إلى حد من حدود الثقة، وتليها خمسة مخططات مرجعية وقائمة لمراجعة التصميم. Eleven animated scenes for anyone who explains security architecture or is learning it. They show what a request or an attack meets at a trust boundary. Five blueprints and a list for reviewing a design come with them.",
    "site": "https://siteq8.github.io/security-architecture-motion-lab/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/security-architecture-motion-lab/about/ar/",
+    "en": "https://siteq8.github.io/security-architecture-motion-lab/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -2205,11 +2565,15 @@
     "en": "Security Leadership Control Panel"
    },
    "what": {
-    "ar": "لوحة متابعة لمن يقود أمن المعلومات، تضع المنجز بجانب المستهدف، وتبدأ بما يحتاج إلى قرار من الإدارة.",
-    "en": "A panel for heads of security. It sets what has been done beside what was aimed for, and starts with what needs a decision."
+    "ar": "ما أنجز وما تأخر وما يحتاج إلى قرارك اليوم.",
+    "en": "What is done, what is late and what needs a decision today."
    },
+   "more": "لوحة متابعة لمن يقود أمن المعلومات، تضع المنجز بجانب المستهدف، وتبدأ بما يحتاج إلى قرار من الإدارة. A panel for heads of security. It sets what has been done beside what was aimed for, and starts with what needs a decision.",
    "site": "https://siteq8.github.io/security-leadership-panel/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/security-leadership-panel/about/ar/",
+    "en": "https://siteq8.github.io/security-leadership-panel/about/"
+   },
    "lang": "en",
    "topic": "arch",
    "mark": true,
@@ -2222,11 +2586,15 @@
     "en": "Sentinel Studio"
    },
    "what": {
-    "ar": "Sentinel Studio سجل في المتصفح لمن يجري تقييما أمنيا، يكتب فيه كل ملاحظة بدليلها والمسؤول عنها، ثم يطبع تقريره.",
-    "en": "Sentinel Studio is a register in the browser for whoever carries out a security assessment. Each finding goes in with its evidence and its owner, and the report prints from the same page."
+    "ar": "سجل ملاحظات التقييم الأمني بأدلتها واطبع التقرير.",
+    "en": "Record the findings of an assessment with their evidence, then print the report."
    },
+   "more": "Sentinel Studio سجل في المتصفح لمن يجري تقييما أمنيا، يكتب فيه كل ملاحظة بدليلها والمسؤول عنها، ثم يطبع تقريره. Sentinel Studio is a register in the browser for whoever carries out a security assessment. Each finding goes in with its evidence and its owner, and the report prints from the same page.",
    "site": "https://siteq8.github.io/sentinel-studio/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/sentinel-studio/about/ar/",
+    "en": "https://siteq8.github.io/sentinel-studio/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -2239,11 +2607,15 @@
     "en": "ShadowPulse"
    },
    "what": {
-    "ar": "ShadowPulse ملف Bash واحد لأول فحص على جهاز لينكس بعد الحادثة، يحفظ ما يزول أولا ويبحث عن آثار المهاجم، ثم يكتب تقريرا فيه بصمة كل ملف جمعه.",
-    "en": "ShadowPulse is one Bash script for the first look at a Linux machine after an incident. It saves what disappears first, looks for traces of an intruder, and writes a report with a hash for every file it kept."
+    "ar": "أول فحص لجهاز لينكس بعد الاختراق، يحفظ أولا ما يضيع أولا.",
+    "en": "The first look at a Linux machine after a break-in. What disappears first is saved first."
    },
+   "more": "ShadowPulse ملف Bash واحد لأول فحص على جهاز لينكس بعد الحادثة، يحفظ ما يزول أولا ويبحث عن آثار المهاجم، ثم يكتب تقريرا فيه بصمة كل ملف جمعه. ShadowPulse is one Bash script for the first look at a Linux machine after an incident. It saves what disappears first, looks for traces of an intruder, and writes a report with a hash for every file it kept.",
    "site": "https://siteq8.github.io/ShadowPulse/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/ShadowPulse/about/ar/",
+    "en": "https://siteq8.github.io/ShadowPulse/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -2256,11 +2628,12 @@
     "en": "SiteQ8 CyberToolkit"
    },
    "what": {
-    "ar": "SiteQ8 CyberToolkit أحد عشر فحصا من سطر الأوامر لنطاق أو خادم أو سجل، كل فحص منها ملف مستقل بلغة Bash وتجمعها قائمة واحدة.",
-    "en": "SiteQ8 CyberToolkit is eleven command-line checks for a domain, a server or a log, each a Bash script of its own behind one menu."
+    "ar": "فحوص سريعة لنطاق أو خادم أو سجل من قائمة واحدة.",
+    "en": "Quick checks for a domain, a server or a log, from one menu."
    },
+   "more": "SiteQ8 CyberToolkit أحد عشر فحصا من سطر الأوامر لنطاق أو خادم أو سجل، كل فحص منها ملف مستقل بلغة Bash وتجمعها قائمة واحدة. SiteQ8 CyberToolkit is eleven command-line checks for a domain, a server or a log, each a Bash script of its own behind one menu.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -2275,13 +2648,13 @@
     "en": "Smart Mubarakiya"
    },
    "what": {
-    "ar": "رؤية شخصية لسوق المباركية أكثر أمانا، فيها خريطة لأماكنه السبعة والستين وتدريبات على الطوارئ.",
-    "en": "A personal vision of a safer Souq Al-Mubarakiya, with a map of its 67 places and emergency drills to play through."
+    "ar": "المباركية على الخريطة، مع تدريبات على الطوارئ.",
+    "en": "Kuwait’s old souq on a map, with emergency drills."
    },
    "site": "https://mubarakiya.3li.info/",
    "topic": "ot",
    "lang": "ar",
-   "about": false,
+   "how": null,
    "mark": true,
    "first": null
   },
@@ -2291,11 +2664,15 @@
     "en": "SOC Tools"
    },
    "what": {
-    "ar": "قائمة من 48 أداة يحتاج إليها فريق العمليات الأمنية، مرتبة بحسب المهمة التي تؤديها، ومع كل أداة رخصتها ورابط شيفرتها أو موقعها.",
-    "en": "SOC Tools is a list of 48 tools for a security operations team, sorted by the job they do, each with its licence and links to its code or its website."
+    "ar": "أدوات مركز العمليات الأمنية مرتبة بحسب المهمة، مع رخصة كل واحدة.",
+    "en": "Tools for a security operations centre by job, each with its licence."
    },
+   "more": "قائمة من 48 أداة يحتاج إليها فريق العمليات الأمنية، مرتبة بحسب المهمة التي تؤديها، ومع كل أداة رخصتها ورابط شيفرتها أو موقعها. SOC Tools is a list of 48 tools for a security operations team, sorted by the job they do, each with its licence and links to its code or its website.",
    "site": "https://siteq8.github.io/soc-tools/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/soc-tools/about/ar/",
+    "en": "https://siteq8.github.io/soc-tools/about/"
+   },
    "lang": "en",
    "topic": "soc",
    "mark": true,
@@ -2309,11 +2686,15 @@
     "en": "Spread the Passion"
    },
    "what": {
-    "ar": "صفحة بالعربية والإنجليزية تعرف بمنظمة سبرد ذا باشن الكويتية وبرامجها والجهات التي عملت معها، وتوصل من يريد التطوع إليها مباشرة.",
-    "en": "A page in Arabic and English about Spread the Passion, a Kuwaiti not-for-profit, with its programs, the institutions it has worked with and a direct way to volunteer."
+    "ar": "برامج سبرد ذا باشن وكيف تتطوع فيها.",
+    "en": "Spread the Passion, its programs and how to volunteer."
    },
+   "more": "صفحة بالعربية والإنجليزية تعرف بمنظمة سبرد ذا باشن الكويتية وبرامجها والجهات التي عملت معها، وتوصل من يريد التطوع إليها مباشرة. A page in Arabic and English about Spread the Passion, a Kuwaiti not-for-profit, with its programs, the institutions it has worked with and a direct way to volunteer.",
    "site": "https://siteq8.github.io/sp/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/sp/about/ar/",
+    "en": "https://siteq8.github.io/sp/about/"
+   },
    "lang": "en",
    "topic": "people",
    "mark": true,
@@ -2326,11 +2707,12 @@
     "en": "ThreatMapper Pro"
    },
    "what": {
-    "ar": "أداة بلغة بايثون تشغل nmap على شبكتك ثم ترتب أجهزتها بحسب خطرها، وتكتب أمام كل جهاز من أين جاءت نقاطه.",
-    "en": "ThreatMapper Pro is a Python tool that runs nmap on your network, puts the hosts in order of risk, and says where the points of each host came from."
+    "ar": "أي جهاز في الشبكة تبدأ به، ولماذا.",
+    "en": "Which machine on the network to start with, and why."
    },
+   "more": "أداة بلغة بايثون تشغل nmap على شبكتك ثم ترتب أجهزتها بحسب خطرها، وتكتب أمام كل جهاز من أين جاءت نقاطه. ThreatMapper Pro is a Python tool that runs nmap on your network, puts the hosts in order of risk, and says where the points of each host came from.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -2343,11 +2725,15 @@
     "en": "TLS Cert Expiry Radar"
    },
    "what": {
-    "ar": "TLS Cert Expiry Radar صفحة لمن يدير شهادات TLS، تلصق فيها الشهادات أو قائمة بأسمائها وتواريخها، فترى أيها ينتهي أولا وكم يوما بقي لكل واحدة.",
-    "en": "TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left."
+    "ar": "أي شهاداتك تنتهي أولا وكم بقي لها.",
+    "en": "Which of your certificates expires first, and how long it has."
    },
+   "more": "TLS Cert Expiry Radar صفحة لمن يدير شهادات TLS، تلصق فيها الشهادات أو قائمة بأسمائها وتواريخها، فترى أيها ينتهي أولا وكم يوما بقي لكل واحدة. TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left.",
    "site": "https://siteq8.github.io/tls-cert-expiry-radar/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/tls-cert-expiry-radar/about/ar/",
+    "en": "https://siteq8.github.io/tls-cert-expiry-radar/about/"
+   },
    "lang": "en",
    "topic": "crypto",
    "mark": true,
@@ -2360,11 +2746,12 @@
     "en": "TLSGuard"
    },
    "what": {
-    "ar": "TLSGuard أداة لمدير الخوادم تتصل بالخادم وتنظر كيف ضبط فيه TLS، ثم تعطيه تقديرا بالحروف أعلاه A+ وأدناه F، مع الأسباب وما ينبغي تغييره.",
-    "en": "TLSGuard connects to a server, looks at how its TLS is set, and grades it from A+ to F with the reasons and what to change."
+    "ar": "درجة لإعداد TLS في خادمك وما الذي يرفعها.",
+    "en": "A grade for your server’s TLS, and what would raise it."
    },
+   "more": "TLSGuard أداة لمدير الخوادم تتصل بالخادم وتنظر كيف ضبط فيه TLS، ثم تعطيه تقديرا بالحروف أعلاه A+ وأدناه F، مع الأسباب وما ينبغي تغييره. TLSGuard connects to a server, looks at how its TLS is set, and grades it from A+ to F with the reasons and what to change.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "crypto",
    "mark": true,
@@ -2377,11 +2764,12 @@
     "en": "VulnScan Framework"
    },
    "what": {
-    "ar": "أداة بلغة بايثون تفحص خادم ويب واحدا على مراحل، من المنافذ إلى الصفحات ثم الدخول، وتكتب تقريرا فيه كل ملاحظة ودرجتها وطريقة إصلاحها.",
-    "en": "VulnScan Framework is a Python scanner that goes through one web server in stages, from the open ports to the pages and the sign-in. Its report gives each finding, its level and how to fix it."
+    "ar": "يفحص خادم الويب من منافذه إلى صفحة الدخول، ويكتب طريقة إصلاح كل ملاحظة.",
+    "en": "A web server checked from its ports to its sign-in page, with a fix for every finding."
    },
+   "more": "أداة بلغة بايثون تفحص خادم ويب واحدا على مراحل، من المنافذ إلى الصفحات ثم الدخول، وتكتب تقريرا فيه كل ملاحظة ودرجتها وطريقة إصلاحها. VulnScan Framework is a Python scanner that goes through one web server in stages, from the open ports to the pages and the sign-in. Its report gives each finding, its level and how to fix it.",
    "site": null,
-   "about": false,
+   "how": null,
    "lang": "en",
    "topic": "test",
    "mark": true,
@@ -2395,11 +2783,15 @@
     "en": "Wa3i"
    },
    "what": {
-    "ar": "موقع توعية لمن لا يعمل في التقنية، فيه أدلة قصيرة تحمي الحسابات والمال والأسرة، واختبار لرسائل الاحتيال، ومواد لشهر أكتوبر.",
-    "en": "An awareness site in Arabic for people who do not work in technology. It has short guides that protect accounts, money and family, a quiz on scam messages, and materials for October."
+    "ar": "كيف تحمي حساباتك ومالك وأهلك، بكلام بسيط.",
+    "en": "How to protect your accounts, your money and your family, in plain Arabic."
    },
+   "more": "موقع توعية لمن لا يعمل في التقنية، فيه أدلة قصيرة تحمي الحسابات والمال والأسرة، واختبار لرسائل الاحتيال، ومواد لشهر أكتوبر. An awareness site in Arabic for people who do not work in technology. It has short guides that protect accounts, money and family, a quiz on scam messages, and materials for October.",
    "site": "https://siteq8.github.io/Wa3i/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Wa3i/about/",
+    "en": "https://siteq8.github.io/Wa3i/about/en/"
+   },
    "lang": "ar",
    "topic": "learn",
    "mark": true,
@@ -2413,11 +2805,15 @@
     "en": "Wain"
    },
    "what": {
-    "ar": "وين نموذج لتطبيق يبحث فيه الأهالي في الكويت عن حضانة أو ناد صيفي أو نشاط أو مربية ثم يحجزون، وله لوحة إدارة تقبل الطلبات أو ترفضها.",
-    "en": "Wain is a demo of an app where parents in Kuwait look for a nursery, a summer club, an activity or a babysitter and book it, with an admin panel that approves or rejects the requests."
+    "ar": "ابحث عن حضانة أو نشاط لطفلك، وهو نموذج تجريبي.",
+    "en": "A nursery or an activity for your child. A prototype."
    },
+   "more": "وين نموذج لتطبيق يبحث فيه الأهالي في الكويت عن حضانة أو ناد صيفي أو نشاط أو مربية ثم يحجزون، وله لوحة إدارة تقبل الطلبات أو ترفضها. Wain is a demo of an app where parents in Kuwait look for a nursery, a summer club, an activity or a babysitter and book it, with an admin panel that approves or rejects the requests.",
    "site": "https://siteq8.github.io/Wain/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Wain/about/",
+    "en": "https://siteq8.github.io/Wain/about/en/"
+   },
    "lang": "ar",
    "topic": "people",
    "mark": true,
@@ -2431,11 +2827,15 @@
     "en": "Zad"
    },
    "what": {
-    "ar": "زاد فهرس لأدوات الأمن السيبراني ومواقع تعلمه مرتب بحسب ما جئت لأجله، لمن يبدأ في المجال ولمن يبحث عن أداة بعينها.",
-    "en": "Zad is an index of cybersecurity tools and places to learn, arranged by what you came to do, for people starting out and for those after one particular tool."
+    "ar": "ما الذي تريد أن تفعله أو تتعلمه؟ ابدأ من هنا.",
+    "en": "Say what you want to do or learn, and start from there."
    },
+   "more": "زاد فهرس لأدوات الأمن السيبراني ومواقع تعلمه مرتب بحسب ما جئت لأجله، لمن يبدأ في المجال ولمن يبحث عن أداة بعينها. Zad is an index of cybersecurity tools and places to learn, arranged by what you came to do, for people starting out and for those after one particular tool.",
    "site": "https://siteq8.github.io/Zad/",
-   "about": true,
+   "how": {
+    "ar": "https://siteq8.github.io/Zad/about/ar/",
+    "en": "https://siteq8.github.io/Zad/about/"
+   },
    "lang": "en",
    "topic": "learn",
    "mark": true,

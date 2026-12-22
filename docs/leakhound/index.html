@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>LeakHound | Finds keys left in code and in its history</title>
+<meta name="description" content="You deleted the key from the file. This finds it in the git history.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://github.3li.info/leakhound/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/leakhound/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/leakhound/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LeakHound | Finds keys left in code and in its history">
+<meta property="og:description" content="You deleted the key from the file. This finds it in the git history.">
+<meta property="og:url" content="https://github.3li.info/leakhound/">
+<meta property="og:image" content="https://github.3li.info/leakhound/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#how">Skip to how it works</a>
+<main>
+<section class="same first">
+  <nav><a href="ar/" lang="ar" hreflang="ar">العربية</a><a href="https://github.com/SiteQ8/LeakHound">Code on GitHub</a></nav>
+  <h1 dir="ltr">LeakHound</h1>
+  <p class="ask">You deleted the key from the file, but git keeps every earlier version. LeakHound finds it where it stayed.</p>
+  <figure class="film"><video src="flow.mp4" poster="flow.jpg" width="1448" height="634" data-phone="flow-phone" loop muted playsinline preload="metadata" aria-label="Ten seconds of LeakHound: a clean folder, then two keys in its history"></video><figcaption>The folder is clean today. The same command with <kbd>--git-history</kbd> finds both keys in the first commit.</figcaption><button type="button" hidden></button></figure>
+</section>
+<section class="cut" id="how">
+  <h2>This is all the deletion did</h2>
+  <div><pre class="hunk" dir="ltr" tabindex="0"><code><span class="c">REGION=me-central-1</span><span class="m">AWS_ACCESS_KEY_ID=<b>AKIA••••••••••••••••</b></span><span class="m">AWS_SECRET_ACCESS_KEY=<b>hT8v••••••••••••••••••••••••</b></span><span class="c">BUCKET=shop-invoices</span></code></pre></div>
+  <p>Two lines left the newest version of the file. The version before it is still in the repository, and everyone who clones the repository gets that one too. So LeakHound reads the files you have now and, when you ask, every version of every file you ever committed.</p>
+</section>
+<section class="same">
+  <h2>The first letters say whose key it is</h2>
+  <p>Providers begin their keys with letters of their own, so a leaked key can be told apart at a glance. LeakHound knows seventeen shapes.</p>
+  <dl class="shapes"><div class="v0"><dt dir="ltr">-----BEGIN</dt><dd>A private key<span>Critical</span></dd></div><div class="v0"><dt dir="ltr">aws_<wbr>secret_<wbr>access_<wbr>key</dt><dd>AWS secret key<span>Critical</span></dd></div><div class="v1"><dt dir="ltr">AKIA</dt><dd>AWS access key<span>High</span></dd></div><div class="v1"><dt dir="ltr">ghp_<wbr></dt><dd>GitHub token<span>High</span></dd></div><div class="v1"><dt dir="ltr">github_<wbr>pat_<wbr></dt><dd>GitHub, fine-grained<span>High</span></dd></div><div class="v1"><dt dir="ltr">gho_<wbr></dt><dd>GitHub OAuth<span>High</span></dd></div><div class="v1"><dt dir="ltr">ghs_<wbr></dt><dd>GitHub app<span>High</span></dd></div><div class="v1"><dt dir="ltr">AIza</dt><dd>Google<span>High</span></dd></div><div class="v1"><dt dir="ltr">xoxb-</dt><dd>Slack<span>High</span></dd></div><div class="v1"><dt dir="ltr">sk_<wbr>live_<wbr></dt><dd>Stripe<span>High</span></dd></div><div class="v1"><dt dir="ltr">SG.<wbr></dt><dd>SendGrid<span>High</span></dd></div><div class="v1"><dt dir="ltr">sk-</dt><dd>OpenAI<span>High</span></dd></div><div class="v1"><dt dir="ltr">npm_<wbr></dt><dd>npm<span>High</span></dd></div><div class="v1"><dt dir="ltr">user:pass@</dt><dd>A password inside a URL<span>High</span></dd></div><div class="v2"><dt dir="ltr">eyJ</dt><dd>A JSON web token<span>Medium</span></dd></div><div class="v2"><dt dir="ltr">hooks.<wbr>slack.<wbr>com</dt><dd>A Slack webhook<span>Medium</span></dd></div><div class="v2"><dt dir="ltr">password=</dt><dd>A value given to a telling name<span>Medium</span></dd></div></dl>
+  <p>One more rule looks for what has no shape: twenty characters or more that look random. It is also the one that is wrong most often, so it ranks lowest and <kbd>--no-entropy</kbd> turns it off.</p>
+</section>
+<section class="add">
+  <h2>Add it before the next commit</h2>
+  <p>With this in <kbd>.pre-commit-config.yaml</kbd>, a commit that holds a key stops on your machine and never reaches the server.</p>
+  <div><pre class="hunk" dir="ltr" tabindex="0"><code><span class="c">repos:</span><span class="p">  - repo: https://github.com/SiteQ8/LeakHound</span><span class="p">    rev: bdd8d529f52011258bf7321fbe1b10c6fd7dbbb5</span><span class="p">    hooks:</span><span class="p">      - id: <b>leakhound</b></span></code></pre></div>
+  <p>In a pipeline the same scan writes a SARIF file, and the findings show in the Security tab of the repository. The <a href="https://github.com/SiteQ8/LeakHound#in-ci">README has the whole workflow</a>.</p>
+</section>
+<section class="same">
+  <h2>When it finds one</h2>
+  <ol><li>Revoke the key. It is in every clone of the repository, so treat it as known.</li><li>Look at what it was used for since the day of the commit. The provider’s log has that.</li><li>Put the new key where code does not live, in an environment variable or a secret store.</li><li>Clean the history last, if you still need to, once the old key is dead.</li></ol>
+</section>
+<section class="same">
+  <h2>What gets past it</h2>
+  <ul><li>It reads one line at a time. A secret that is split over lines or encoded is not seen.</li><li>It does not try a key, so it cannot say whether the key still works.</li><li>Some random strings are not secrets. End the line with <kbd>leakhound:allow</kbd> and it is left alone.</li></ul>
+</section>
+<section class="add">
+  <h2>Try it on your own code</h2>
+  <div><pre class="run" dir="ltr" tabindex="0"><code>pipx install git+https://github.com/SiteQ8/LeakHound.git
+leakhound scan . --git-history</code></pre></div>
+  <p>It needs Python 3.9 and nothing else, and it sends nothing to the network.</p>
+</section>
+<section class="same last">
+  <h2>In the book</h2>
+  <p>The applications chapter of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, uses these rules for its example of keys left in code. When a provider changes the shape of its keys, the rules change first and the example after them.</p>
+  <footer><p>LeakHound is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. Use it on code you own or have permission to test. When it finds nothing, that is no proof that nothing is there.</p><p><a href="https://github.3li.info/">My other tools</a></p></footer>
+</section>
+</main>
+</body>
+</html>
