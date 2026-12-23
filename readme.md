@@ -147,7 +147,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[LANEye](https://siteq8.github.io/LANEye/)**: A message when a new device joins your network.
 - **[NetMap](https://siteq8.github.io/NetMap/)**: A register of your devices and who holds each one. [How it works](https://siteq8.github.io/NetMap/about/).
 - **[PowerShield](https://siteq8.github.io/PowerShield/)**: Reads the settings of a Windows server, says what each should be and changes only the modules you choose. [How it works](https://siteq8.github.io/PowerShield/about/).
-- **[Python Network](https://github.com/SiteQ8/python_network)**: Two scripts for networking lessons.
+- **[Python Network](https://github.3li.info/python_network/)**: Two scripts for networking lessons.
 
 </details>
 
@@ -223,9 +223,9 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 
 - **[Sunnati](https://sunnati.3li.info/)**: The Quran, prayer times and adhkar on your phone, without ads. [How it works](https://sunnati.3li.info/about/en/).
 - **[ArabWatch](https://siteq8.github.io/ArabWatch/)**: Nine Arabic channels on one screen, with headlines, weather and exchange rates. [How it works](https://siteq8.github.io/ArabWatch/about/en/).
-- **[Daily Ayah](https://siteq8.github.io/daily-ayah/)**: One verse a day. [How it works](https://siteq8.github.io/daily-ayah/about/en/).
+- **[Daily Ayah](https://siteq8.github.io/daily-ayah/?lang=en)**: One verse a day. [How it works](https://siteq8.github.io/daily-ayah/about/en/).
 - **[Digital inventory](https://siteq8.github.io/digital-inventory/?lang=en)**: The family’s accounts and devices and who receives them, on a sheet to keep with the will. [How it works](https://siteq8.github.io/digital-inventory/about/en/).
-- **[Dua Collection](https://siteq8.github.io/duaarepo/)**: Supplications from the Quran and Sunnah, each with its source. [How it works](https://siteq8.github.io/duaarepo/about/en/).
+- **[Dua Collection](https://siteq8.github.io/duaarepo/?lang=en)**: Supplications from the Quran and Sunnah, each with its source. [How it works](https://siteq8.github.io/duaarepo/about/en/).
 - **[Hawqala](https://siteq8.github.io/Hawqala/)**: The meaning of “La hawla wa la quwwata illa billah” and when to say it, with a counter. [How it works](https://siteq8.github.io/Hawqala/about/en/).
 - **[eWorld Help](https://help.eworldq8.com/)**: A problem with your computer or phone? Fix it yourself. [How it works](https://help.eworldq8.com/about/).
 - **[MAI](https://siteq8.github.io/MAI/)**: A prototype of one app for ordering water from any company. Its companies are made up. [How it works](https://siteq8.github.io/MAI/about/en/).

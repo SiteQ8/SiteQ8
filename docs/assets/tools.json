@@ -871,7 +871,7 @@
    "site": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
    "open": {
     "en": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
-    "ar": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/"
+    "ar": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/?lang=ar"
    },
    "how": {
     "en": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/about/",
@@ -1162,7 +1162,9 @@
    },
    "more": "CloudMCP Arsenal خادمان صغيران فيهما 12 أداة، يبين الأول ما يراه الغريب من حسابك السحابي، ويجيب الثاني بخطوات إغلاق ما انكشف منه. CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open.",
    "site": "https://siteq8.github.io/CloudMCP-Arsenal/",
-   "open": null,
+   "open": {
+    "en": "https://siteq8.github.io/CloudMCP-Arsenal/"
+   },
    "how": {
     "ar": "https://siteq8.github.io/CloudMCP-Arsenal/about/ar/",
     "en": "https://siteq8.github.io/CloudMCP-Arsenal/about/"
@@ -1256,10 +1258,13 @@
    },
    "more": "CTF Notes قائمة أوامر في أمن المعلومات لمن يشارك في مسابقات التقاط العلم أو يتدرب عليها، وبجانب كل أمر شرحه في سطر. CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.",
    "site": "https://siteq8.github.io/ctf-notes/",
-   "open": null,
+   "open": {
+    "en": "https://siteq8.github.io/ctf-notes/",
+    "ar": "https://siteq8.github.io/ctf-notes/"
+   },
    "how": {
-    "ar": "https://siteq8.github.io/ctf-notes/about/ar/",
-    "en": "https://siteq8.github.io/ctf-notes/about/"
+    "en": "https://siteq8.github.io/ctf-notes/about/",
+    "ar": "https://siteq8.github.io/ctf-notes/about/ar/"
    },
    "lang": "en",
    "topic": "learn",
@@ -1420,7 +1425,10 @@
    },
    "more": "آية اليوم صفحة تعرض كل يوم آية واحدة بالرسم العثماني مع ترجمة معناها بالإنجليزية، ومنها تقرأ سور القرآن كلها. Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read.",
    "site": "https://siteq8.github.io/daily-ayah/",
-   "open": null,
+   "open": {
+    "ar": "https://siteq8.github.io/daily-ayah/",
+    "en": "https://siteq8.github.io/daily-ayah/?lang=en"
+   },
    "how": {
     "ar": "https://siteq8.github.io/daily-ayah/about/",
     "en": "https://siteq8.github.io/daily-ayah/about/en/"
@@ -1522,7 +1530,7 @@
    "site": "https://siteq8.github.io/duaarepo/",
    "open": {
     "ar": "https://siteq8.github.io/duaarepo/",
-    "en": "https://siteq8.github.io/duaarepo/"
+    "en": "https://siteq8.github.io/duaarepo/?lang=en"
    },
    "how": {
     "ar": "https://siteq8.github.io/duaarepo/about/",
@@ -1690,7 +1698,10 @@
    },
    "more": "الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال وعداد للذكر. Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it.",
    "site": "https://siteq8.github.io/Hawqala/",
-   "open": null,
+   "open": {
+    "ar": "https://siteq8.github.io/Hawqala/",
+    "en": "https://siteq8.github.io/Hawqala/"
+   },
    "how": {
     "ar": "https://siteq8.github.io/Hawqala/about/",
     "en": "https://siteq8.github.io/Hawqala/about/en/"
@@ -2185,7 +2196,9 @@
    },
    "more": "MCP-CTF-Demo خادم صغير فيه ستة فحوص أمنية يستدعيها نموذج لغوي بأسمائها، وتعرض صفحته جولة واحدة منها خطوة بخطوة، فترى ما يطلبه الوكيل وما يراه المدافع. MCP-CTF-Demo is a small server with six security checks that a language model can call by name. Its page shows one run of them, with what the agent asks and what the defender sees.",
    "site": "https://siteq8.github.io/MCP-CTF-Demo/",
-   "open": null,
+   "open": {
+    "en": "https://siteq8.github.io/MCP-CTF-Demo/"
+   },
    "how": {
     "ar": "https://siteq8.github.io/MCP-CTF-Demo/about/ar/",
     "en": "https://siteq8.github.io/MCP-CTF-Demo/about/"
@@ -2207,10 +2220,13 @@
    },
    "more": "موقع طلاب دورة MGH-900 في أساسيات GitHub، وفيه خطة اليوم وأربعة مختبرات وقائمة تحقق وأوامر Git ومعاني المصطلحات. The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.",
    "site": "https://siteq8.github.io/mgh-900-github-foundations/",
-   "open": null,
+   "open": {
+    "en": "https://siteq8.github.io/mgh-900-github-foundations/",
+    "ar": "https://siteq8.github.io/mgh-900-github-foundations/"
+   },
    "how": {
-    "ar": "https://siteq8.github.io/mgh-900-github-foundations/about/ar/",
-    "en": "https://siteq8.github.io/mgh-900-github-foundations/about/"
+    "en": "https://siteq8.github.io/mgh-900-github-foundations/about/",
+    "ar": "https://siteq8.github.io/mgh-900-github-foundations/about/ar/"
    },
    "lang": "en",
    "topic": "learn",
@@ -2705,7 +2721,10 @@
    "more": "Python Network برنامجان صغيران بلغة بايثون لدروس الشبكات، يضبط الأول موجها باتصال Telnet ويبحث الآخر عن الأسماء الفرعية لنطاق. Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain.",
    "site": null,
    "open": null,
-   "how": null,
+   "how": {
+    "en": "https://github.3li.info/python_network/",
+    "ar": "https://github.3li.info/python_network/ar/"
+   },
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -3319,7 +3338,7 @@
    "site": "https://siteq8.github.io/Zad/",
    "open": {
     "en": "https://siteq8.github.io/Zad/",
-    "ar": "https://siteq8.github.io/Zad/"
+    "ar": "https://siteq8.github.io/Zad/?lang=ar"
    },
    "how": {
     "en": "https://siteq8.github.io/Zad/about/",

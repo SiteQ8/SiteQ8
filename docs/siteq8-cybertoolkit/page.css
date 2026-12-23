@@ -74,7 +74,7 @@ h2{font-size:clamp(34px,3.7vw,54px);line-height:1;text-wrap:balance}
 .b9.on{transform:rotate(-38deg)} .b9{transform:rotate(-180deg)}
 .b10.on{transform:rotate(-46deg)} .b10{transform:rotate(-180deg)}
 /* end of the angles */
-.blades{padding-top:clamp(56px,6vw,96px);position:relative}
+.blades{padding-top:clamp(36px,3.4vw,52px);position:relative}
 .knife{display:block;width:calc(100% + 2*min(var(--gut),36px));margin-inline:calc(-1*min(var(--gut),36px));height:auto;overflow:visible}
 .blades h2{max-width:8.4em}
 .how{max-width:34em;padding-block:clamp(8px,1.4vw,20px) clamp(16px,2vw,28px)}
@@ -95,11 +95,11 @@ li button[aria-current] b{color:var(--deep)}
 .bad i{color:#a83200}.good i{color:#2c6a2a}.told i{color:#4b5452}
 .says pre b{display:inline-block;background:var(--edge);padding:0 .5em;margin-top:.5em;font-weight:400}
 
-.rest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(36px,6vw,96px);padding-block:clamp(64px,7vw,110px) clamp(40px,4vw,64px)}
+.rest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(36px,6vw,96px);padding-block:clamp(44px,4.2vw,64px) clamp(30px,3vw,46px)}
 .rest h2{padding-bottom:.5em}
 .rest section > p + h2{padding-top:1.3em}
 .rest p + p{margin-top:.75em}
-.rest pre{background:var(--deep);padding:14px 18px;margin-block:0 18px;font:400 clamp(13px,1.05vw,15.5px)/1.7 var(--mono);overflow-x:auto}
+.rest pre{background:var(--deep);padding:14px 18px;margin-block:0 18px;font:400 clamp(13px,1.05vw,15.5px)/1.7 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
 .rest p + pre{margin-top:12px}
 footer{padding-block:22px 40px;border-top:0}
 footer p + p{margin-top:.4em}
@@ -114,7 +114,7 @@ footer p + p{margin-top:.4em}
   ol{margin-top:36px}
 }
 @media (min-width:900px){
-  .js ol{display:grid;grid-template-columns:repeat(2,minmax(0,17em)) minmax(0,1fr);grid-template-rows:repeat(6,auto) 1fr;column-gap:clamp(18px,2.4vw,36px)}
+  .js ol{display:grid;grid-template-columns:repeat(2,minmax(0,14.9em)) minmax(0,1fr);grid-template-rows:repeat(6,auto) 1fr;column-gap:clamp(18px,2.2vw,32px)}
   .js li{display:contents}
   .js li:nth-child(1) button{grid-area:1/1}
   .js li:nth-child(2) button{grid-area:2/1}
@@ -128,8 +128,9 @@ footer p + p{margin-top:.4em}
   .js li:nth-child(10) button{grid-area:4/2}
   .js li:nth-child(11) button{grid-area:5/2}
   .js li:nth-child(12) button{grid-area:6/2}
-  .js .says{grid-column:3;grid-row:1/-1}
-  .js .says[hidden]{display:block;visibility:hidden}
+  .js .says{grid-column:3;grid-row:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:22px;align-content:start;align-items:center;padding:clamp(16px,1.6vw,24px)}
+  .js .says[hidden]{display:grid;visibility:hidden}
+  .says pre{grid-column:1/-1}
   .js li:nth-child(6n) button:not([aria-current]){border-bottom:2px solid #64725380}
 }
 @media (max-width:899px){
