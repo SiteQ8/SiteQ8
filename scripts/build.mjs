@@ -45,7 +45,7 @@ const idOf = (t) => t.repo || t.id;                          // a page of his wi
 const nameOf = (t, L) => t.name[L] || t.name.en;
 const code = (t) => (t.repo ? `https://github.com/SiteQ8/${t.repo}` : null);
 const how = (t, L) => t.how && t.how[L];
-const wayTo = (t, L) => t.site || how(t, L) || code(t);
+const wayTo = (t, L) => (t.open && t.open[L]) || t.site || how(t, L) || code(t);   // the tool in the language of the visitor, where it has both
 const ltr = (s, L) => (L === 'ar' && !/[\u0600-\u06ff]/.test(s) ? ' dir="ltr"' : '');
 const byId = Object.fromEntries(tools.map((t) => [idOf(t), t]));
 const subject = Object.fromEntries(topics.map((g) => [g.id, `${g.ar} ${g.en}`]));

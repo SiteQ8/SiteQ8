@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>OpenShift Secure Architecture | من يكلم من في عنقود يستقبل البطاقات</title>
+<meta name="description" content="إعداد OpenShift لاستقبال بطاقات الدفع، لا يفتح من الاتصالات إلا ما تحتاجه العملية.">
+<meta name="author" content="علي العنزي">
+<link rel="canonical" href="https://github.3li.info/openshift/ar/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/openshift/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/openshift/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OpenShift Secure Architecture | من يكلم من في عنقود يستقبل البطاقات">
+<meta property="og:description" content="إعداد OpenShift لاستقبال بطاقات الدفع، لا يفتح من الاتصالات إلا ما تحتاجه العملية.">
+<meta property="og:url" content="https://github.3li.info/openshift/ar/">
+<meta property="og:image" content="https://github.3li.info/openshift/share-ar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../page.css">
+<script src="../film.js" defer></script>
+<script src="../who.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#squares">انتقل إلى المربعات</a>
+<header>
+  <nav><a href="../" lang="en" hreflang="en">English</a><a href="https://github.com/SiteQ8/openshift">الشيفرة على GitHub</a></nav>
+  <h1 dir="ltr"><span class="hear">OpenShift Secure Architecture</span><i class="x2 y0" aria-hidden="true">O</i><i class="x3 y0" aria-hidden="true">P</i><i class="x4 y0" aria-hidden="true">E</i><i class="x5 y0" aria-hidden="true">N</i><i class="x6 y0" aria-hidden="true">S</i><i class="x7 y0" aria-hidden="true">H</i><i class="x8 y0" aria-hidden="true">I</i><i class="x9 y0" aria-hidden="true">F</i><i class="x10 y0" aria-hidden="true">T</i><i class="x6 y1" aria-hidden="true">E</i><i class="x6 y2" aria-hidden="true">C</i><i class="x6 y3" aria-hidden="true">U</i><i class="x6 y4" aria-hidden="true">R</i><i class="x0 y5" aria-hidden="true">A</i><i class="x1 y5" aria-hidden="true">R</i><i class="x2 y5" aria-hidden="true">C</i><i class="x3 y5" aria-hidden="true">H</i><i class="x4 y5" aria-hidden="true">I</i><i class="x5 y5" aria-hidden="true">T</i><i class="x6 y5" aria-hidden="true">E</i><i class="x7 y5" aria-hidden="true">C</i><i class="x8 y5" aria-hidden="true">T</i><i class="x9 y5" aria-hidden="true">U</i><i class="x10 y5" aria-hidden="true">R</i><i class="x11 y5" aria-hidden="true">E</i></h1>
+  <p class="ask">لمن يبني عنقود OpenShift يستقبل بطاقات الدفع أو يراجعه، وملفاته تتبع عملية دفع واحدة فتفتح ما تحتاجه من اتصالات وتترك ما سواها مغلقا.</p>
+  <figure class="film"><video src="../flow-ar.mp4" poster="../flow-ar.jpg" data-phone="../flow-ar-phone" width="1600" height="1000" loop muted playsinline preload="metadata" aria-label="عشر ثوان من الرسم: تقرأ سياسات المستودع واحدة بعد واحدة، وتكتب كل منها اسما في المربعات حيث تفتح بابا"></video><figcaption>مرسوم من سياسات الشبكة واحدة بعد واحدة، ولم يطبق منها شيء على عنقود يعمل.</figcaption><button type="button" hidden></button></figure>
+</header>
+<main>
+<section id="squares">
+  <h2>كل اسمين يتقاطعان يتكلمان</h2>
+  <p class="lead">المربع المشترك بينهما هو الباب ورقمه هو المنفذ، وما سوى ذلك يبقى أسود، لأن أول سياسة في المساحتين <kbd>app-production</kbd> و<kbd>pci-cde</kbd> لا تفتح شيئا، فاختر من يطلب ومن يجيب.</p>
+  <div class="play">
+    <div class="grid ar" aria-hidden="true"><i class="x2 y0 w-browser w-router door"><small>443</small><b>ا</b></i><i class="x3 y0 w-browser"><b>ل</b></i><i class="x4 y0 w-browser"><b>م</b></i><i class="x5 y0 w-browser"><b>ت</b></i><i class="x6 y0 w-browser"><b>ص</b></i><i class="x7 y0 w-browser"><b>ف</b></i><i class="x8 y0 w-browser"><b>ح</b></i><i class="x2 y1 w-router"><b>ل</b></i><i class="x2 y2 w-router"><b>م</b></i><i class="x5 y2 w-vault"><b>ا</b></i><i class="x6 y2 w-vault"><b>ل</b></i><i class="x7 y2 w-payment-service w-vault door"><small>8200</small><b>خ</b></i><i class="x8 y2 w-vault"><b>ز</b></i><i class="x9 y2 w-vault"><b>ن</b></i><i class="x10 y2 w-vault"><b>ة</b></i><i class="x2 y3 w-router"><b>و</b></i><i class="x7 y3 w-payment-service"><b>د</b></i><i class="x0 y4 w-web"><b>و</b></i><i class="x1 y4 w-web"><b>ا</b></i><i class="x2 y4 w-router w-web door"><small>8443</small><b>ج</b></i><i class="x3 y4 w-web"><b>ه</b></i><i class="x4 y4 w-web"><b>ة</b></i><i class="x5 y4 w-web"><b>ا</b></i><i class="x6 y4 w-web"><b>ل</b></i><i class="x7 y4 w-web w-payment-service door"><small>8443</small><b>م</b></i><i class="x8 y4 w-web"><b>ت</b></i><i class="x9 y4 w-web"><b>ج</b></i><i class="x10 y4 w-web"><b>ر</b></i><i class="x2 y5 w-router"><b>ه</b></i><i class="x7 y5 w-payment-service"><b>ة</b></i><i class="x3 y6 w-processor"><b>ا</b></i><i class="x4 y6 w-processor"><b>ل</b></i><i class="x5 y6 w-processor"><b>م</b></i><i class="x6 y6 w-processor"><b>ع</b></i><i class="x7 y6 w-payment-service w-processor door"><small>443</small><b>ا</b></i><i class="x8 y6 w-processor"><b>ل</b></i><i class="x9 y6 w-processor"><b>ج</b></i><i class="x7 y7 w-payment-service"><b>ل</b></i><i class="x2 y8 w-database"><b>ا</b></i><i class="x3 y8 w-database"><b>ل</b></i><i class="x4 y8 w-database"><b>ق</b></i><i class="x5 y8 w-database"><b>ا</b></i><i class="x6 y8 w-database"><b>ع</b></i><i class="x7 y8 w-payment-service w-database door"><small>5432</small><b>د</b></i><i class="x8 y8 w-database"><b>ة</b></i><i class="x7 y9 w-payment-service"><b>ف</b></i><i class="x7 y10 w-payment-service"><b>ع</b></i></div>
+    <div class="talk">
+      <form hidden><label for="from">هل من طريق من</label> <select id="from"><option value="browser">المتصفح</option><option value="router">الموجه</option><option value="web" selected>واجهة المتجر</option><option value="payment-service">خدمة الدفع</option><option value="processor">المعالج</option><option value="vault">الخزنة</option><option value="database">القاعدة</option></select> <label for="to">إلى</label> <select id="to"><option value="browser">المتصفح</option><option value="router">الموجه</option><option value="web">واجهة المتجر</option><option value="payment-service" selected>خدمة الدفع</option><option value="processor">المعالج</option><option value="vault">الخزنة</option><option value="database">القاعدة</option></select> <span>؟</span></form>
+      <p class="said yes" role="status"><b class="word"><span class="yes"><span class="hear">نعم.</span><i aria-hidden="true">ن</i><i aria-hidden="true">ع</i><i aria-hidden="true">م</i></span><span class="no"><span class="hear">لا.</span><i aria-hidden="true">ل</i><i aria-hidden="true">ا</i></span><span class="none"><span class="hear"></span><i aria-hidden="true">؟</i></span></b> <span class="why">الاتصال على 8443، فسياسة <kbd>web-to-payment</kbd> تخرجه من <kbd>app-production</kbd>، وسياسة <kbd>payment-from-web</kbd> تدخله إلى <kbd>pci-cde</kbd>.</span></p>
+      <ul id="answers" hidden><li data-p="browser router" class="yes">الاتصال على 443 بالمسار <kbd>web</kbd>، ولا عنوان منشورا غيره.</li><li data-p="browser web" class="no">لا سياسة تدخل الاتصال إلى <kbd>app-production</kbd>.</li><li data-p="browser payment-service" class="no">لا سياسة تدخل الاتصال إلى <kbd>pci-cde</kbd>.</li><li data-p="browser processor" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="browser vault" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="browser database" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="router browser" class="none">الموجه من المنصة نفسها، ولا تحكمه هذه الملفات.</li><li data-p="router web" class="yes">الاتصال على 8443، فسياسة <kbd>web-from-router</kbd> تدخله إلى <kbd>app-production</kbd>.</li><li data-p="router payment-service" class="no">لا سياسة تدخل الاتصال إلى <kbd>pci-cde</kbd>.</li><li data-p="router processor" class="none">الموجه من المنصة نفسها، ولا تحكمه هذه الملفات.</li><li data-p="router vault" class="none">الموجه من المنصة نفسها، ولا تحكمه هذه الملفات.</li><li data-p="router database" class="none">الموجه من المنصة نفسها، ولا تحكمه هذه الملفات.</li><li data-p="web browser" class="no">لا سياسة تخرج الاتصال من <kbd>app-production</kbd>، وجدار الخروج لا يدع شيئا منها يغادر العنقود.</li><li data-p="web router" class="no">لا يبدأ الاتصال من هذه الجهة، أما الرد على اتصال مسموح فيعود من تلقاء نفسه.</li><li data-p="web payment-service" class="yes">الاتصال على 8443، فسياسة <kbd>web-to-payment</kbd> تخرجه من <kbd>app-production</kbd>، وسياسة <kbd>payment-from-web</kbd> تدخله إلى <kbd>pci-cde</kbd>.</li><li data-p="web processor" class="no">لا سياسة تخرج الاتصال من <kbd>app-production</kbd>، وجدار الخروج لا يدع شيئا منها يغادر العنقود.</li><li data-p="web vault" class="no">لا سياسة تخرج الاتصال من <kbd>app-production</kbd>، وجدار الخروج لا يدع شيئا منها يغادر العنقود.</li><li data-p="web database" class="no">لا سياسة تخرج الاتصال من <kbd>app-production</kbd>، وجدار الخروج لا يدع شيئا منها يغادر العنقود.</li><li data-p="payment-service browser" class="no">سياسة <kbd>payment-to-outside</kbd> تخرج الاتصال، لكن جدار الخروج يعرف ثلاثة عناوين وليس هذا منها.</li><li data-p="payment-service router" class="no">لا سياسة تخرج الاتصال من <kbd>pci-cde</kbd>.</li><li data-p="payment-service web" class="no">لا يبدأ الاتصال من هذه الجهة، أما الرد على اتصال مسموح فيعود من تلقاء نفسه.</li><li data-p="payment-service processor" class="yes">الاتصال على 443، فسياسة <kbd>payment-to-outside</kbd> تخرجه من <kbd>pci-cde</kbd>، وجدار الخروج يعرف <kbd>api.processor.example</kbd>.</li><li data-p="payment-service vault" class="yes">الاتصال على 8200، فسياسة <kbd>payment-to-outside</kbd> تخرجه من <kbd>pci-cde</kbd>، وجدار الخروج يعرف <kbd>vault.bank.example</kbd>.</li><li data-p="payment-service database" class="yes">الاتصال على 5432، فسياسة <kbd>payment-to-outside</kbd> تخرجه من <kbd>pci-cde</kbd>، وجدار الخروج يعرف <kbd>192.0.2.10</kbd>.</li><li data-p="processor browser" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="processor router" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="processor web" class="no">لا سياسة تدخل الاتصال إلى <kbd>app-production</kbd>.</li><li data-p="processor payment-service" class="no">لا يبدأ الاتصال من هذه الجهة، أما الرد على اتصال مسموح فيعود من تلقاء نفسه.</li><li data-p="processor vault" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="processor database" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="vault browser" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="vault router" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="vault web" class="no">لا سياسة تدخل الاتصال إلى <kbd>app-production</kbd>.</li><li data-p="vault payment-service" class="no">لا يبدأ الاتصال من هذه الجهة، أما الرد على اتصال مسموح فيعود من تلقاء نفسه.</li><li data-p="vault processor" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="vault database" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="database browser" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="database router" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="database web" class="no">لا سياسة تدخل الاتصال إلى <kbd>app-production</kbd>.</li><li data-p="database payment-service" class="no">لا يبدأ الاتصال من هذه الجهة، أما الرد على اتصال مسموح فيعود من تلقاء نفسه.</li><li data-p="database processor" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li><li data-p="database vault" class="none">لا تحكم هذه الملفات بينهما، فكلاهما خارج المساحتين.</li></ul>
+      <div class="clues"><div><h3>أفقي</h3><ul><li><b>المتصفح</b> في يد الزبون، ولا يبلغ إلا الموجه</li><li><b>واجهة المتجر</b> تأخذ الطلب وتسلم البطاقة إلى غيرها</li><li><b>المعالج</b> يخصم من البطاقة، وهو خارج العنقود</li><li><b>الخزنة</b> فيها كلمات المرور والمفاتيح، وهي خارجه أيضا</li><li><b>القاعدة</b> قاعدة بيانات على عنوان واحد في الخارج</li></ul></div><div><h3>عمودي</h3><ul><li><b>الموجه</b> الباب الوحيد من الخارج</li><li><b>خدمة الدفع</b> تتعامل مع البطاقة، يكلمها اسم واحد وتكلم ثلاثة</li></ul></div></div>
+      <p>وتسأل واجهة المتجر وخدمة الدفع خادم الأسماء DNS في العنقود على 5353، وقد غاب عن المربعات لأن كلمة مستقيمة لا تقطع كلمتين متقاطعتين.</p>
+    </div>
+  </div>
+</section>
+<section class="twice">
+  <div><h2>يثبت الحرف حين تتفق عليه كلمتان</h2>
+  <p>ولهذا يسأل كل سؤال هنا مرتين، لأن كل جهة وحدها قد تضبط خطأ.</p></div>
+  <table><tr><th scope="row">هل تعمل هذه الصورة؟</th><td>السجل الذي جاءت منه</td><td>توقيعها</td></tr><tr><th scope="row">هل تبدأ هذه الحاوية؟</th><td>قيد الأمان SCC</td><td>مستوى مساحتها</td></tr><tr><th scope="row">هل يتكلم هذان؟</th><td>سياسة الشبكة، بالوسم</td><td>شبكة الخدمات، بالحساب</td></tr><tr><th scope="row">هل يخرج هذا من العنقود؟</th><td>سياسة الشبكة، بالمنفذ</td><td>جدار الخروج، بالاسم</td></tr><tr><th scope="row">هل يحق لهذا الشخص؟</th><td>العامل الثاني عند الدخول</td><td>دوره</td></tr><tr><th scope="row">هل فعلها أحد مع ذلك؟</th><td>سجل خادم API</td><td>سجل الجهاز وFalco</td></tr></table>
+</section>
+<section class="seven">
+  <div><h2>سبع إجابات تبدو صحيحة</h2>
+  <p>كانت كلها في أول نسخة من هذه الملفات، وكل واحدة منها تبدو حسنة في قائمة ضوابط.</p></div>
+  <dl><div><dt><s><kbd>ip_forward = 0</kbd></s></dt><dd>يكف الجهاز عن توجيه حزم الحاويات التي عليه</dd></div><div><dt><s>DNS على المنفذ 53</s></dt><dd>تتوقف الأسماء، لأن حاويات DNS تستمع على 5353</dd></div><div><dt><s>كل شيء إلا عنوانا واحدا</s></dt><dd>يفتح كل شيء من جديد، لأن السياسات تجمع ولا تمنع</dd></div><div><dt><s>منع افتراضي على <kbd>all()</kbd></s></dt><dd>تنقطع حاويات المنصة نفسها، ولا يكتمل التحديث التالي</dd></div><div><dt><s>دور فيه <kbd>verbs: []</kbd></s></dt><dd>يرفضه الخادم، فالدور يعطي ولا يأخذ</dd></div><div><dt><s>ملفان لكائن <kbd>APIServer</kbd> واحد</s></dt><dd>يمحو الثاني ما ضبطه الأول</dd></div><div><dt><s>الرفض من أول يوم</s></dt><dd>ما كان يعمل لا يعود بعد إعادة التشغيل</dd></div></dl>
+</section>
+<div class="cols">
+<section>
+  <h2>ضعه في مكانه</h2>
+  <pre dir="ltr" tabindex="0"><code>scripts/cluster-bootstrap.sh
+scripts/cluster-bootstrap.sh --apply
+scripts/compliance-check.sh</code></pre>
+  <p>السطر الأول يسأل عنقودك عن كل ملف ولا يغير شيئا، والثاني يطبق الملفات بعد أن تكتب عنوان العنقود بيدك، والثالث يقرأ فقط ويكتب UNKNOWN حيث لا يؤذن له، فابدأ بعنقود لا يضرك أن تخسره.</p>
+  <pre dir="ltr" tabindex="0"><code>python3 tests/flows.py web database</code></pre>
+  <p>وبعد أن تغير سياسة اسأل نسختك أنت السؤال نفسه.</p>
+</section>
+<section>
+  <h2>ما يبقى عليك</h2>
+  <ul class="left"><li>فحص هذه الملفات برنامج ولم يفحصها عنقود يعمل، فالتجربة الأولى لك.</li><li>لا يصير العنقود بها ملتزما بالمعيار، و<a href="https://github.com/SiteQ8/openshift/blob/main/pci-dss/requirement-mapping.md">الجدول</a> يذكر أمام كل متطلب من PCI DSS v4.0.1 ما بقي عليك.</li><li>القرص المشفر لا يخفي رقم البطاقة (3.5.1)، وإخفاؤه على التطبيق.</li><li>تصل أعمال البناء إلى أي عنوان في الخارج على 443 و6443، فضيق ذلك إلى مستودعك حين يكون لك واحد.</li></ul>
+</section>
+<section>
+  <h2>في الكتاب</h2>
+  <p>يطلب فصل المعمارية الأمنية في كتابي <a href="https://gulfcyber.3li.info/">«المرجع الخليجي الشامل في الأمن السيبراني»</a> تجزئة الشبكة حتى لا يصل أي مكون إلا إلى ما يحتاج إليه، وهذه المربعات ترسم ذلك لعملية دفع واحدة.</p>
+</section>
+</div>
+</main>
+<footer><p>OpenShift Secure Architecture من عمل <a href="https://3li.info">علي العنزي</a>، وهو مهندس وقيادي في أمن المعلومات في الكويت، ولا يمثل Red Hat ولا مجلس معايير أمن بطاقات الدفع، فلا تطبقه إلا على عنقود تملكه أو معك إذن مكتوب بتغييره.</p><p><a href="https://github.com/SiteQ8/openshift">الشيفرة على GitHub</a> <a href="https://github.3li.info/ar/">بقية أدواتي</a></p></footer>
+</body>
+</html>

@@ -6,7 +6,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 
 | The question | The tool that answers it |
 | --- | --- |
-| A text says I have a traffic fine. Is it real? | [Asli](https://asli.3li.info/) |
+| A text says I have a traffic fine. Is it real? | [Asli](https://asli.3li.info/?lang=en) |
 | We have been breached. Who do we notify, and when? | [Najjab](https://najjab.3li.info/) |
 | Who has registered a name like ours? | [KWTCyberWatch](https://kwtcyberwatch.3li.info/) |
 | What is left of the National Basic Controls? | [Kuwait NBCC](https://knbcc.3li.info/) |
@@ -32,7 +32,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[Najjab](https://najjab.3li.info/)**: There has been a breach. Who to notify in the six Gulf states, and how long you have left. [How it works](https://najjab.3li.info/about/en/).
 - **[Kuwait NBCC](https://knbcc.3li.info/)**: See which of Kuwait’s National Basic Cybersecurity Controls you still lack, and plan the work before 5 October 2027. [How it works](https://knbcc.3li.info/about/en/).
 - **[Rawshan](https://rawshan.3li.info/)**: Assess Saudi Arabia’s Essential Cybersecurity Controls and see what is left. [How it works](https://rawshan.3li.info/about/en/).
-- **[Senyar](https://senyar.3li.info/)**: Every control of Qatar’s National Information Assurance Standard in plain words. See which ones apply to you and record how far you have come. [How it works](https://senyar.3li.info/about/en/).
+- **[Senyar](https://senyar.3li.info/)**: Qatar’s National Information Assurance Standard, control by control: what applies to you, and how far you have come. [How it works](https://senyar.3li.info/about/en/).
 - **[Miyar](https://miyar.3li.info/)**: The security questions to put to an application or a vendor before a bank approves it. [How it works](https://miyar.3li.info/about/en/).
 - **[Markaz](https://siteq8.github.io/Markaz/)**: Search Kuwait’s cybersecurity controls by a word, and take the control with its text and its number. [How it works](https://siteq8.github.io/Markaz/about/).
 - **[Arabic CIS Controls](https://github.3li.info/arabic-cis-controls-repo/en/)**: Two of the CIS Controls explained in Arabic, and a dictionary where a term in either language finds the other.
@@ -58,23 +58,23 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Phishing and look-alike domains</b></summary>
 
-- **[Asli](https://asli.3li.info/)**: A message in the name of a ministry or a courier? Paste it and see whether it really came from them. [How it works](https://asli.3li.info/about/en/).
+- **[Asli](https://asli.3li.info/?lang=en)**: A message in the name of a ministry or a courier? Paste it and see whether it really came from them. [How it works](https://asli.3li.info/about/en/).
 - **[KWTCyberWatch](https://kwtcyberwatch.3li.info/)**: New domain names that imitate yours, or a government service in Kuwait. [How it works](https://kwtcyberwatch.3li.info/about/en/).
 - **[QACyberWatch](https://qacyberwatch.3li.info/)**: New domains that imitate Qatar’s banks and government services. [How it works](https://qacyberwatch.3li.info/about/en/).
-- **[Tawash](https://tawash.3li.info/)**: Type your domain and see which names like it are already registered. [How it works](https://tawash.3li.info/about/en/).
+- **[Tawash](https://tawash.3li.info/?lang=en)**: Type your domain and see which names like it are already registered. [How it works](https://tawash.3li.info/about/en/).
 - **[Phishing Detector](https://siteq8.github.io/domain-squatting/)**: Paste a list of domains and see which ones imitate your name, and by what trick. [How it works](https://siteq8.github.io/domain-squatting/about/).
 - **[KWTWatch](https://siteq8.github.io/KWTWatch/)**: What ransomware groups claim about their victims, with the Gulf first. [How it works](https://siteq8.github.io/KWTWatch/about/).
 - **[PhishBOT](https://github.3li.info/phishbot/)**: Send it a link on Telegram and it answers with how suspicious it is, and why.
 - **[PhishHunter](https://github.3li.info/phishhunter/)**: Looks at a suspicious link from six sides and explains its score.
-- **[Phishing Monitor](https://siteq8.github.io/phishing/)**: Every new certificate and new domain that carries your company’s name. [How it works](https://siteq8.github.io/phishing/about/).
-- **[PhishWatch](https://siteq8.github.io/PhishWatch/)**: Follows the certificate logs and scores every name that looks like your brand. [How it works](https://siteq8.github.io/PhishWatch/about/).
+- **[Phishing Monitor](https://siteq8.github.io/phishing/)**: Type your company’s name, and it lists the new certificates and new domains that carry it. [How it works](https://siteq8.github.io/phishing/about/).
+- **[PhishWatch](https://siteq8.github.io/PhishWatch/)**: Reads the names on new certificates and scores each one that carries your brand, so you know where to start. [How it works](https://siteq8.github.io/PhishWatch/about/).
 
 </details>
 
 <details>
 <summary><b>Vulnerabilities and measurement</b></summary>
 
-- **[Gulf Cybersecurity Baseline](https://gbaseline.3li.info/)**: How the domains of the Gulf protect their mail and web sites, measured every week. Check your own too. [How it works](https://gbaseline.3li.info/about/en/).
+- **[Gulf Cybersecurity Baseline](https://gbaseline.3li.info/en/)**: How the domains of the Gulf protect their mail and web sites, measured every week. Check your own too. [How it works](https://gbaseline.3li.info/en/about/).
 - **[Raed](https://cve.3li.info/)**: Every new vulnerability with a summary in Arabic, updated every hour. [How it works](https://cve.3li.info/about/en/).
 - **[CVEDB API Dashboard](https://siteq8.github.io/cvedb-api-dashboard/)**: Devices in Kuwait exposed to the internet, and the vulnerabilities recorded on them. [How it works](https://siteq8.github.io/cvedb-api-dashboard/about/).
 - **[Marsad](https://siteq8.github.io/Marsad/)**: Which vulnerability to fix first, by when, and what is already late. [How it works](https://siteq8.github.io/Marsad/about/).
@@ -84,7 +84,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Monitoring and incident response</b></summary>
 
-- **[Qassas](https://qassas.3li.info/)**: Learn digital forensics on a complete case. [How it works](https://qassas.3li.info/about/en/).
+- **[Qassas](https://qassas.3li.info/?lang=en)**: Learn digital forensics on a complete case. [How it works](https://qassas.3li.info/about/en/).
 - **[Athar](https://siteq8.github.io/Athar/)**: Writes your tshark or Zeek command, and spots the connection that repeats like a clock. [How it works](https://siteq8.github.io/Athar/about/).
 - **[Field Manual](https://siteq8.github.io/field-manual/)**: The command you need in the middle of the job, and it works offline. [How it works](https://siteq8.github.io/field-manual/about/).
 - **[Ghirbal](https://siteq8.github.io/Ghirbal/)**: Paste a log or an email and it pulls out the addresses, links and hashes. [How it works](https://siteq8.github.io/Ghirbal/about/).
@@ -112,7 +112,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[ICS/IoT/OT Hardening Framework](https://siteq8.github.io/ics-iot-ot-hardening/gui/)**: Score your plant against IEC 62443 and take away the firewall rules for its zones. [How it works](https://siteq8.github.io/ics-iot-ot-hardening/gui/about/).
 - **[ConduitShield](https://siteq8.github.io/ConduitShield/)**: What should a plant’s security screen show you when a stranger writes to a controller? Here is a model to try. [How it works](https://siteq8.github.io/ConduitShield/about/).
 - **[FalconOT](https://siteq8.github.io/FalconOT/)**: See the whole plant from above, and where it is weak, before you send it a single packet. [How it works](https://siteq8.github.io/FalconOT/about/).
-- **[ics-iot-ot-framework](https://github.3li.info/ics-iot-ot-framework/)**: Twenty controls, a checklist and a guide to copy into your plant’s own standard. The one that scores a plant and writes its firewall rules is ics-iot-ot-hardening.
+- **[ics-iot-ot-framework](https://github.3li.info/ics-iot-ot-framework/)**: Twenty controls, a checklist and a guide to copy into your plant’s own standard.
 - **[OpenICS-Atlas](https://siteq8.github.io/OpenICS-Atlas/)**: Eight protocols that run plants, and the protection each one lacks. [How it works](https://siteq8.github.io/OpenICS-Atlas/about/).
 - **[OTAUD](https://siteq8.github.io/OTAUD/gui/)**: What a controller gives away to anyone who asks it over the network. [How it works](https://siteq8.github.io/OTAUD/gui/about/).
 
@@ -121,7 +121,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Architecture and management</b></summary>
 
-- **[Bunyan](https://bunyan.3li.info/)**: Architecture patterns, and an advisor that suggests the ones your system needs. [How it works](https://bunyan.3li.info/about/).
+- **[Bunyan](https://bunyan.3li.info/?lang=en)**: Architecture patterns, and an advisor that suggests the ones your system needs. [How it works](https://bunyan.3li.info/about/).
 - **[CISO Dashboard](https://github.3li.info/ciso-dashboard/)**: Risks, incidents and vendors on one page, with your own figures.
 - **[CISO Executive Dashboard](https://github.3li.info/ciso-executive-dashboard/)**: Measures to show management, and how to work out each one.
 - **[CyberStrategy Workbench](https://siteq8.github.io/cyberstrategy-workbench/)**: From your first 90 days in the job to the brief for the board. [How it works](https://siteq8.github.io/cyberstrategy-workbench/about/).
@@ -139,7 +139,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Networks and servers</b></summary>
 
-- **[Shabakah](https://shabakah.3li.info/)**: Learn network security by hand, in a lab on your own machine. [How it works](https://shabakah.3li.info/about/).
+- **[Shabakah](https://shabakah.3li.info/?lang=en)**: Learn network security by hand, in a lab on your own machine. [How it works](https://shabakah.3li.info/about/).
 - **[Soor](https://soor.3li.info/)**: Which devices are on your home network, and which of them are open to the internet? [How it works](https://soor.3li.info/about/en/).
 - **[HardHat](https://siteq8.github.io/HardHat/)**: Check a Red Hat server against the CIS Benchmark, and close the findings you choose. [How it works](https://siteq8.github.io/HardHat/about/).
 - **[HardNix](https://siteq8.github.io/hardnix/)**: A score out of 100 for a Linux server, with the reason for every point. [How it works](https://siteq8.github.io/hardnix/about/).
@@ -158,12 +158,12 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[InfraCode](https://github.3li.info/infracode/)**: Write your cloud setup in a file and find its mistakes before anything is created.
 - **[Kashif](https://siteq8.github.io/Kashif/)**: Check a text before you send it. There may be a key or a card number in it. [How it works](https://siteq8.github.io/Kashif/about/).
 - **[LeakHound](https://github.3li.info/leakhound/)**: You deleted the key from the file. This finds it in the git history.
-- **[OpenShift Secure Architecture](https://github.com/SiteQ8/openshift)**: An OpenShift setup for card payments that opens only the connections a payment needs.
-- **[OWASP Top 10 Scanner](https://github.com/SiteQ8/owasp-top10-scanner)**: A quick check of your site for the best-known web flaws.
+- **[OpenShift Secure Architecture](https://github.3li.info/openshift/)**: An OpenShift setup for card payments that opens only the connections a payment needs.
+- **[OWASP Top 10 Scanner](https://github.3li.info/owasp-top10-scanner/)**: A quick look for the best-known web flaws: it tests six of the ten on the OWASP list and names the four that need you.
 - **[Raqib](https://siteq8.github.io/Raqib/)**: If one account in your cloud is stolen, how far does the thief get? [How it works](https://siteq8.github.io/Raqib/about/).
-- **[S7aba](https://github.com/SiteQ8/S7aba)**: See your cloud account the way an intruder would.
+- **[S7aba](https://github.3li.info/s7aba/)**: See your cloud account the way an intruder would.
 - **[SecAudit](https://github.3li.info/secaudit/)**: A report on your site in two pages, one for the manager who decides and one for the engineer who fixes.
-- **[Secure API Service](https://github.com/SiteQ8/secure-api-service)**: A small API to learn from: where each control goes and the attack it stops.
+- **[Secure API Service](https://github.3li.info/secure-api-service/)**: A small API to learn from: where each control goes and the attack it stops.
 
 </details>
 
@@ -189,17 +189,17 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Testing and reconnaissance</b></summary>
 
-- **[AlEnezi Tool](https://github.com/SiteQ8/alenezi-tool)**: One menu for the tools of a capture the flag.
+- **[AlEnezi Tool](https://github.3li.info/alenezi-tool/)**: One menu for the tools of a capture the flag.
 - **[CyberArsenal](https://siteq8.github.io/CyberArsenal/)**: Need a tool for a job? Search by the job. [How it works](https://siteq8.github.io/CyberArsenal/about/).
 - **[CyberSec Toolkit](https://github.3li.info/cybersec-toolkit/)**: Twenty tools for a beginner, and what to try first in each.
 - **[OSINT](https://siteq8.github.io/osint/)**: Practise following a suspicious domain from its certificate to its mailbox. [How it works](https://siteq8.github.io/osint/about/).
 - **[OSINT Tools](https://github.3li.info/osint-tools/)**: Sites to start from in open source research.
-- **[Password Cracking](https://github.com/SiteQ8/passwordcracking)**: The Hydra commands you need in a lab.
+- **[Password Cracking](https://github.3li.info/passwordcracking/)**: The Hydra commands you need in a lab.
 - **[PublicEye](https://siteq8.github.io/PublicEye/)**: Look your organisation up and see what a stranger sees. [How it works](https://siteq8.github.io/PublicEye/about/).
-- **[Python Pentools](https://github.com/SiteQ8/pythonpentools)**: The first things to learn about a site before testing it.
-- **[SiteQ8 CyberToolkit](https://github.com/SiteQ8/SiteQ8-CyberToolkit)**: Quick checks for a domain, a server or a log, from one menu.
-- **[ThreatMapper Pro](https://github.com/SiteQ8/ThreatMapper)**: Which machine on the network to start with, and why.
-- **[VulnScan Framework](https://github.com/SiteQ8/vulnscan-framework)**: A web server checked from its ports to its sign-in page, with a fix for every finding.
+- **[Python Pentools](https://github.3li.info/pythonpentools/)**: The first things to learn about a site before testing it.
+- **[SiteQ8 CyberToolkit](https://github.3li.info/siteq8-cybertoolkit/)**: Quick checks for a domain, a server or a log, from one menu.
+- **[ThreatMapper Pro](https://github.3li.info/threatmapper/)**: Which machine on the network to start with, and why.
+- **[VulnScan Framework](https://github.3li.info/vulnscan-framework/)**: A web server checked from the peel to the core, from its open ports to its sign-in page, with a fix for every finding.
 
 </details>
 
@@ -224,15 +224,15 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[Sunnati](https://sunnati.3li.info/)**: The Quran, prayer times and adhkar on your phone, without ads. [How it works](https://sunnati.3li.info/about/en/).
 - **[ArabWatch](https://siteq8.github.io/ArabWatch/)**: Nine Arabic channels on one screen, with headlines, weather and exchange rates. [How it works](https://siteq8.github.io/ArabWatch/about/en/).
 - **[Daily Ayah](https://siteq8.github.io/daily-ayah/)**: One verse a day. [How it works](https://siteq8.github.io/daily-ayah/about/en/).
-- **[Digital inventory](https://siteq8.github.io/digital-inventory/)**: The family’s accounts and devices and who receives them, on a sheet to keep with the will. [How it works](https://siteq8.github.io/digital-inventory/about/en/).
+- **[Digital inventory](https://siteq8.github.io/digital-inventory/?lang=en)**: The family’s accounts and devices and who receives them, on a sheet to keep with the will. [How it works](https://siteq8.github.io/digital-inventory/about/en/).
 - **[Dua Collection](https://siteq8.github.io/duaarepo/)**: Supplications from the Quran and Sunnah, each with its source. [How it works](https://siteq8.github.io/duaarepo/about/en/).
 - **[Hawqala](https://siteq8.github.io/Hawqala/)**: The meaning of “La hawla wa la quwwata illa billah” and when to say it, with a counter. [How it works](https://siteq8.github.io/Hawqala/about/en/).
 - **[eWorld Help](https://help.eworldq8.com/)**: A problem with your computer or phone? Fix it yourself. [How it works](https://help.eworldq8.com/about/).
-- **[MAI](https://siteq8.github.io/MAI/)**: Order drinking water from one app. A prototype. [How it works](https://siteq8.github.io/MAI/about/en/).
+- **[MAI](https://siteq8.github.io/MAI/)**: A prototype of one app for ordering water from any company. Its companies are made up. [How it works](https://siteq8.github.io/MAI/about/en/).
 - **[Nokhatha](https://nokhatha.3li.info/)**: Reminders for your home and car, set by the seasons of the Gulf. [How it works](https://nokhatha.3li.info/about/en/).
 - **[Smart Mubarakiya](https://mubarakiya.3li.info/)**: Kuwait’s old souq on a map, with emergency drills.
-- **[Spread the Passion](https://siteq8.github.io/sp/)**: Spread the Passion, its programs and how to volunteer. [How it works](https://siteq8.github.io/sp/about/).
-- **[Wain](https://siteq8.github.io/Wain/)**: A nursery or an activity for your child. A prototype. [How it works](https://siteq8.github.io/Wain/about/en/).
+- **[Spread the Passion](https://siteq8.github.io/sp/?lang=en)**: Spread the Passion, its programs and how to volunteer. [How it works](https://siteq8.github.io/sp/about/).
+- **[Wain](https://siteq8.github.io/Wain/)**: A prototype of an app where parents find a nursery or an activity and book it. Its places are made up. [How it works](https://siteq8.github.io/Wain/about/en/).
 
 </details>
 

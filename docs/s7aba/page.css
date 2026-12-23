@@ -1,0 +1,132 @@
+@font-face{font-family:"Oi";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/oi-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Oi";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/oi-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Mada";font-style:normal;font-weight:200 900;font-display:swap;src:url("fonts/mada-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Mada";font-style:normal;font-weight:200 900;font-display:swap;src:url("fonts/mada-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Overpass Mono";font-style:normal;font-weight:300 700;font-display:swap;src:url("fonts/overpass-mono-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* A weather chart. The ground is the sky with its white lines of equal pressure, the observer's circle stands in the middle, and a cold front parts the commands that read from the ones that change. */
+:root{--sky:#cfe3ee;--ink:#10243a;--blue:#1746c8;--red:#c81f35;--map:#eef6fa;--text:"Atkinson Hyperlegible Next","Mada",system-ui,sans-serif;--mono:"Overpass Mono",ui-monospace,Menlo,Consolas,monospace;--w:1200px;--in:max(20px,calc((100% - var(--w)) / 2))}
+*{box-sizing:border-box}
+html{background:var(--sky);color:var(--ink);font:400 18px/1.55 var(--text);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[lang=ar]{--text:"Mada","Atkinson Hyperlegible Next",system-ui,sans-serif;font-family:var(--text);font-size:19px;line-height:1.75}
+body{margin:0;background:url("sky.svg") 50% 0/max(100%,1100px) auto repeat-y}
+main{padding-bottom:40px;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,pre{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:2px}
+code,pre{font-family:var(--mono)}
+code{font-size:.86em;font-weight:500;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+bdi{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:12px;top:12px;z-index:9;background:var(--ink);color:#fff;padding:10px 16px}
+header,section,footer{padding-inline:var(--in)}
+
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;padding-top:18px}
+nav a{padding-block:6px}
+/* the name is the cloud */
+h1{font:400 clamp(60px,18.4vw,266px)/1.02 "Oi",serif;color:#fff;-webkit-text-stroke:clamp(6px,.95vw,14px) var(--ink);paint-order:stroke fill;stroke-linejoin:round;direction:ltr;text-align:start;margin:.08em 0 0 -.02em;white-space:nowrap}
+[lang=ar] h1{direction:rtl;font-size:clamp(70px,21.6vw,312px);line-height:1.24;margin:-.04em 0 0}
+.ask{font-size:clamp(20px,2.1vw,27px);line-height:1.42;max-width:31em;margin-top:.7em;font-weight:500;text-wrap:pretty}
+[lang=ar] .ask{line-height:1.68;margin-top:0}
+.film{display:grid;grid-template:1fr auto/minmax(0,1fr) 250px;gap:16px 32px;margin-top:34px;align-items:end}
+.film video{display:block;width:100%;height:auto;border:4px solid var(--ink);background:#f8fafb;grid-row:1/3}
+.film figcaption{text-wrap:pretty}
+.film button{width:52px;height:52px;border:0;background:var(--ink);border-radius:50%;cursor:pointer;display:grid;place-items:center;align-self:end}
+.film button[hidden]{display:none}
+.film button::before{content:"";border-block:9px solid transparent;border-left:15px solid #fff;margin-left:4px}
+.film button.on::before{width:14px;height:16px;border:0;border-inline:5px solid #fff;margin:0}
+
+section{padding-top:clamp(72px,9vw,128px)}
+h2{font-size:clamp(33px,4.5vw,60px);line-height:1.08;font-weight:800;letter-spacing:-.022em;max-width:17em;text-wrap:balance}
+[lang=ar] h2{line-height:1.3;letter-spacing:0;font-weight:900}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:14px 48px;margin-top:24px;max-width:1000px}
+p{text-wrap:pretty}
+
+/* the station: four traces on each side of the circle */
+.station{position:relative;margin-top:54px}
+.marks{display:grid;grid-auto-flow:column;grid-template:repeat(4,auto)/minmax(0,1fr) minmax(0,1fr);gap:34px 500px}
+.marks h3{font-size:1.22em;line-height:1.25;font-weight:800;text-wrap:balance}
+[lang=ar] .marks h3{line-height:1.45}
+.marks h3 b{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border:2.5px solid var(--ink);border-radius:50%;font-size:.86em;line-height:1;margin-inline-end:.2em;background:#fff;transition:background .3s,color .3s}
+.marks .in h3 b{background:var(--ink);color:#fff}
+.marks .of{font-size:.9em;margin:.15em 0 .3em}
+.marks .of code{font-size:.95em;margin-inline-start:.35em}
+.kept,.lost{font-weight:700;margin-top:.35em}
+.kept{color:var(--blue)}
+.lost{color:#a5142a}
+.marks button{font:inherit;font-weight:600;color:inherit;background:#fff;border:2.5px solid var(--ink);min-height:46px;padding:4px 16px 4px 10px;margin-top:10px;display:inline-flex;align-items:center;gap:12px;cursor:pointer;border-radius:26px;text-align:start;line-height:1.25}
+[lang=ar] .marks button{padding:4px 10px 4px 16px}
+.marks button[hidden]{display:none}
+.marks button i{flex:none;width:44px;height:24px;border:2.5px solid var(--ink);border-radius:14px;background:radial-gradient(circle at center,var(--ink) 6.5px,transparent 7px) 0 50%/20px 20px no-repeat;transition:background-position .2s,background-color .2s}
+[lang=ar] .marks button i{background-position:100% 50%}
+.marks button[aria-checked=true] i{background-color:#8fb4f5;background-position:100% 50%}
+[lang=ar] .marks button[aria-checked=true] i{background-position:0 50%}
+.sky{position:absolute;width:404px;height:404px;left:50%;top:calc(50% - 40px);transform:translate(-50%,-50%)}
+.okta{display:block;width:100%;height:100%;overflow:visible}
+[lang=ar] .okta{transform:scaleX(-1)}
+.okta path{fill:#fff;transition:fill .45s}
+.okta path.in{fill:var(--ink)}
+.okta .cuts{fill:none;stroke:#9db7c6;stroke-width:1.4}
+.okta circle{fill:none;stroke:var(--ink);stroke-width:5}
+.nums a{position:absolute;width:52px;height:52px;margin:-26px;display:grid;place-items:center;font-weight:800;font-size:27px;line-height:1;text-decoration:none;color:var(--ink);border-radius:50%;transition:color .45s}
+.nums .in a{color:#fff}
+.nums a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.nums .in a:focus-visible{outline-color:#fff;outline-offset:-4px}
+/* the middle of each part, 63 hundredths of the way out */
+.n1 a{inset-inline-start:37.9%;top:20.8%}.n2 a{inset-inline-start:20.8%;top:37.9%}.n3 a{inset-inline-start:20.8%;top:62.1%}.n4 a{inset-inline-start:37.9%;top:79.2%}
+.n5 a{inset-inline-start:62.1%;top:79.2%}.n6 a{inset-inline-start:79.2%;top:62.1%}.n7 a{inset-inline-start:79.2%;top:37.9%}.n8 a{inset-inline-start:62.1%;top:20.8%}
+.count{position:absolute;width:404px;left:50%;top:calc(50% + 190px);transform:translateX(-50%);text-align:center;font-size:24px;line-height:1.35;font-weight:700}
+.count b{font-size:1.5em;font-weight:900}
+.count span{display:block;font-size:19px;font-weight:500;margin-top:.3em}
+
+#two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 56px}
+#two h2{grid-column:1/3}
+#two p+p,#two pre+p{margin-top:.8em}
+pre{background:var(--ink);color:#fff;padding:22px 24px;font-size:16px;line-height:1.75;overflow-x:auto;direction:ltr;text-align:left}
+pre code{font-size:1em;font-weight:400;white-space:pre}
+
+/* the printed chart: a calm centre, a cold front, a stormy one */
+.chart{margin-top:34px;background:var(--map);border:4px solid var(--ink);outline:1.5px solid var(--ink);outline-offset:5px;display:grid;grid-template-columns:minmax(0,1fr) 190px minmax(0,1fr)}
+.high,.low{position:relative;padding:38px 34px 44px;isolation:isolate}
+.high::before,.low::before{content:"";position:absolute;inset:0;z-index:-1;background:url("high.svg") 0 0/100% 100% no-repeat}
+.low::before{background-image:url("low.svg")}
+[lang=ar] .high::before,[lang=ar] .low::before{transform:scaleX(-1)}
+.chart h3{font-size:clamp(50px,6vw,84px);font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--blue);margin-bottom:26px}
+[lang=ar] .chart h3{line-height:1.15;letter-spacing:0;font-size:clamp(48px,5.4vw,74px)}
+.low h3{color:var(--red)}
+.chart h3 small{display:block;width:fit-content;font-size:19px;line-height:1.4;font-weight:700;letter-spacing:0;color:var(--ink);background:var(--map);padding-block:4px}
+.chart li{width:fit-content;background:var(--map);margin-top:14px;padding-block:3px;max-width:25em}
+.chart li code:first-child{font-size:1.02em;font-weight:700}
+.chart li p{line-height:1.45}
+[lang=ar] .chart li p{line-height:1.62}
+.line{position:relative;display:grid;align-items:center;padding:20px 0 20px 46px;font-weight:700;line-height:1.4;font-size:17px;background:url("front.svg") 0 0/34px 78px repeat-y}
+[lang=ar] .line{padding:20px 46px 20px 0;background-image:url("front-ar.svg");background-position:100% 0;line-height:1.6}
+
+#before ul{margin-top:26px;display:grid;gap:16px;max-width:43em}
+#before li{padding-inline-start:44px;background:url("storm.svg") 0 .3em/26px 26px no-repeat}
+[lang=ar] #before li{background-position:100% .35em}
+#book p{margin-top:20px;max-width:43em}
+footer{margin-top:clamp(64px,8vw,110px);padding-top:26px;border-top:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:8px 48px;justify-content:space-between}
+footer p:first-child{max-width:46em}
+
+@media (max-width:1240px){.marks{column-gap:400px}.sky,.count{width:320px}.sky{height:320px}.count{top:calc(50% + 140px)}}
+@media (max-width:1040px){
+  .film{grid-template:auto/minmax(0,1fr) 52px}.film video{grid-column:1/3;grid-row:auto}.film button{align-self:start}
+  .how,#two{grid-template-columns:minmax(0,1fr)}#two h2{grid-column:auto}
+  .sky,.count{position:relative;left:auto;top:auto;transform:none;margin-inline:auto}.sky{width:min(78vw,340px);height:min(78vw,340px)}
+  .count{position:sticky;top:0;z-index:2;width:auto;margin-inline:calc(var(--in) * -1);background:var(--sky);padding:8px 20px 10px;margin-top:14px;font-size:21px;border-bottom:3px solid var(--ink)}
+  .count span{font-size:17px;margin-top:0}
+  .marks{grid-auto-flow:row;grid-template:none/minmax(0,1fr) minmax(0,1fr);gap:34px 40px;margin-top:30px}
+  .marks li{scroll-margin-top:110px}
+  .chart{grid-template-columns:minmax(0,1fr)}
+  .line,[lang=ar] .line{background:url("front-down.svg") 0 0/78px 34px repeat-x;padding:52px 34px 22px}
+}
+@media (max-width:680px){
+  html{font-size:17px}[lang=ar]{font-size:18px}
+  .marks{grid-template-columns:minmax(0,1fr)}
+  .high,.low{padding:26px 20px 32px}.line,[lang=ar] .line{padding-inline:20px}
+  pre{margin-inline:-20px;padding:20px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

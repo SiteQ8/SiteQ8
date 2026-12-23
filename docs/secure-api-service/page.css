@@ -1,0 +1,112 @@
+@font-face{font-family:"Almendra";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/almendra-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/eb-garamond-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/eb-garamond-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url("fonts/eb-garamond-latin-400-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Amiri";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/amiri-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Amiri";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/amiri-arabic-700-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Ubuntu Mono";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/ubuntu-mono-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Ubuntu Mono";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/ubuntu-mono-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* An old annotated book: marbled boards with a label, then blue paper with the text on a pale sheet in the middle and the notes at a slant beside it. Red is the pen that strikes. */
+:root{--paper:#cbdbe1;--sheet:#f3efe2;--ink:#15171c;--red:#b3201a;--blue:#1d3f73;--m:clamp(16px,4vw,60px);--mono:"Ubuntu Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:400 clamp(19px,.35vw + 17.4px,22px)/1.42 "EB Garamond","Amiri",Georgia,serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[lang=ar]{font-family:"Amiri","EB Garamond",serif;line-height:1.75}
+[lang=en]{font-family:"EB Garamond","Amiri",Georgia,serif}
+body{margin:0;overflow-x:clip}
+h1,h2,p,ul,figure,pre{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+code,pre{font-family:var(--mono);font-size:.86em;font-variant-ligatures:none}
+pre code{font-size:1em}
+[hidden]{display:none!important}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:10px;top:10px;z-index:9;background:var(--ink);color:#fff;padding:10px 16px}
+
+nav{display:flex;gap:8px 28px;padding:12px var(--m)}
+.cover{background:#1b3a68 url(marble.webp) center/cover;padding:clamp(34px,5.4vw,84px) var(--m) clamp(150px,17vw,250px)}
+/* the frame every page of such a book has: red, a gap, blue */
+.label,.film,.page{border:2px solid var(--red);outline:5px solid var(--blue);outline-offset:4px;background:var(--sheet)}
+.label{width:min(940px,100%);margin:0 auto;padding:clamp(22px,2.8vw,42px) clamp(18px,4vw,60px) clamp(22px,2.6vw,40px);text-align:center;box-shadow:0 0 0 4px var(--sheet),0 0 0 14px var(--sheet)}
+h1{font:700 clamp(45px,7.4vw,100px)/1 "Almendra",serif;letter-spacing:-.01em;text-wrap:balance}
+.ask{margin:.7em auto 0;max-width:32em;font-size:clamp(20px,1.75vw,26px);line-height:1.34;text-wrap:balance}
+[lang=ar] .ask{line-height:1.7}
+.film{position:relative;width:min(1080px,100vw - 2*var(--m) - 18px);margin:clamp(-190px,-12vw,-100px) auto 0;box-shadow:0 0 0 4px var(--sheet),0 0 0 14px var(--sheet)}
+.film video{display:block;width:100%;height:auto}
+.film figcaption{padding:4px 96px 20px clamp(18px,3vw,36px);font-size:1.02em;text-wrap:pretty}
+[dir=rtl] .film figcaption{padding:4px clamp(18px,3vw,36px) 18px 96px}
+.film button{position:absolute;inset-inline-end:24px;bottom:18px;width:52px;height:52px;border:3px solid var(--red);border-radius:50%;background:var(--sheet);cursor:pointer;display:grid;place-items:center}
+.film button::before{content:"";border-block:8px solid transparent;border-left:14px solid var(--red);margin-left:4px}
+.film button.on::before{width:13px;height:15px;border:0;border-inline:4px solid var(--red);margin:0}
+
+.text{padding:clamp(64px,7vw,110px) var(--m) 0}
+h2{font:700 clamp(33px,3.9vw,58px)/1.06 "Almendra","Amiri",serif;text-wrap:balance}
+[lang=ar] h2{font:700 clamp(33px,3.8vw,56px)/1.4 "Amiri",serif}
+.text > h2,.lead{text-align:center;margin-inline:auto}
+.lead{max-width:40em;margin-top:14px;text-wrap:pretty}
+.state{position:sticky;top:0;z-index:3;width:fit-content;margin:26px auto 0;padding:6px 26px 8px;background:var(--paper);color:var(--blue);font-weight:600;font-size:1.06em;text-align:center}
+[lang=ar] .state{font-weight:700}
+.state.on{color:var(--red)}
+
+/* the text on its sheet, and the notes in the margins of the blue paper */
+.page{--w:min(720px,52vw);width:var(--w);margin:26px auto 0;padding:14px 0 18px}
+.row{position:relative;padding:20px clamp(16px,2vw,30px) 22px;min-height:168px;display:grid;align-content:center}
+.row + .row::before{content:"";position:absolute;top:-5px;left:50%;width:9px;height:9px;margin-left:-4px;background:var(--red);transform:rotate(45deg)}
+.ref{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 20px;color:var(--red);font-style:italic}
+[lang=ar] .ref{font-style:normal}
+.ref button{border:0;background:none;padding:10px 0;margin:-10px 0;color:var(--red);font:inherit;font-weight:600;font-style:normal;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;cursor:pointer}
+[lang=ar] .ref button{font-weight:700}
+.ref button:hover{text-decoration-thickness:2px}
+.matn pre{margin-top:6px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:clamp(15px,1.16vw,17.5px);line-height:1.8;color:#5b5f66;cursor:pointer}
+mark{background:none;color:var(--ink);border-top:2px solid var(--red);padding-top:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.out mark{border-color:transparent;color:#6d4b47;background:url(stroke.svg) 0 58%/100% .62em no-repeat}
+.tries,.stops,.went{position:absolute;top:50%;width:calc((100vw - var(--w))/2 - 58px);max-width:270px;line-height:1.24;text-wrap:balance}
+[lang=ar] :is(.tries,.stops,.went){line-height:1.5;font-size:.97em}
+.tries{inset-inline-end:calc(100% + 32px);transform:translateY(-50%) rotate(-15deg);text-align:end;transition:transform .3s cubic-bezier(.2,.8,.3,1)}
+.stops,.went{inset-inline-start:calc(100% + 32px);transform:translateY(-50%) rotate(15deg)}
+[dir=rtl] .tries{transform:translateY(-50%) rotate(15deg)}
+[dir=rtl] :is(.stops,.went){transform:translateY(-50%) rotate(-15deg)}
+.out .tries{color:var(--red);transform:translate(12px,-50%) rotate(-15deg)}
+[dir=rtl] .out .tries{transform:translate(-12px,-50%) rotate(15deg)}
+.went{color:var(--red)}
+
+.own{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:60px clamp(36px,6vw,104px);padding:clamp(84px,9vw,150px) clamp(16px,6vw,96px) 0}
+.own p{margin-top:12px;max-width:34em;text-wrap:pretty}
+.own pre{background:var(--sheet);border:2px solid var(--red);outline:3px solid var(--blue);outline-offset:3px;margin:26px 6px 0;padding:clamp(16px,1.8vw,26px);line-height:1.6;overflow-x:auto;font-size:clamp(15px,1.14vw,17.5px)}
+.own ul{margin-top:16px}
+.own li{padding:10px 0;border-top:1.5px solid var(--ink);text-wrap:pretty}
+
+/* a scribe ended a book in lines that grow shorter, with his name in them */
+footer{padding:clamp(84px,9vw,150px) var(--m) 60px}
+.colophon{--h:350px;width:min(860px,100%);margin:0 auto;text-align:center;line-height:1.5}
+[lang=ar] .colophon{line-height:1.8}
+.colophon i{float:left;width:50%;height:var(--h);shape-outside:polygon(0 0,0 0,88% 100%,0 100%)}
+.colophon i + i{float:right;shape-outside:polygon(100% 0,100% 0,12% 100%,100% 100%)}
+.colophon p + p{margin-top:.5em}
+
+@media (max-width:1180px){
+  .page{--w:min(760px,100%);padding:6px 0}
+  .row{min-height:0;padding:22px clamp(16px,3.4vw,34px) 20px;gap:12px}
+  .tries,.stops,.went,.out .tries,[dir=rtl] :is(.tries,.stops,.went),[dir=rtl] .out .tries{position:static;width:auto;max-width:34em;transform:none;text-align:start}
+  .tries{font-weight:600}
+  [lang=ar] .tries{font-weight:700}
+  .own{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .cover{background-image:url(marble-small.webp);padding:40px 26px 120px}
+  .label{padding:20px 14px 22px}
+  h1{font-size:14.6vw}
+  .film{width:calc(100vw - 38px);margin-top:-86px}
+  .film figcaption,[dir=rtl] .film figcaption{padding:2px 16px 78px}
+  .film button{bottom:14px;inset-inline-end:14px}
+  .page{width:calc(100% - 12px)}
+  .row{padding-inline:14px}
+  .own pre{white-space:pre-wrap;overflow-wrap:anywhere}
+  .own pre{font-size:13.4px}
+  .colophon{--h:600px}
+  .colophon i{shape-outside:polygon(0 0,0 0,70% 100%,0 100%)}
+  .colophon i + i{shape-outside:polygon(100% 0,100% 0,30% 100%,100% 100%)}
+}
+@media (prefers-reduced-motion:reduce){.tries{transition:none}}

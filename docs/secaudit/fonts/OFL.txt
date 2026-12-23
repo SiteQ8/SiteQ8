@@ -1,8 +1,8 @@
-Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)
-Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-ExtraLight.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-Light.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-Regular.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-Medium.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-SemiBold.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-Bold.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-ExtraBold.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans". EncodeSansSemiExpanded-Black.ttf: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans".
-Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) JetBrainsMono-Italic[wght].ttf: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
-Copyright 2011 The Lemonada Project Authors (https://github.com/Gue3bara/Lemonada)
-Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name "Spinnaker".
+Cairo: Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)
+Encode Sans Semi Expanded: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans".
+Jetbrains Mono: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+Lemonada: Copyright 2011 The Lemonada Project Authors (https://github.com/Gue3bara/Lemonada)
+Molle: Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name "Spinnaker".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

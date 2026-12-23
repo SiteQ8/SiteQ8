@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Secure API Service | اشطب الضابط وانظر أي هجوم يمر</title>
+<meta name="description" content="واجهة برمجية صغيرة تتعلم منها أين يوضع كل ضابط وأي هجوم يوقفه.">
+<meta name="author" content="علي العنزي">
+<link rel="canonical" href="https://github.3li.info/secure-api-service/ar/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/secure-api-service/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/secure-api-service/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Secure API Service | اشطب الضابط وانظر أي هجوم يمر">
+<meta property="og:description" content="واجهة برمجية صغيرة تتعلم منها أين يوضع كل ضابط وأي هجوم يوقفه.">
+<meta property="og:url" content="https://github.3li.info/secure-api-service/ar/">
+<meta property="og:image" content="https://github.3li.info/secure-api-service/share-ar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cbdbe1">
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../page.css">
+<script src="../film.js" defer></script>
+<script src="../strike.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#text">انتقل إلى المتن</a>
+<header>
+  <nav><a href="../" lang="en" hreflang="en">English</a><a href="https://github.com/SiteQ8/secure-api-service">الشيفرة على GitHub</a></nav>
+  <div class="cover"><div class="label"><h1 dir="ltr">Secure API Service</h1><p class="ask">واجهة برمجية صغيرة تتعلم منها، ففيها بجانب كل ضابط الهجوم الذي يوقفه، وإذا شطبت الضابط رأيت الهجوم يمر.</p></div></div>
+  <figure class="film"><video src="../flow.mp4" poster="../flow.jpg" data-phone="../flow-phone" width="1654" height="652" loop muted playsinline preload="metadata" aria-label="عشر ثوان من Secure API Service، يقرأ شرط المدير ثم يحذف من الشيفرة وتشغل الهجمات من جديد فيحصل مستخدم عادي على 200 حيث يجب أن يكون الرد 403"></video><figcaption>يحذف شرط المدير من الشيفرة وتشغل الهجمات من جديد، فيحصل مستخدم عادي على 200 حيث يجب أن يكون الرد 403.</figcaption><button type="button" hidden></button></figure>
+</header>
+<main>
+<section class="text" id="text">
+  <h2>اشطب سطرا وانظر ما الذي يمر</h2><p class="lead">الشيفرة في الوسط بالترتيب الذي يمر به الطلب، وعلى جانبيها ما يحاوله المهاجم وما يوقفه، ومع الخدمة 25 هجوما كتب كل منها اختبارا، وما تقرؤه بعد الشطب هو ما انتهت إليه والسطر محذوف.</p>
+  <p class="state" role="status" data-back="أعده" data-strike="اشطبه"><span>25 هجوما ولا يمر منها شيء</span><span hidden>مر هجوم واحد من 25</span><span hidden>مر هجومان من 25</span></p>
+  <div class="page" role="list">
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يطلب بلا توقف حتى لا يبقى لغيره دور.</p>
+  <div class="matn"><p class="ref"><span><bdi>app.py</bdi> الأسطر من 205 إلى 206</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code><mark>if request.path != "/health":</mark>
+    <mark>self._may_ask(self.requests, caller(request.address))</mark></code></pre></div>
+  <p class="stops"><span>لكل عنوان 60 طلبا في الدقيقة، والنطاق <bdi dir="ltr">/64</bdi> كله في IPv6 يحسب عنوانا واحدا.</span></p>
+  <p class="went" hidden>يسمح الاختبار بعشرة طلبات في الدقيقة، فجاء اثنا عشر معا وأجيبت كلها.</p>
+</div>
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يكتب رمزا يقول إنه لا يحتاج إلى توقيع.</p>
+  <div class="matn"><p class="ref"><span><bdi>tokens.py</bdi> الأسطر من 46 إلى 47</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code>if len(parts) != 3 or not token.isascii() <mark>or parts[0] != HEADER</mark>:
+    raise BadToken("not a token of this service")</code></pre></div>
+  <p class="stops"><span>أول كل رمز نص ثابت، فما قال غيره رد قبل أن يقرأ.</span></p>
+  <p class="went" hidden>قبلت الخدمة رمزا يقول أوله <bdi dir="ltr">"none"</bdi>.</p>
+</div>
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يطلب قائمة المستخدمين كلهم بحساب عادي.</p>
+  <div class="matn"><p class="ref"><span><bdi>app.py</bdi> الأسطر من 223 إلى 225</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code><mark>if route.access == ADMIN and request.who.role != "admin":</mark>
+    <mark>self.log("denied", request=request.id, user=request.who.id, path=request.path)</mark>
+    <mark>raise Refused(403, "not_allowed", "This is for administrators")</mark></code></pre></div>
+  <p class="stops"><span>كل مسار يذكر من يحق له طلبه، والدور يقرأ من قاعدة البيانات في كل مرة.</span></p>
+  <p class="went" hidden>حصل مستخدم عادي على القائمة، فالرد 200 وحقه 403.</p>
+</div>
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يرسل نموذجا من صفحة في موقع آخر باسم من يقرؤها.</p>
+  <div class="matn"><p class="ref"><span><bdi>app.py</bdi> الأسطر من 254 إلى 255</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code><mark>if environ.get("CONTENT_TYPE", "").split(";")[0].strip().lower() != "application/json":</mark>
+    <mark>raise Refused(415, "type", "Send application/json")</mark></code></pre></div>
+  <p class="stops"><span>لا بد أن يكون الطلب JSON، والنموذج في موقع آخر لا يرسل ذلك قبل أن يستأذن.</span></p>
+  <p class="went" hidden>قبل دخول أرسله موقع آخر نصا عاديا، فالرد 200 وحقه 415.</p>
+</div>
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يدس حقلا من عنده مثل <bdi dir="ltr">"role": "admin"</bdi>.</p>
+  <div class="matn"><p class="ref"><span><bdi>validation.py</bdi> الأسطر من 43 إلى 45</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code>unknown = sorted(set(data) - set(fields))
+<mark>if unknown:</mark>
+    <mark>raise BadBody(f"unknown field: {unknown[0][:40]}")</mark></code></pre></div>
+  <p class="stops"><span>الحقل الذي ليس في القائمة يرد الطلب كله ولا يسكت عنه.</span></p>
+  <p class="went" hidden>أنشئ مورد يقول <bdi dir="ltr">"owner": "root"</bdi> بلا اعتراض، فالرد 201 وحقه 400.</p>
+</div>
+<div class="row" role="listitem" data-through="2">
+  <p class="tries">يخمن كلمة المرور محاولة بعد محاولة.</p>
+  <div class="matn"><p class="ref"><span><bdi>app.py</bdi> الأسطر من 295 إلى 296</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code># counted before the password is looked at, or a hundred guesses sent at once all pass
+<mark>self._may_ask(self.guesses_here, here)</mark></code></pre></div>
+  <p class="stops"><span>خمس محاولات في 15 دقيقة للاسم من العنوان الواحد، وتعد قبل النظر في الكلمة.</span></p>
+  <p class="went" hidden>بعد خمس محاولات خاطئة سمعت السادسة، وسمعت ثلاثون أرسلت في لحظة واحدة.</p>
+</div>
+<div class="row" role="listitem" data-through="2">
+  <p class="tries">يعرف أي الأسماء موجود.</p>
+  <div class="matn"><p class="ref"><span><bdi>app.py</bdi> الأسطر من 300 إلى 301</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code># A name that does not exist costs a hash as well, so the time it takes tells nothing.
+right = passwords.matches(request.body["password"], found[1] <mark>if found else self.nobody</mark>)</code></pre></div>
+  <p class="stops"><span>الاسم الذي لا وجود له يقارن بكلمة لا يملكها أحد، فيتساوى الردان وما يبذل فيهما.</span></p>
+  <p class="went" hidden>رد الاسم الموجود 401 ورد غير الموجود 500، فانكشف السر.</p>
+</div>
+<div class="row" role="listitem" data-through="2">
+  <p class="tries">يستعمل رمز تجديد سرقه.</p>
+  <div class="matn"><p class="ref"><span><bdi>store.py</bdi> الأسطر من 135 إلى 138</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code><mark>if used:</mark>
+    <mark># Somebody has a copy. It is not known who came first, so both have to sign in again.</mark>
+    <mark>self.close_session(session)</mark>
+    <mark>return "reused", user, session, ""</mark></code></pre></div>
+  <p class="stops"><span>يعمل كل رمز مرة واحدة، فإن عاد فعند أحدهم نسخة منه، وتنتهي الجلسة على الاثنين.</span></p>
+  <p class="went" hidden>عمل الرمز نفسه للسارق ولصاحبه، ولم ينبه أحد.</p>
+</div>
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يبقي جلسة مسروقة حية بتجديدها مرة بعد مرة.</p>
+  <div class="matn"><p class="ref"><span><bdi>store.py</bdi> السطر 140</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code>return "ok", user, session, self._add_token(session, <mark>min(</mark>int(now) + seconds<mark>, created + longest)</mark>)</code></pre></div>
+  <p class="stops"><span>تنتهي الجلسة بعد 30 يوما من الدخول مهما جددت.</span></p>
+  <p class="went" hidden>في اليوم 54 كانت الجلسة المسروقة مفتوحة بعد.</p>
+</div>
+<div class="row" role="listitem" data-through="1">
+  <p class="tries">يطلب شيئا يملكه غيره.</p>
+  <div class="matn"><p class="ref"><span><bdi>store.py</bdi> السطر 174</span> <button type="button" aria-pressed="false" hidden>اشطبه</button></p><pre dir="ltr" lang="en"><code>rows = self._rows("SELECT id, name, description, created FROM resources WHERE id = ? <mark>AND owner = ?</mark>", id<mark>, owner</mark>)</code></pre></div>
+  <p class="stops"><span>كل استعلام يذكر المالك، والرد هو الرد على ما لا وجود له.</span></p>
+  <p class="went" hidden>قرأت سارة ما يملكه علي، فالرد 200 وحقه 404.</p>
+</div>
+  </div>
+</section>
+<section class="own">
+  <div><h2>فككها بنفسك</h2><p>تحتاج إلى Python 3.9 أو أحدث ولا شيء غيره، وإلى pytest للهجمات، والأمر الأول يسألك عن كلمة مرور من 12 حرفا أو أكثر، ويعد pytest ثلاثين لأن هجوما واحدا يجرب بستة نصوص.</p>
+  <pre dir="ltr" tabindex="0"><code>git clone \
+  https://github.com/SiteQ8/secure-api-service
+cd secure-api-service
+
+python3 -m src.service add-user ali --admin
+python3 -m src.service serve
+
+python3 -m pytest tests/security</code></pre></div>
+  <div><h2>ما لم تصنع له</h2><ul><li>الزوار الحقيقيون، فالخادم الذي فيها هو الذي يأتي مع Python ولا يعرف TLS، فضع أمامه خادما مناسبا.</li><li>أكثر من عملية واحدة، لأن الحدود محفوظة في الذاكرة وكل عملية تعد لنفسها.</li><li>مخمن عنيد، فمن خمن من عشرة عناوين أو أكثر أبقى صاحب الاسم خارج حسابه ما دام يخمن.</li><li>العامل الثاني واستعادة كلمة المرور المنسية ومقارنتها بالكلمات المسربة، وليس فيها واحد من الثلاثة.</li><li>واجهة تعمل الآن، ولفحصها خذ <a href="https://siteq8.github.io/APIShield/ar/">APIShield</a>.</li></ul></div>
+</section>
+</main>
+<footer>
+  <div class="colophon"><i></i><i></i><p>في الفصل السادس من كتابي <a href="https://gulfcyber.3li.info/">«المرجع الخليجي الشامل في الأمن السيبراني»</a> حياة الرمز وما يحدث حين يحمله شخصان، وفي الفصل التاسع الهجمات الخمسة والعشرون، وفي الفصل الرابع عشر ما يكتب في السجل عن كل طلب وما لا يكتب فيه أبدا.</p><p>Secure API Service من عمل <a href="https://3li.info">علي العنزي</a>، وهو مهندس وقيادي في أمن المعلومات في الكويت، فلا ترسل هجماتها إلا إلى خدمة تملكها أو معك إذن مكتوب بفحصها.</p><p><a href="https://github.3li.info/ar/">بقية أدواتي</a></p></div>
+</footer>
+</body>
+</html>

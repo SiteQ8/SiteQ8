@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>S7aba | Would your log show a stolen cloud identity?</title>
+<meta name="description" content="See your cloud account the way an intruder would.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://github.3li.info/s7aba/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/s7aba/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/s7aba/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="S7aba | Would your log show a stolen cloud identity?">
+<meta property="og:description" content="See your cloud account the way an intruder would.">
+<meta property="og:url" content="https://github.3li.info/s7aba/">
+<meta property="og:image" content="https://github.3li.info/s7aba/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfe3ee">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<script src="okta.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#traces">Skip to the eight traces</a>
+<main>
+<header>
+  <nav><a href="ar/" lang="ar" hreflang="ar">العربية</a><a href="https://github.com/SiteQ8/S7aba">Code on GitHub</a></nav>
+  <h1>S7aba</h1>
+  <p class="ask">If someone walked off with one of your cloud identities today, would the log tell you? S7aba plays the thief, with your permission, and this page shows what you should find afterwards.</p>
+  <figure class="film"><video src="flow.mp4" poster="flow.jpg" width="1404" height="992" data-phone="flow-phone" loop muted playsinline preload="metadata" aria-label="Ten seconds of an invented CloudTrail log: a quiet morning, then 23 questions in a row from one identity after a single command of S7aba"></video><figcaption>An invented log of a quiet morning, then the minute in which the tester ran privesc: the same question, 23 times, from an identity called help-desk.</figcaption><button type="button" hidden></button></figure>
+</header>
+<section id="traces">
+  <h2>It leaves eight traces. How many does your log keep?</h2>
+  <div class="how"><p>A weather observer splits the sky into eight and shades a circle by as much as the clouds cover. Here a shaded part is a trace your log keeps, and a white one is a trace nobody will find.</p><p>With the log settings as they came, you have five. The other three are kept only once you turn their logs on. Try it here.</p></div>
+  <div class="station" data-count="Your log keeps &lt;b&gt;{n}&lt;/b&gt; of 8" data-full="Full cover. A log that nobody reads still helps nobody, so go on to the exercise.">
+    <div class="sky"><svg class="okta" viewBox="-106 -106 212 212" aria-hidden="true"><path class="p1 in" d="M0 0L0.00 -100.00A100 100 0 0 0 -70.71 -70.71Z"/><path class="p2 in" d="M0 0L-70.71 -70.71A100 100 0 0 0 -100.00 -0.00Z"/><path class="p3 in" d="M0 0L-100.00 -0.00A100 100 0 0 0 -70.71 70.71Z"/><path class="p4" d="M0 0L-70.71 70.71A100 100 0 0 0 -0.00 100.00Z"/><path class="p5 in" d="M0 0L-0.00 100.00A100 100 0 0 0 70.71 70.71Z"/><path class="p6" d="M0 0L70.71 70.71A100 100 0 0 0 100.00 0.00Z"/><path class="p7 in" d="M0 0L100.00 0.00A100 100 0 0 0 70.71 -70.71Z"/><path class="p8" d="M0 0L70.71 -70.71A100 100 0 0 0 0.00 -100.00Z"/><path class="cuts" d="M0-98V98M-98 0H98M-69.300-69.300L69.300 69.300M69.300-69.300L-69.300 69.300"/><circle r="100"/></svg><ol class="nums"><li class="n1"><a href="#t1">1</a></li><li class="n2"><a href="#t2">2</a></li><li class="n3"><a href="#t3">3</a></li><li class="n4"><a href="#t4">4</a></li><li class="n5"><a href="#t5">5</a></li><li class="n6"><a href="#t6">6</a></li><li class="n7"><a href="#t7">7</a></li><li class="n8"><a href="#t8">8</a></li></ol></div>
+    <p class="count" aria-live="polite">Your log keeps <b>5</b> of 8</p>
+    <ol class="marks">
+      <li id="t1" class="in"><h3><b>1</b> The same question, 23 times</h3><p class="of"><bdi>AWS</bdi> <code>privesc</code></p><p>It asks about the rights of the identity one at a time, so <code>SimulatePrincipalPolicy</code> turns up 23 times in a row.</p><p class="kept">Kept in CloudTrail, and only in <bdi>us-east-1</bdi>.</p></li>
+      <li id="t2" class="in"><h3><b>2</b> One role after another</h3><p class="of"><bdi>AWS</bdi> <code>lateral</code></p><p>It tries to take every role it can see: one <code>AssumeRole</code> for each, all under the session name <code>s7aba-test</code>.</p><p class="kept">Kept in CloudTrail.</p></li>
+      <li id="t3" class="in"><h3><b>3</b> A new user with full rights</h3><p class="of"><bdi>AWS</bdi> <code>persist</code></p><p><code>CreateUser</code> for a name that starts with <code>svc-monitoring</code>, then <code>CreateAccessKey</code>, then <code>AttachUserPolicy</code> with <code>AdministratorAccess</code>.</p><p class="kept">Kept in CloudTrail.</p></li>
+      <li id="t4" class="out"><h3><b>4</b> One secret from every vault</h3><p class="of"><bdi>Azure</bdi> <code>recon</code></p><p>It opens a secret in each Key Vault to learn whether the identity can, so <code>SecretGet</code> turns up in vault after vault.</p><p class="kept" hidden>Now it is kept.</p><p class="lost">Lost, unless you send the AuditEvent log of each vault to a place you read.</p><button type="button" role="switch" aria-checked="false" hidden><i></i>Send the vault logs</button></li>
+      <li id="t5" class="in"><h3><b>5</b> A new app with a role on the subscription</h3><p class="of"><bdi>Azure</bdi> <code>persist</code></p><p>An app registration that starts with <code>svc-monitoring</code>, then the Contributor role on the whole subscription.</p><p class="kept">Kept, the app in the Entra ID audit log and the role in the activity log.</p></li>
+      <li id="t6" class="out"><h3><b>6</b> Every secret, in its latest version</h3><p class="of"><bdi>Google Cloud</bdi> <code>recon</code></p><p>It opens the latest version of each one, so <code>AccessSecretVersion</code> turns up for all the secrets of the project.</p><p class="kept" hidden>Now it is kept.</p><p class="lost">Lost, unless Data Access logs are on for Secret Manager.</p><button type="button" role="switch" aria-checked="false" hidden><i></i>Turn on Data Access logs</button></li>
+      <li id="t7" class="in"><h3><b>7</b> A service account nobody asked for</h3><p class="of"><bdi>Google Cloud</bdi> <code>persist</code></p><p>A new one that starts with <code>svc-monitor</code>, or a new key for an old one.</p><p class="kept">Kept in Admin Activity, a log nobody can turn off.</p></li>
+      <li id="t8" class="out"><h3><b>8</b> A job with a dull name</h3><p class="of"><bdi>Kubernetes</bdi> <code>persist</code></p><p>A CronJob called <code>system-health-check</code> or a DaemonSet called <code>node-monitor</code>.</p><p class="kept" hidden>Now it is kept.</p><p class="lost">Lost on a cluster you run yourself, unless you wrote it an audit policy.</p><button type="button" role="switch" aria-checked="false" hidden><i></i>Add an audit policy</button></li>
+    </ol>
+  </div>
+</section>
+<section id="two">
+  <h2>An exercise for two</h2>
+  <div><p>One of you sits at the tool, the other at the log. The first runs one command in a test account and does not say which. The second looks for the trace, then says what happened, when, and which identity did it.</p><p>If there is nothing to see, you have found the hole, and it is in your log.</p></div>
+  <div><pre dir="ltr" tabindex="0"><code>git clone https://github.com/SiteQ8/S7aba.git
+cd S7aba
+./s7aba.sh -p azure recon
+./s7aba.sh -p aws --dry-run privesc</code></pre><p>It needs Bash 4, curl, jq and the command of your cloud (<code>aws</code>, <code>az</code>, <code>gcloud</code> or <code>kubectl</code>). It works as the identity you are signed in with.</p></div>
+</section>
+<section id="front">
+  <h2>Commands that read, commands that change</h2>
+  <div class="chart">
+    <div class="high"><h3>High <small>Calm. It reads and changes nothing</small></h3><ul><li><code>recon</code><p>Lists what the identity sees, and opens a secret to learn whether it can.</p></li><li><code>lateral</code><p>Lists who trusts whom. On AWS it really tries the roles, even with <code>--dry-run</code>.</p></li><li><code>exfil</code><p>Lists where the data is and the ways it could leave. It copies nothing.</p></li><li><code>report</code><p>Puts what it found on one page.</p></li></ul></div>
+    <p class="line"><span>Cross this line only in a test account, and begin every command beyond it with <code>--dry-run</code>.</span></p>
+    <div class="low"><h3>Low <small>Storm. It changes the account</small></h3><ul><li><code>privesc</code><p>Compares your rights with 54 known ways to raise them. It takes one only if you say yes and name it.</p></li><li><code>persist</code><p>Leaves a way back in, the one you choose.</p></li><li><code>cleanup</code><p>Deletes what persist left.</p></li></ul></div>
+  </div>
+</section>
+<section id="before">
+  <h2>Before you run it</h2>
+  <ul><li>Use it only on an account you own, or one whose owner has agreed in writing. Entering an account without permission is a crime in Kuwait and the other Gulf states.</li><li><code>persist</code> prints the key it creates and writes it to <code>logs</code>. When the exercise is over, delete both.</li><li><code>cleanup</code> deletes by name and does not ask. If something of yours is called <code>svc-monitoring</code>, it goes too.</li><li>Some AWS commands stop early or come back empty. Empty does not mean safe.</li><li>If you only want to read your AWS account, with nobody playing the thief, use <a href="https://siteq8.github.io/Raqib/">Raqib</a>.</li></ul>
+</section>
+<section id="book">
+  <h2>In my textbook</h2>
+  <p>Chapter 8 of <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a> says that a break-in to the cloud usually begins with an identity: a leaked key, or a role with more rights than it needs. S7aba puts that to the test in your own account, and the permissions and traces it brings up go into the next edition. The exercise for two is what chapter 20 calls purple teaming.</p>
+</section>
+<footer><p>S7aba is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. It is independent and represents no cloud provider. سحابة is the Arabic for cloud, and the 7 is how people here type the letter ح.</p><p><a href="https://github.3li.info/">My other tools</a></p></footer>
+</main>
+</body>
+</html>
