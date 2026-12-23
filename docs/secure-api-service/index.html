@@ -5,126 +5,67 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Secure API Service | Strike out a control and see which attack gets through</title>
+<title>Secure API Service | Take a control out and see which attack gets through</title>
 <meta name="description" content="A small API to learn from: where each control goes and the attack it stops.">
 <meta name="author" content="Ali AlEnezi">
 <link rel="canonical" href="https://github.3li.info/secure-api-service/">
 <link rel="alternate" hreflang="ar" href="https://github.3li.info/secure-api-service/ar/">
 <link rel="alternate" hreflang="en" href="https://github.3li.info/secure-api-service/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Secure API Service | Strike out a control and see which attack gets through">
+<meta property="og:title" content="Secure API Service | Take a control out and see which attack gets through">
 <meta property="og:description" content="A small API to learn from: where each control goes and the attack it stops.">
 <meta property="og:url" content="https://github.3li.info/secure-api-service/">
 <meta property="og:image" content="https://github.3li.info/secure-api-service/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#cbdbe1">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
 <link rel="stylesheet" href="page.css">
 <script src="film.js" defer></script>
-<script src="strike.js" defer></script>
+<script src="copy.js" defer></script>
+<script src="secure-strike.js" defer></script>
 <!-- /head -->
 </head>
-<body>
-<a class="skip" href="#text">Skip to the text</a>
-<header>
-  <nav><a href="ar/" lang="ar" hreflang="ar">العربية</a><a href="https://github.com/SiteQ8/secure-api-service">Code on GitHub</a></nav>
-  <div class="cover"><div class="label"><h1 dir="ltr">Secure API Service</h1><p class="ask">A small API to learn from. Every control stands beside the attack it stops, and when you strike the control out you see the attack get through.</p></div></div>
-  <figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1654" height="652" loop muted playsinline preload="metadata" aria-label="Ten seconds of Secure API Service: the check for administrators is read, cut out of the code, and the attacks run again, so that a user gets 200 where the answer has to be 403"></video><figcaption>The check for administrators is cut out of the code and the attacks run again. An ordinary user now gets 200 where the answer has to be 403.</figcaption><button type="button" hidden></button></figure>
-</header>
+<body class="f-exchange">
+<a class="skip" href="#path">Skip to the nine checks</a>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/"><span class="by">Tools by&nbsp;</span>Ali AlEnezi</a><nav><a class="code" href="https://github.com/SiteQ8/secure-api-service">Code</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav></div></header>
 <main>
-<section class="text" id="text">
-  <h2>Strike out a line and see what gets through</h2><p class="lead">The code stands in the middle, in the order in which a request meets it. Beside it stand what an attacker tries and what stops it. The service comes with 25 attacks written as tests, and what you read after a strike is how they ended with that line gone.</p>
-  <p class="state" role="status" data-back="Put it back" data-strike="Strike it out"><span>25 attacks, and all of them are stopped</span><span hidden>1 of the 25 attacks gets through</span><span hidden>2 of the 25 attacks get through</span></p>
-  <div class="page" role="list">
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Asks without end, until nobody else gets a turn.</p>
-  <div class="matn"><p class="ref"><span><bdi>app.py</bdi>, lines 205 to 206</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code><mark>if request.path != "/health":</mark>
-    <mark>self._may_ask(self.requests, caller(request.address))</mark></code></pre></div>
-  <p class="stops"><span>Each address has 60 requests a minute, and a whole <bdi dir="ltr">/64</bdi> of IPv6 counts as one address.</span></p>
-  <p class="went" hidden>The test allows ten a minute. Twelve came at once and all twelve were answered.</p>
-</div>
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Writes a token that says it needs no signature.</p>
-  <div class="matn"><p class="ref"><span><bdi>tokens.py</bdi>, lines 46 to 47</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code>if len(parts) != 3 or not token.isascii() <mark>or parts[0] != HEADER</mark>:
-    raise BadToken("not a token of this service")</code></pre></div>
-  <p class="stops"><span>The first part of a token is always the same text. Whatever says something else is turned away unread.</span></p>
-  <p class="went" hidden>A token was taken whose first part says <bdi dir="ltr">"none"</bdi>.</p>
-</div>
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Calls the list of all users with an ordinary account.</p>
-  <div class="matn"><p class="ref"><span><bdi>app.py</bdi>, lines 223 to 225</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code><mark>if route.access == ADMIN and request.who.role != "admin":</mark>
+  <div class="way wrap">
+  <div class="hero"><div class="in" aria-hidden="true"><p>A request arrives</p><pre dir="ltr">GET /api/v1/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIs…</pre><i></i></div>
+    <div class="main"><h1 dir="ltr">Secure API Service</h1><p class="ask">A small API in Python for developers and reviewers. Every control stands beside the attack it stops. Take the control out, and see which attack gets through without it.</p>
+    <figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1562" height="710" loop muted playsinline preload="metadata" aria-label="Ten seconds of Secure API Service: the check for administrators is read, cut out of the code, and the attacks run again, so that a user gets 200 where the answer has to be 403"></video><button type="button" hidden></button><figcaption>The check for administrators is read, cut out of the code, and the attacks run again. An ordinary user now gets 200 where the answer has to be 403.</figcaption></figure></div></div>
+  <section class="path" id="path"><div class="open"><h2>Nine checks, in the order a request meets them</h2><p>Beside each check is the status it refuses with. Take a check out and read which attack got through when all 25 were run without those lines.</p></div>
+    <p class="state25" role="status" data-back="Put it back" data-strike="Take it out"><span>25 attacks, and none gets through</span><span hidden>1 of the 25 attacks gets through</span><span hidden>2 of the 25 attacks get through</span></p>
+    <ol><li class="check" data-through="1"><div class="exit"><span class="code"><b>429</b></span><i aria-hidden="true"></i><small>Too Many Requests</small></div><div class="at"><div class="top"><h3>How often it asks</h3><span class="ref" dir="ltr">app.py:205-206</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Sends requests until nobody else gets an answer.</p><p class="stops">Each address gets 60 requests a minute, and a whole IPv6 <bdi dir="ltr">/64</bdi> counts as one address.</p><p class="went" hidden>The limit in the test is ten. Twelve were sent, and all twelve were answered.</p></div><pre tabindex="0"><code><mark>if request.path != "/health":</mark>
+    <mark>self._may_ask(self.requests, caller(request.address))</mark></code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>401</b><b class="got" hidden>200</b></span><i aria-hidden="true"></i><small>Unauthorized</small></div><div class="at"><div class="top"><h3>The head of the token</h3><span class="ref" dir="ltr">tokens.py:46-47</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Writes a token whose head says it needs no signature.</p><p class="stops">Only one head is accepted, the one this service writes.</p><p class="went" hidden>A token whose head says <bdi dir="ltr">"none"</bdi> was accepted, because its signature was right.</p></div><pre tabindex="0"><code>if len(parts) != 3 or not token.isascii() <mark>or parts[0] != HEADER</mark>:
+    raise BadToken("not a token of this service")</code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>401</b><b class="got" hidden>200</b></span><i aria-hidden="true"></i><small>Unauthorized</small></div><div class="at"><div class="top"><h3>The signature of the token</h3><span class="ref" dir="ltr">tokens.py:48-49</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Signs a token with a key of their own.</p><p class="stops">The service works the signature out again with its own key and compares the two.</p><p class="went" hidden>A token signed with another key was accepted.</p></div><pre tabindex="0"><code><mark>if not hmac.compare_digest(parts[2], _sign(f"{parts[0]}.{parts[1]}", secret)):</mark>
+    <mark>raise BadToken("the signature is wrong")</mark></code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>403</b><b class="got" hidden>200</b></span><i aria-hidden="true"></i><small>Forbidden</small></div><div class="at"><div class="top"><h3>The right to ask</h3><span class="ref" dir="ltr">app.py:223-225</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Asks for the list of all users with an ordinary account.</p><p class="stops">Every route says who may call it, and the role is read from the database each time.</p><p class="went" hidden>An ordinary user got the whole list.</p></div><pre tabindex="0"><code><mark>if route.access == ADMIN and request.who.role != "admin":</mark>
     <mark>self.log("denied", request=request.id, user=request.who.id, path=request.path)</mark>
-    <mark>raise Refused(403, "not_allowed", "This is for administrators")</mark></code></pre></div>
-  <p class="stops"><span>Every route says who may call it, and the role is read from the database each time.</span></p>
-  <p class="went" hidden>An ordinary user got the list: 200 where it has to be 403.</p>
-</div>
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Sends a form from a page on another site, in the name of its reader.</p>
-  <div class="matn"><p class="ref"><span><bdi>app.py</bdi>, lines 254 to 255</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code><mark>if environ.get("CONTENT_TYPE", "").split(";")[0].strip().lower() != "application/json":</mark>
-    <mark>raise Refused(415, "type", "Send application/json")</mark></code></pre></div>
-  <p class="stops"><span>The body has to be JSON, and a form on another site cannot send that without asking first.</span></p>
-  <p class="went" hidden>A sign-in sent as plain text from another site was taken: 200 in place of 415.</p>
-</div>
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Slips in a field of their own, such as <bdi dir="ltr">"role": "admin"</bdi>.</p>
-  <div class="matn"><p class="ref"><span><bdi>validation.py</bdi>, lines 43 to 45</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code>unknown = sorted(set(data) - set(fields))
+    <mark>raise Refused(403, "not_allowed", "This is for administrators")</mark></code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>415</b><b class="got" hidden>200</b></span><i aria-hidden="true"></i><small>Unsupported Media Type</small></div><div class="at"><div class="top"><h3>The type of the body</h3><span class="ref" dir="ltr">app.py:254-255</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Sends a form from another site in the name of whoever opens it.</p><p class="stops">The body has to be JSON, which a browser does not send from another site without asking first.</p><p class="went" hidden>A sign-in sent as plain text from another site was accepted.</p></div><pre tabindex="0"><code><mark>if environ.get("CONTENT_TYPE", "").split(";")[0].strip().lower() != "application/json":</mark>
+    <mark>raise Refused(415, "type", "Send application/json")</mark></code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>413</b><b class="got" hidden>400</b></span><i aria-hidden="true"></i><small>Content Too Large</small></div><div class="at"><div class="top"><h3>The size of the body</h3><span class="ref" dir="ltr">app.py:259-260</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Sends a long body to fill the memory of the server.</p><p class="stops">The limit is 16 KB, and the announced length is read first.</p><p class="went" hidden>The body was read to its end and refused only then.</p></div><pre tabindex="0"><code><mark>if int(length) &gt; LONGEST_BODY:</mark>
+    <mark>raise Refused(413, "too_large", f"The body can have {LONGEST_BODY} bytes")</mark></code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>400</b><b class="got" hidden>201</b></span><i aria-hidden="true"></i><small>Bad Request</small></div><div class="at"><div class="top"><h3>The fields</h3><span class="ref" dir="ltr">validation.py:43-45</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Adds a field of their own, such as <bdi dir="ltr">"role": "admin"</bdi>.</p><p class="stops">One field that is not on the list, and the whole request is refused.</p><p class="went" hidden>A resource with <bdi dir="ltr">"owner": "root"</bdi> was made.</p></div><pre tabindex="0"><code>unknown = sorted(set(data) - set(fields))
 <mark>if unknown:</mark>
-    <mark>raise BadBody(f"unknown field: {unknown[0][:40]}")</mark></code></pre></div>
-  <p class="stops"><span>A field that is not on the list is refused and not passed over.</span></p>
-  <p class="went" hidden>A resource that says <bdi dir="ltr">"owner": "root"</bdi> was made without a word: 201 in place of 400.</p>
-</div>
-<div class="row" role="listitem" data-through="2">
-  <p class="tries">Guesses a password, one try after another.</p>
-  <div class="matn"><p class="ref"><span><bdi>app.py</bdi>, lines 295 to 296</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code># counted before the password is looked at, or a hundred guesses sent at once all pass
-<mark>self._may_ask(self.guesses_here, here)</mark></code></pre></div>
-  <p class="stops"><span>Five tries in 15 minutes for a name from one address, counted before the password is looked at.</span></p>
-  <p class="went" hidden>After five wrong guesses the next one was heard, and so were thirty sent at once.</p>
-</div>
-<div class="row" role="listitem" data-through="2">
-  <p class="tries">Finds out which names exist.</p>
-  <div class="matn"><p class="ref"><span><bdi>app.py</bdi>, lines 300 to 301</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code># A name that does not exist costs a hash as well, so the time it takes tells nothing.
-right = passwords.matches(request.body["password"], found[1] <mark>if found else self.nobody</mark>)</code></pre></div>
-  <p class="stops"><span>A name that does not exist is checked against a password nobody has. Both get the same answer after the same work.</span></p>
-  <p class="went" hidden>A name that exists got 401 and one that does not got 500, so the answer tells.</p>
-</div>
-<div class="row" role="listitem" data-through="2">
-  <p class="tries">Uses a refresh token they stole.</p>
-  <div class="matn"><p class="ref"><span><bdi>store.py</bdi>, lines 135 to 138</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code><mark>if used:</mark>
+    <mark>raise BadBody(f"unknown field: {unknown[0][:40]}")</mark></code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>404</b><b class="got" hidden>200</b></span><i aria-hidden="true"></i><small>Not Found</small></div><div class="at"><div class="top"><h3>The owner</h3><span class="ref" dir="ltr">store.py:174</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Asks for something that belongs to somebody else.</p><p class="stops">Every query names the owner. What is not yours looks like what does not exist.</p><p class="went" hidden>Sara read what belongs to Ali.</p></div><pre tabindex="0"><code>rows = self._rows("SELECT id, name, description, created FROM resources WHERE id = ? <mark>AND owner = ?</mark>", id<mark>, owner</mark>)</code></pre></div></li><li class="check" data-through="1"><div class="exit"><span class="code"><b>500</b></span><i aria-hidden="true"></i><small>Internal Server Error</small></div><div class="at"><div class="top"><h3>A fault inside</h3><span class="ref" dir="ltr">app.py:175-178</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Provokes a fault to read its details.</p><p class="stops">The caller gets the number of the request. The rest goes to the log.</p><p class="went" hidden>The fault left the service as it was, and its log says nothing.</p></div><pre tabindex="0"><code><mark>except Exception:</mark>
+    <mark># the caller gets the number of the request, the log gets the rest</mark>
+    <mark>self.log("error", request=id, trace=traceback.format_exc())</mark>
+    <mark>status, body = 500, {"error": "internal", "message": "Something went wrong here", "request": id}</mark></code></pre></div></li></ol>
+    <div class="end"><div class="exit"><span class="code"><b>200</b></span><i aria-hidden="true"></i><small>OK</small></div><p>Whoever passes all nine gets an answer, with the number of the request and the security headers.</p></div></section>
+  </div>
+  <section class="s wrap"><h2>Four more, when signing in and renewing</h2><ol class="four"><li class="check" data-through="2"><div class="at"><div class="top"><span class=code><b>429</b><b class="got" hidden>200</b></span><h3>How often a password is tried</h3><span class="ref" dir="ltr">app.py:295-296</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Guesses a password, one try after another.</p><p class="stops">Five tries in 15 minutes for a name from one address, counted before the password is looked at.</p><p class="went" hidden>The sixth guess was looked at, and so were thirty sent at once.</p></div><pre tabindex="0"><code># counted before the password is looked at, or a hundred guesses sent at once all pass
+<mark>self._may_ask(self.guesses_here, here)</mark></code></pre></div></li><li class="check" data-through="2"><div class="at"><div class="top"><span class=code><b>401</b><b class="got" hidden>500</b></span><h3>A name that does not exist</h3><span class="ref" dir="ltr">app.py:300-301</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Wants to know which names exist.</p><p class="stops">A name that does not exist is checked against a password nobody has, so the answer and the work are the same.</p><p class="went" hidden>A name that exists got 401 and one that does not got 500, which tells them apart.</p></div><pre tabindex="0"><code># A name that does not exist costs a hash as well, so the time it takes tells nothing.
+right = passwords.matches(request.body["password"], found[1] <mark>if found else self.nobody</mark>)</code></pre></div></li><li class="check" data-through="2"><div class="at"><div class="top"><span class=code><b>401</b><b class="got" hidden>200</b></span><h3>A refresh token that was used</h3><span class="ref" dir="ltr">store.py:135-138</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Uses a refresh token they stole.</p><p class="stops">Each works once. When one comes back, somebody holds a copy and the session ends for both.</p><p class="went" hidden>The same token worked for the thief and for its owner.</p></div><pre tabindex="0"><code><mark>if used:</mark>
     <mark># Somebody has a copy. It is not known who came first, so both have to sign in again.</mark>
     <mark>self.close_session(session)</mark>
-    <mark>return "reused", user, session, ""</mark></code></pre></div>
-  <p class="stops"><span>Each works once. When it comes again somebody holds a copy, and the session ends for both.</span></p>
-  <p class="went" hidden>The same token worked for the thief and for its owner, and nobody was told.</p>
-</div>
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Keeps a stolen session alive by renewing it again and again.</p>
-  <div class="matn"><p class="ref"><span><bdi>store.py</bdi>, line 140</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code>return "ok", user, session, self._add_token(session, <mark>min(</mark>int(now) + seconds<mark>, created + longest)</mark>)</code></pre></div>
-  <p class="stops"><span>Whatever is renewed, a session ends 30 days after its sign-in.</span></p>
-  <p class="went" hidden>On day 54 the stolen session was still open.</p>
-</div>
-<div class="row" role="listitem" data-through="1">
-  <p class="tries">Asks for something that belongs to somebody else.</p>
-  <div class="matn"><p class="ref"><span><bdi>store.py</bdi>, line 174</span> <button type="button" aria-pressed="false" hidden>Strike it out</button></p><pre dir="ltr" lang="en"><code>rows = self._rows("SELECT id, name, description, created FROM resources WHERE id = ? <mark>AND owner = ?</mark>", id<mark>, owner</mark>)</code></pre></div>
-  <p class="stops"><span>Every query names the owner. The answer is the same as for what does not exist.</span></p>
-  <p class="went" hidden>Sara read what belongs to Ali: 200 where it has to be 404.</p>
-</div>
-  </div>
-</section>
-<section class="own">
-  <div><h2>Take it apart yourself</h2><p>It needs Python 3.9 or later and nothing else, and pytest for the attacks. The first command asks for a password of 12 characters or more. pytest counts 30 because one attack is tried with six strings.</p>
-  <pre dir="ltr" tabindex="0"><code>git clone \
-  https://github.com/SiteQ8/secure-api-service
+    <mark>return "reused", user, session, ""</mark></code></pre></div></li><li class="check" data-through="1"><div class="at"><div class="top"><span class=code><b>401</b><b class="got" hidden>200</b></span><h3>The age of a session</h3><span class="ref" dir="ltr">store.py:140</span><button type="button" aria-pressed="false" hidden>Take it out</button></div><div class="said"><p class="tries">Keeps a stolen session open by renewing it.</p><p class="stops">A session ends 30 days after the sign-in, however often it is renewed.</p><p class="went" hidden>On day 54 the stolen session was still open.</p></div><pre tabindex="0"><code>return "ok", user, session, self._add_token(session, <mark>min(</mark>int(now) + seconds<mark>, created + longest)</mark>)</code></pre></div></li></ol></section>
+  <section class="s wrap two"><h2>Run it and attack it yourself</h2><div><p>It needs Python 3.9 or later, and pytest for the attacks. The first command asks for a password of 12 characters or more. pytest counts 30, because one attack is tried with six strings.</p><div class="cmd has" data-done="Copied"><pre tabindex="0">git clone https://github.com/<wbr>SiteQ8/<wbr>secure-api-service.git
 cd secure-api-service
-
 python3 -m src.service add-user ali --admin
 python3 -m src.service serve
 
-python3 -m pytest tests/security</code></pre></div>
-  <div><h2>What it is not made for</h2><ul><li>Real traffic. The server inside is the one that comes with Python and speaks no TLS, so put a proper server in front.</li><li>More than one process. The limits are kept in memory, so each process counts for itself.</li><li>A stubborn guesser. Whoever guesses from ten addresses or more keeps the owner of a name out while it goes on.</li><li>A second factor, a way back after a lost password and a check against leaked ones. None of the three is here.</li><li>An API that is running already. For that, take <a href="https://siteq8.github.io/APIShield/">APIShield</a>.</li></ul></div>
-</section>
+python3 -m pytest tests/security</pre><button type="button" hidden>Copy</button></div></div></section>
+  <section class="s wrap two"><h2>What it does not do</h2><ul class="limits"><li>Serve real users as it is. Its server comes with Python and speaks no TLS, so put a proper one in front.</li><li>Count across processes. The limits are kept in memory, and each process counts for itself.</li><li>Stop guessing from many addresses. Ten of them are enough to keep the owner of a name out while it goes on.</li><li>Offer a second factor, a way back after a lost password or a check against leaked ones.</li><li>Test an API that is running already. For that, take <a href="https://siteq8.github.io/APIShield/">APIShield</a>.</li></ul></section>
+  <section class="s wrap two"><h2>In the book</h2><p>Chapter 6 of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, follows the life of a token and what happens when two people hold the same one. Chapter 9 takes the 25 attacks, and Chapter 19 what a log says about a request and what it never says.</p></section>
 </main>
-<footer>
-  <div class="colophon"><i></i><i></i><p>Chapter 6 of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, follows the life of a token and what happens when two people hold the same one. Chapter 9 takes the 25 attacks, and Chapter 19 what a log says about a request and what it never says.</p><p>Secure API Service is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. Send its attacks only to a service you own or have written permission to test.</p><p><a href="https://github.3li.info/">My other tools</a></p></div>
-</footer>
+<footer class="foot"><div class="wrap"><div><p>Secure API Service is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait.</p><p>Send its attacks only to a service you own or have written permission to test.</p></div><ul><li><a href="https://github.com/SiteQ8/secure-api-service">Code on GitHub</a></li><li><a href="https://github.3li.info/">My other tools</a></li></ul></div></footer>
 </body>
 </html>
