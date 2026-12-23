@@ -1,6 +1,6 @@
-Almarai: Copyright (c) 2019 by Almarai. All rights reserved.
-Leckerli One: Copyright (c) 2011 Gesine Todt (www.gesine-todt.de hallo@gesine-todt.de), with Reserved Font Names "Leckerli"
-Lemonada: Copyright 2011 The Lemonada Project Authors (https://github.com/Gue3bara/Lemonada)
+IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved.
+IBM Plex Sans Arabic: Copyright 2019 IBM Corp. All rights reserved.
+IBM Plex Sans: Copyright 2019 IBM Corp. All rights reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

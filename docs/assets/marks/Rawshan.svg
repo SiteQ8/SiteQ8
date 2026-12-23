@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rawshan">
-  <rect width="64" height="64" rx="14" fill="#0b5d2e"/>
-  <g fill="none" stroke="#fffdf8" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.94">
-    <path d="M18 52 L18 28 Q18 15 32 10 Q46 15 46 28 L46 52 Z"/>
-    <line x1="32" y1="12" x2="32" y2="52"/>
-    <line x1="18" y1="32" x2="46" y2="32"/>
-    <line x1="18" y1="42" x2="46" y2="42"/>
-    <path d="M25 20 Q32 16 39 20" opacity="0.7"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="5" fill="#12352a"/><g stroke-width="3.2"><path d="M16.500 52V25.500C16.500 16.800 23.400 11.500 32 11.500S47.500 16.800 47.500 25.500V52Z" fill="none" stroke="#f3f6f8" stroke-width="2.8"/><path d="M32 11.500V52M16.500 26H47.500M16.500 39H47.500" fill="none" stroke="#f3f6f8" stroke-width="2.4"/><rect x="33.5" y="27.5" width="12.7" height="10.2" fill="#d9b25f"/></g></svg>

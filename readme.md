@@ -67,7 +67,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[PhishBOT](https://github.3li.info/phishbot/)**: Send it a link on Telegram and it answers with how suspicious it is, and why.
 - **[PhishHunter](https://github.3li.info/phishhunter/)**: Looks at a suspicious link from six sides and explains its score.
 - **[Phishing Monitor](https://siteq8.github.io/phishing/)**: Type your company’s name, and it lists the new certificates and new domains that carry it. [How it works](https://siteq8.github.io/phishing/about/).
-- **[PhishWatch](https://siteq8.github.io/PhishWatch/)**: Reads the names on new certificates and scores each one that carries your brand, so you know where to start. [How it works](https://siteq8.github.io/PhishWatch/about/).
+- **[PhishWatch](https://siteq8.github.io/PhishWatch/)**: Reads the names on new certificates and scores each one that carries your brand, so you know where to start.
 
 </details>
 
@@ -85,7 +85,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <summary><b>Monitoring and incident response</b></summary>
 
 - **[Qassas](https://qassas.3li.info/?lang=en)**: Learn digital forensics on a complete case. [How it works](https://qassas.3li.info/about/en/).
-- **[Athar](https://siteq8.github.io/Athar/)**: Writes your tshark or Zeek command, and spots the connection that repeats like a clock. [How it works](https://siteq8.github.io/Athar/about/).
+- **[Athar](https://siteq8.github.io/Athar/)**: Writes your tshark or Zeek command, and finds the connection that repeats at even intervals. [How it works](https://siteq8.github.io/Athar/about/).
 - **[Field Manual](https://siteq8.github.io/field-manual/)**: The command you need in the middle of the job, and it works offline. [How it works](https://siteq8.github.io/field-manual/about/).
 - **[Ghirbal](https://siteq8.github.io/Ghirbal/)**: Paste a log or an email and it pulls out the addresses, links and hashes. [How it works](https://siteq8.github.io/Ghirbal/about/).
 - **[LLM-DFIR](https://siteq8.github.io/LLM-DFIR/)**: What AI tools leave on a machine, their chats, keys and logs, gathered into one case. [How it works](https://siteq8.github.io/LLM-DFIR/about/).
@@ -108,10 +108,10 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 
 - **[Dir'](https://dir.3li.info/)**: Practise stopping an attack on a desalination plant. [How it works](https://dir.3li.info/about/en/).
 - **[Mirqab](https://mirqab.3li.info/)**: Choose the defences of a gas plant and see whether the attacker gets through. [How it works](https://mirqab.3li.info/about/en/).
-- **[0xPlant](https://0xplant.3li.info/)**: A whole water plant on your laptop, to attack and to defend. [How it works](https://0xplant.3li.info/about/en/).
+- **[0xPlant](https://0xplant.3li.info/)**: A whole water works on your laptop with the tool that guards it, to try an attack and time how long it stays unnoticed. [How it works](https://0xplant.3li.info/about/en/).
 - **[ICS/IoT/OT Hardening Framework](https://siteq8.github.io/ics-iot-ot-hardening/gui/)**: Score your plant against IEC 62443 and take away the firewall rules for its zones. [How it works](https://siteq8.github.io/ics-iot-ot-hardening/gui/about/).
-- **[ConduitShield](https://siteq8.github.io/ConduitShield/)**: What should a plant’s security screen show you when a stranger writes to a controller? Here is a model to try. [How it works](https://siteq8.github.io/ConduitShield/about/).
-- **[FalconOT](https://siteq8.github.io/FalconOT/)**: See the whole plant from above, and where it is weak, before you send it a single packet. [How it works](https://siteq8.github.io/FalconOT/about/).
+- **[ConduitShield](https://siteq8.github.io/ConduitShield/)**: A model of the console that watches the security of a plant. Follow one write from an unknown address to the rule that stopped it and the six steps after it. [How it works](https://siteq8.github.io/ConduitShield/about/).
+- **[FalconOT](https://siteq8.github.io/FalconOT/)**: Know the devices of a plant, and where they are weak, before you send them a single packet. [How it works](https://siteq8.github.io/FalconOT/about/).
 - **[ics-iot-ot-framework](https://github.3li.info/ics-iot-ot-framework/)**: Twenty controls, a checklist and a guide to copy into your plant’s own standard.
 - **[OpenICS-Atlas](https://siteq8.github.io/OpenICS-Atlas/)**: Eight protocols that run plants, and the protection each one lacks. [How it works](https://siteq8.github.io/OpenICS-Atlas/about/).
 - **[OTAUD](https://siteq8.github.io/OTAUD/gui/)**: What a controller gives away to anyone who asks it over the network. [How it works](https://siteq8.github.io/OTAUD/gui/about/).
@@ -130,7 +130,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[Mimar](https://siteq8.github.io/Mimar/)**: Draw your system from text, and see where it is weak and what fixes it. [How it works](https://siteq8.github.io/Mimar/about/).
 - **[Naqsha](https://siteq8.github.io/Naqsha/)**: Diagrams you write instead of draw. [How it works](https://siteq8.github.io/Naqsha/about/).
 - **[Secure Architecture Blueprints](https://github.3li.info/secure-architecture-blueprints/)**: Start your design from a bank, a plant or a payment platform drawn with its controls.
-- **[SecureArch](https://siteq8.github.io/SecureArch/)**: Put your components on the board and see the threats they face. [How it works](https://siteq8.github.io/SecureArch/about/).
+- **[SecureArch](https://siteq8.github.io/SecureArch/)**: Draw your system and see the threats that each of its parts usually faces. [How it works](https://siteq8.github.io/SecureArch/about/).
 - **[Security Architecture Motion Lab](https://siteq8.github.io/security-architecture-motion-lab/)**: Watch an attack reach each boundary, and what stops it. [How it works](https://siteq8.github.io/security-architecture-motion-lab/about/).
 - **[Security Leadership Control Panel](https://siteq8.github.io/security-leadership-panel/)**: What is done, what is late and what needs a decision today. [How it works](https://siteq8.github.io/security-leadership-panel/about/).
 
@@ -147,7 +147,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[LANEye](https://siteq8.github.io/LANEye/)**: A message when a new device joins your network.
 - **[NetMap](https://siteq8.github.io/NetMap/)**: A register of your devices and who holds each one. [How it works](https://siteq8.github.io/NetMap/about/).
 - **[PowerShield](https://siteq8.github.io/PowerShield/)**: Reads the settings of a Windows server, says what each should be and changes only the modules you choose. [How it works](https://siteq8.github.io/PowerShield/about/).
-- **[Python Network](https://github.3li.info/python_network/)**: Two scripts for networking lessons.
+- **[Python Network](https://github.3li.info/python_network/)**: Two scripts for networking lessons. The first shows a password crossing the network in the clear.
 
 </details>
 
@@ -181,7 +181,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <summary><b>Artificial intelligence</b></summary>
 
 - **[CloudMCP Arsenal](https://siteq8.github.io/CloudMCP-Arsenal/)**: What a stranger sees of your cloud, and the steps to close it. [How it works](https://siteq8.github.io/CloudMCP-Arsenal/about/).
-- **[KaliMCP](https://siteq8.github.io/KaliMCP/)**: Run Kali’s tools from a script or a language model. [How it works](https://siteq8.github.io/KaliMCP/about/).
+- **[KaliMCP](https://siteq8.github.io/KaliMCP/)**: Run Kali’s tools from a script or a language model.
 - **[MCP-CTF-Demo](https://siteq8.github.io/MCP-CTF-Demo/)**: Watch an AI agent test a target step by step, and what the defender sees. [How it works](https://siteq8.github.io/MCP-CTF-Demo/about/).
 
 </details>
@@ -194,12 +194,12 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[CyberSec Toolkit](https://github.3li.info/cybersec-toolkit/)**: Twenty tools for a beginner, and what to try first in each.
 - **[OSINT](https://siteq8.github.io/osint/)**: Practise following a suspicious domain from its certificate to its mailbox. [How it works](https://siteq8.github.io/osint/about/).
 - **[OSINT Tools](https://github.3li.info/osint-tools/)**: Sites to start from in open source research.
-- **[Password Cracking](https://github.3li.info/passwordcracking/)**: The Hydra commands you need in a lab.
+- **[Password Cracking](https://github.3li.info/passwordcracking/)**: Hydra commands for ten services in your lab, and what stops the guessing on each.
 - **[PublicEye](https://siteq8.github.io/PublicEye/)**: Look your organisation up and see what a stranger sees. [How it works](https://siteq8.github.io/PublicEye/about/).
 - **[Python Pentools](https://github.3li.info/pythonpentools/)**: The first things to learn about a site before testing it.
 - **[SiteQ8 CyberToolkit](https://github.3li.info/siteq8-cybertoolkit/)**: Quick checks for a domain, a server or a log, from one menu.
 - **[ThreatMapper Pro](https://github.3li.info/threatmapper/)**: Which machine on the network to start with, and why.
-- **[VulnScan Framework](https://github.3li.info/vulnscan-framework/)**: A web server checked from the peel to the core, from its open ports to its sign-in page, with a fix for every finding.
+- **[VulnScan Framework](https://github.3li.info/vulnscan-framework/)**: Checks a web server layer by layer, from its open ports to its sign-in page, with a fix for every finding.
 
 </details>
 

@@ -591,8 +591,8 @@
     "en": "0xPlant"
    },
    "what": {
-    "ar": "محطة مياه كاملة على جهازك، تهاجمها وتحميها.",
-    "en": "A whole water plant on your laptop, to attack and to defend."
+    "ar": "محطة مياه كاملة على جهازك ومعها الأداة التي تحرسها، تجرب عليها هجوما وتقيس متى ينكشف.",
+    "en": "A whole water works on your laptop with the tool that guards it, to try an attack and time how long it stays unnoticed."
    },
    "more": "محطة مياه افتراضية بوحدات تحكمها وشاشة مشغلها، تحرسها أداة تفصل شبكتها وتراقب قيمها، ويتدرب عليها من يحمي الأنظمة الصناعية. A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems.",
    "site": "https://0xplant.3li.info/",
@@ -839,8 +839,8 @@
     "en": "Athar"
    },
    "what": {
-    "ar": "يكتب لك أمر tshark أو Zeek، ويكشف الاتصال الذي يتكرر كالساعة.",
-    "en": "Writes your tshark or Zeek command, and spots the connection that repeats like a clock."
+    "ar": "يكتب لك أمر tshark أو Zeek، ويبين أي الاتصالات يتكرر بانتظام كما يفعل البرنامج.",
+    "en": "Writes your tshark or Zeek command, and finds the connection that repeats at even intervals."
    },
    "more": "أثر أداة لمن يحقق في حركة الشبكة، تكتب له أمر tshark أو Zeek أو nfdump، وتبني مرشح الالتقاط، وتبين أي الاتصالات يتكرر بانتظام كأن آلة تجريه، وكل ذلك في المتصفح بلا إنترنت. Athar is a workbench for network forensics. It writes the command for tshark, Zeek or nfdump, builds the capture filter and shows which connections repeat as regularly as a machine would, all in the browser and without the internet.",
    "site": "https://siteq8.github.io/Athar/",
@@ -1181,8 +1181,8 @@
     "en": "ConduitShield"
    },
    "what": {
-    "ar": "ماذا ينبغي أن تريك شاشة المراقبة في مصنع حين يكتب غريب إلى وحدة تحكم؟ هذا نموذج تجربه بنفسك.",
-    "en": "What should a plant’s security screen show you when a stranger writes to a controller? Here is a model to try."
+    "ar": "نموذج لشاشة تراقب أمن مصنع، تتبع فيه أمر كتابة من عنوان مجهول حتى القاعدة التي أوقفته والخطوات الست بعده.",
+    "en": "A model of the console that watches the security of a plant. Follow one write from an unknown address to the rule that stopped it and the six steps after it."
    },
    "more": "ConduitShield نموذج لشاشة تراقب أمن مصنع افتراضي، بنيت على المناطق والقنوات في معيار IEC 62443، وهو لمن يدرس أمن الأنظمة الصناعية أو يكتب متطلبات شاشة مثلها. ConduitShield is a model of a console that watches the security of an invented plant, built on the zones and conduits of IEC 62443. It is for those who study industrial security or write the requirements for such a console.",
    "site": "https://siteq8.github.io/ConduitShield/",
@@ -1548,8 +1548,8 @@
     "en": "FalconOT"
    },
    "what": {
-    "ar": "انظر إلى المصنع كله من فوق واعرف أين ضعفه قبل أن ترسل إليه شيئا.",
-    "en": "See the whole plant from above, and where it is weak, before you send it a single packet."
+    "ar": "اعرف أجهزة المصنع وأين ضعفها قبل أن ترسل إليها شيئا.",
+    "en": "Know the devices of a plant, and where they are weak, before you send them a single packet."
    },
    "more": "قائمة بأجهزة المصنع مرتبة على مستويات نموذج بيردو، تبين نقاط الضعف في كل جهاز، وتكتب لمن يؤمن الشبكات الصناعية خطة فحص بطيئة يراجعها قبل أن يشغلها. A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.",
    "site": "https://siteq8.github.io/FalconOT/",
@@ -1747,7 +1747,7 @@
     "ar": "اكتب نظامك في سطور، فيرسمه لك ويشير إلى ما نسيت حمايته.",
     "en": "Write your system in a few lines. It draws it and points at what you forgot to protect."
    },
-   "more": "حصن أداة لمهندس الأمن يصف فيها النظام في سطور قليلة، فترسم مناطقه وجدرانها والبيانات التي تنتقل بينها، ثم تبين كل موضع لم يذكر له ضابط. Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their walls and the data between them, then lists every place that names no control.",
+   "more": "حصن أداة لمهندس الأمن يصف فيها النظام في سطور قليلة، فترسم مناطقه وحدودها والبيانات التي تنتقل بينها، ثم تبين كل موضع لم يذكر له ضابط. Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their boundaries and the data that moves between them, then lists every place that names no control.",
    "site": "https://siteq8.github.io/Hisn/",
    "open": {
     "en": "https://siteq8.github.io/Hisn/",
@@ -1819,11 +1819,12 @@
    "more": "KaliMCP خادم صغير يضع 28 أداة من Kali Linux خلف عنوان واحد، فيستدعيها برنامج أو نموذج لغوي بأسمائها، وهو للتدريب والاختبارات المصرح بها. KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.",
    "site": "https://siteq8.github.io/KaliMCP/",
    "open": {
-    "en": "https://siteq8.github.io/KaliMCP/"
+    "en": "https://siteq8.github.io/KaliMCP/",
+    "ar": "https://siteq8.github.io/KaliMCP/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/KaliMCP/about/ar/",
-    "en": "https://siteq8.github.io/KaliMCP/about/"
+    "en": "https://siteq8.github.io/KaliMCP/",
+    "ar": "https://siteq8.github.io/KaliMCP/ar/"
    },
    "lang": "en",
    "topic": "ai",
@@ -2533,8 +2534,8 @@
     "en": "Password Cracking"
    },
    "what": {
-    "ar": "أوامر Hydra التي تحتاجها في المختبر.",
-    "en": "The Hydra commands you need in a lab."
+    "ar": "أوامر Hydra لعشر خدمات في مختبرك، وما يوقف التخمين على كل منها.",
+    "en": "Hydra commands for ten services in your lab, and what stops the guessing on each."
    },
    "more": "Password Cracking ورقة ملاحظات عن Hydra، وهو برنامج يجرب كلمات المرور واحدة بعد أخرى على خدمة تطلب الدخول، وفيها 13 أمرا لعشر خدمات. Password Cracking is a page of notes on Hydra, a program that tries passwords one after another on a login. It holds 13 commands for ten kinds of service.",
    "site": null,
@@ -2630,11 +2631,12 @@
    "more": "أداة تتابع سجلات الشهادات لحظة بلحظة، فتلتقط أسماء المواقع التي تحمل اسم علامة تجارية تحميها وتعطي كل اسم درجة خطورة من 0 إلى 100. PhishWatch follows the public certificate logs, keeps the names that carry a brand you watch and gives each one a risk score from 0 to 100.",
    "site": "https://siteq8.github.io/PhishWatch/",
    "open": {
-    "en": "https://siteq8.github.io/PhishWatch/"
+    "en": "https://siteq8.github.io/PhishWatch/",
+    "ar": "https://siteq8.github.io/PhishWatch/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/PhishWatch/about/ar/",
-    "en": "https://siteq8.github.io/PhishWatch/about/"
+    "en": "https://siteq8.github.io/PhishWatch/",
+    "ar": "https://siteq8.github.io/PhishWatch/ar/"
    },
    "lang": "en",
    "topic": "phish",
@@ -2657,7 +2659,7 @@
    "topic": "soc",
    "lang": "en",
    "how": null,
-   "mark": false,
+   "mark": true,
    "first": null
   },
   {
@@ -2715,8 +2717,8 @@
     "en": "Python Network"
    },
    "what": {
-    "ar": "برنامجان صغيران لدروس الشبكات.",
-    "en": "Two scripts for networking lessons."
+    "ar": "برنامجان صغيران لدروس الشبكات، يريك أولهما كلمة المرور وهي تمر في الشبكة مقروءة.",
+    "en": "Two scripts for networking lessons. The first shows a password crossing the network in the clear."
    },
    "more": "Python Network برنامجان صغيران بلغة بايثون لدروس الشبكات، يضبط الأول موجها باتصال Telnet ويبحث الآخر عن الأسماء الفرعية لنطاق. Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain.",
    "site": null,
@@ -2950,8 +2952,8 @@
     "en": "SecureArch"
    },
    "what": {
-    "ar": "ضع مكونات نظامك على اللوحة تظهر لك التهديدات التي يواجهها.",
-    "en": "Put your components on the board and see the threats they face."
+    "ar": "ارسم نظامك تظهر لك التهديدات المعتادة لكل مكون فيه.",
+    "en": "Draw your system and see the threats that each of its parts usually faces."
    },
    "more": "SecureArch لوحة رسم في المتصفح لمن يخطط نظاما، يضع عليها المكونات في مناطقها ويصل بينها، فتعرض له تهديداتها وتكتب تقريرا بمخاطرها. SecureArch is a drawing board in the browser for anyone planning a system. Place the components in their zones and connect them, and it lists the threats they face and writes a risk report.",
    "site": "https://siteq8.github.io/SecureArch/",
@@ -3256,8 +3258,8 @@
     "en": "VulnScan Framework"
    },
    "what": {
-    "ar": "يفحص خادم الويب من القشرة إلى اللب، من منافذه المفتوحة إلى صفحة الدخول، ويكتب كيف تصلح كل ما وجده.",
-    "en": "A web server checked from the peel to the core, from its open ports to its sign-in page, with a fix for every finding."
+    "ar": "يفحص خادم الويب طبقة بعد طبقة، من منافذه المفتوحة إلى صفحة الدخول، ويكتب كيف تصلح كل ما وجده.",
+    "en": "Checks a web server layer by layer, from its open ports to its sign-in page, with a fix for every finding."
    },
    "more": "أداة بلغة بايثون تفحص خادم ويب واحدا على مراحل، من المنافذ إلى الصفحات ثم الدخول، وتكتب تقريرا فيه كل ملاحظة ودرجتها وطريقة إصلاحها. VulnScan Framework is a Python scanner that goes through one web server in stages, from the open ports to the pages and the sign-in. Its report gives each finding, its level and how to fix it.",
    "site": null,

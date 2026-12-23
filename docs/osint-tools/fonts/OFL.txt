@@ -1,6 +1,6 @@
-Bagel Fat One: Copyright 2022 The Bagel Fat Project Authors (https://github.com/JAMO-TYPEFACE/BagelFat)
-Grandstander: Copyright 2020 The Grandstander Project Authors (https://github.com/Etcetera-Type-Co/Grandstander)
-Marhey: Copyright 2022 The Marhey Project Authors (https://github.com/namelatype/Marhey)
+Almarai: Copyright (c) 2019 by Almarai. All rights reserved.
+Commissioner: Copyright 2019 The Commissioner Project Authors (github.com/kosbarts/Commissioner)
+Source Code Pro: Copyright 2010-2023 Adobe, with Reserved Font Name "Source"
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

@@ -1,8 +1,6 @@
-Schibsted Grotesk: Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
-Markazi Text: Copyright 2017 The Markazi Text Project Authors (https://github.com/BornaIz/markazitext)
-Gochi Hand: Copyright (c) 2011, HT Fonts (www.htfonts.com info@htfonts.com), with Reserved Font Names "Gochi" and "Gochi Hand"
-Playpen Sans Arabic: Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)
-Geist Mono: Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved.
+IBM Plex Sans Arabic: Copyright 2019 IBM Corp. All rights reserved.
+IBM Plex Sans Condensed: Copyright 2019 IBM Corp. All rights reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
