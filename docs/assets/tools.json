@@ -2047,9 +2047,13 @@
    "about": "LANEye watches one subnet. It lists the hosts that answer, keeps what it has seen in a local database, and sends a message when a new one appears or a known one stops answering.",
    "site": "https://siteq8.github.io/LANEye/",
    "open": {
-    "en": "https://siteq8.github.io/LANEye/"
+    "en": "https://siteq8.github.io/LANEye/",
+    "ar": "https://siteq8.github.io/LANEye/ar/"
    },
-   "how": null,
+   "how": {
+    "en": "https://siteq8.github.io/LANEye/",
+    "ar": "https://siteq8.github.io/LANEye/ar/"
+   },
    "lang": "en",
    "topic": "net",
    "mark": true,
@@ -2711,11 +2715,11 @@
     "en": "Phishing Monitor"
    },
    "what": {
-    "ar": "اكتب اسم شركتك ولا تغلق الصفحة، فتكتب لك ما يحمله من شهادات جديدة ونطاقات جديدة.",
-    "en": "Type your company’s name, and it lists the new certificates and new domains that carry it."
+    "ar": "اكتب اسم شركتك ولا تغلق الصفحة، فتكتب لك كل شهادة جديدة تحمله ومتى سجل نطاقها.",
+    "en": "Type your company’s name, and it lists the new certificates that carry it and how new each domain is."
    },
-   "more": "صفحة تراقب الشهادات الجديدة وأسماء المواقع المسجلة حديثا، وتعرض ما يحمل منها كلمة تخصك مثل اسم شركتك. Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
-   "about": "Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
+   "more": "صفحة تقرأ الشهادات الجديدة وتعرض ما يحمل منها كلمة تخصك مثل اسم شركتك. Phishing Monitor is a page that reads new certificates and shows the ones that carry a word of yours, such as the name of your company.",
+   "about": "Phishing Monitor is a page that reads new certificates and shows the ones that carry a word of yours, such as the name of your company.",
    "site": "https://siteq8.github.io/phishing/",
    "open": {
     "en": "https://siteq8.github.io/phishing/",

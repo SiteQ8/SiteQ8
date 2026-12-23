@@ -66,7 +66,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[KWTWatch](https://siteq8.github.io/KWTWatch/)**: What ransomware groups claim about their victims, with the Gulf first. [How it works](https://siteq8.github.io/KWTWatch/about/).
 - **[PhishBOT](https://github.3li.info/phishbot/)**: Send it a link on Telegram and it answers with how suspicious it is, and why.
 - **[PhishHunter](https://github.3li.info/phishhunter/)**: Looks at a suspicious link from six sides and explains its score.
-- **[Phishing Monitor](https://siteq8.github.io/phishing/)**: Type your company’s name, and it lists the new certificates and new domains that carry it. [How it works](https://siteq8.github.io/phishing/about/).
+- **[Phishing Monitor](https://siteq8.github.io/phishing/)**: Type your company’s name, and it lists the new certificates that carry it and how new each domain is. [How it works](https://siteq8.github.io/phishing/about/).
 - **[PhishWatch](https://siteq8.github.io/PhishWatch/)**: Reads the names on new certificates and scores each one that carries your brand, so you know where to start.
 
 </details>
