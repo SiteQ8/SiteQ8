@@ -1,6 +1,6 @@
-Julius Sans One: Copyright (c) 2012, LatinoType (luciano@latinotype.com), with Reserved Font Names 'Julius'
-Jost: Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
-Noto Kufi Arabic: Copyright 2019-2022 Google LLC. All Rights Reserved.
+IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved.
+IBM Plex Sans Arabic: Copyright 2019 IBM Corp. All rights reserved.
+IBM Plex Sans: Copyright 2019 IBM Corp. All rights reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

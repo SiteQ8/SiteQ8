@@ -3,7 +3,8 @@
   'use strict';
   var b = document.getElementById('mask'), list = document.getElementById('list'), own = document.getElementById('own');
   if (!b || !own) return;
-  var say = JSON.parse(own.getAttribute('data-say'));
+  var say = [own.textContent, own.getAttribute('data-off')];
+  b.disabled = false;
   b.addEventListener('click', function () {
     var on = b.getAttribute('aria-pressed') !== 'true';
     b.setAttribute('aria-pressed', String(on));
