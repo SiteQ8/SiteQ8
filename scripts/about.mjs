@@ -66,12 +66,13 @@ const ADD = {
   sp: 'kuwait nonprofit volunteering bilingual',
   ThreatMapper: 'nmap network-security risk-assessment vulnerability-management python',
   'vulnscan-framework': 'vulnerability-scanner web-security python',
+  Kashif: 'ai secret-scanning',
   'CIS-Audit-Tool': 'cis-controls',
   'cis-controls-tool': 'cis-controls',
   'CIS-Benchmark-Compliance-Checker': 'cis-benchmark ubuntu linux',
 };
 // Topics that were misspelt, or that belong to another field.
-const DROP = { PhishBOT: 'phising', PhishWatch: 'phising-awareness phisingdetect', 'CIS-Audit-Tool': 'ics', 'cis-controls-tool': 'ics ics-security', 'CIS-Benchmark-Compliance-Checker': 'ics', Kashif: 'ai' };
+const DROP = { PhishBOT: 'phising', PhishWatch: 'phising-awareness phisingdetect', 'CIS-Audit-Tool': 'ics', 'cis-controls-tool': 'ics ics-security', 'CIS-Benchmark-Compliance-Checker': 'ics' };
 const words = (map, repo) => (map[repo] || '').split(' ').filter(Boolean);
 
 async function api(method, path, body) {
