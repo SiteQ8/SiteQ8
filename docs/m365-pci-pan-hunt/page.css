@@ -1,0 +1,65 @@
+@font-face{font-family:"Azeret Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/azeret-mono-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";font-style:normal;font-weight:400 900;font-display:swap;src:url("fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Vazirmatn";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/vazirmatn-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;src:url("fonts/cairo-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+/* white paper, heavy black type that meets in one number, a turquoise marker drawn through it from top to bottom and a black one over its middle */
+:root{--ink:#0e1413;--paper:#f5f7f5;--mark:#5fe3d0;--soft:#4c5754;--f:clamp(14.5px,3.06vw,52px);--mono:"Azeret Mono",monospace;--head:"Azeret Mono",monospace;--text:"Schibsted Grotesk",sans-serif}
+:lang(ar){--text:"Schibsted Grotesk","Vazirmatn",sans-serif;--head:"Azeret Mono","Cairo",sans-serif}
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:clip}:lang(ar) body{font-size:1.08rem;line-height:1.95}
+h1,h2,p,ol,figure{margin:0;padding:0}ol{list-style:none}[hidden]{display:none!important}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.24em}:lang(ar) a{text-underline-offset:.42em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid #0b6bd3;outline-offset:3px}
+.nb{white-space:nowrap}
+kbd{font:600 .92em var(--mono);font-variant-ligatures:none}
+.skip{position:absolute;inset-inline-start:16px;top:-90px;z-index:4;padding:12px 16px;background:var(--ink);color:#fff}.skip:focus{top:12px}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:clamp(18px,4.4vw,64px)}
+h1,h2{font-family:var(--head);font-weight:800;font-variant-ligatures:none;text-wrap:balance}
+h1{font-size:clamp(1.6rem,5.1vw,4.6rem);line-height:1.05;letter-spacing:-.045em;margin:14px 0 22px}
+h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2.05rem);line-height:1.2;letter-spacing:-.035em}:lang(ar) h2{font-family:"Schibsted Grotesk","Cairo",sans-serif;font-weight:1000;font-size:clamp(1.5rem,1.1rem + 1.6vw,2.4rem);line-height:1.45;letter-spacing:0}
+
+nav{display:flex;justify-content:space-between;gap:20px;padding-top:12px;font-weight:500}nav a{display:inline-flex;align-items:center;min-height:44px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);grid-template-rows:auto auto auto auto 1fr;gap:0 48px;padding-bottom:84px}.top nav,.top h1{grid-column:1/-1}.top h1{direction:ltr}:lang(ar) .top h1{text-align:right}
+.ask{grid-column:1;font-size:clamp(1.1rem,1rem + .35vw,1.28rem);line-height:1.5}:lang(ar) .ask{line-height:1.85}.ask a{white-space:nowrap}
+.film{display:contents}.film video{grid-column:2;grid-row:3/6;display:block;width:100%;height:auto;background:var(--ink)}
+.film figcaption{grid-column:1;grid-row:5;align-self:end;font-size:1rem;line-height:1.55;color:var(--soft)}:lang(ar) .film figcaption{line-height:1.9}
+.film button{grid-column:1;grid-row:4;justify-self:start;width:52px;height:52px;margin:22px 0;padding:0;border:0;background:var(--ink);color:var(--mark);direction:ltr;cursor:pointer}.film button:hover{background:#24302e}
+.film button::before{content:"";display:block;width:0;height:0;margin-left:19px;border-left:17px solid;border-block:10px solid transparent}.film button.on::before{width:17px;height:20px;margin-left:17.5px;border-block:0;border-left:6px solid;border-right:6px solid}
+
+.say{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 64px;margin-bottom:34px}.say p+p{margin-top:.7em}
+/* ---- the list. Every line is cut where the page ends, and the number stands in the middle */
+.list{--n:16ch}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) var(--n) minmax(0,1fr);grid-template-rows:auto 1fr;direction:ltr;font:800 var(--f)/1.5 var(--mono);font-variant-ligatures:none}
+.pre,.post{white-space:pre;overflow:hidden}.pre{display:flex;justify-content:flex-end;grid-column:1}.post{grid-column:3}
+.num{position:relative;grid-column:2;grid-row:1/3;background:var(--mark);box-shadow:0 1px 0 var(--mark);white-space:pre}.num i{font-style:normal}
+.num i[data-m]::after{content:attr(data-m);position:absolute;left:6ch;width:6ch;top:-1px;bottom:-1px;padding-top:.2em;background:var(--ink);color:#fff;clip-path:inset(0);transition:clip-path .22s linear;transition-delay:calc(var(--i,0)*.06s)}
+.shown .num i[data-m]::after{clip-path:inset(0 0 100% 0)}
+.at,time{grid-row:2;font:400 1rem/1.45 var(--text);padding:0 16px 22px}:lang(ar) .at{line-height:1.7}.at{grid-column:3}time{grid-column:1;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.at b{font-weight:650}.at .tb{display:block;color:var(--soft)}:lang(ar) .at .tb{text-align:right}
+:lang(ar) .at{grid-column:1;direction:rtl}:lang(ar) time{grid-column:3;text-align:left}
+.list li:first-child .num{clip-path:polygon(0 18px,100% 0,100% 100%,0 100%)}.list li:first-child :is(.pre,.num,.post){padding-top:38px}.list li:first-child .num i[data-m]::after{top:26px;padding-top:calc(12px + .2em)}
+.list li:last-child .num{padding-bottom:34px;clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),0 100%)}.list li:last-child .num i[data-m]::after{bottom:24px}
+.list li:nth-child(2){--i:1}.list li:nth-child(3){--i:2}.list li:nth-child(4){--i:3}.list li:nth-child(5){--i:4}.list li:nth-child(6){--i:5}.list li:nth-child(7){--i:6}.list li:nth-child(9){--i:7}
+.switch .pre,.switch .post{position:relative;z-index:1;grid-row:1;font-weight:600;pointer-events:none}.switch .pre{grid-column:1/3;padding-right:10ch}.switch .post{grid-column:2/4;padding-left:12ch}.switch .c{font-size:max(.42em,13px);font-weight:500;color:var(--soft)}
+.switch::before{content:"";grid-column:2;grid-row:1/3;background:linear-gradient(90deg,var(--mark) 6ch,var(--ink) 6ch 12ch,var(--mark) 12ch);box-shadow:0 1px 0 var(--mark)}.shown .switch::before{background:var(--mark)}
+.switch button{grid-column:2;grid-row:1;z-index:2;width:6ch;margin-left:6ch;padding:0;border:0;background:var(--ink);color:var(--mark);font:inherit;text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.2em;cursor:pointer}.switch button:hover{text-decoration-thickness:.14em}.switch button[aria-pressed=false]{background:var(--mark);color:var(--ink);box-shadow:inset 0 0 0 .1em var(--ink)}
+.own .at b{font-weight:650}
+.cards li{align-items:center}.cards .num{grid-row:auto;align-self:stretch;display:flex;align-items:center}.cards li:last-child :is(.pre,.post){padding-bottom:34px}.cards .pre,.cards .post{font:600 clamp(.9rem,.72rem + .75vw,1.35rem)/1.35 var(--text);white-space:normal;padding-inline:16px;align-items:center}.cards li .num i{color:#1c544c;font-weight:500}.cards .post{font-weight:400}
+:lang(ar) .cards .post{direction:rtl;text-align:left}
+.after{margin:40px auto 90px}.after p{grid-column:2}
+#places{margin-bottom:96px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 64px;padding-bottom:80px}.pair h2{margin-bottom:14px}.pair p+p{margin-top:.8em}
+.pair ol{counter-reset:s}.pair li{display:grid;grid-template-columns:2.1rem 1fr;counter-increment:s}.pair li+li{margin-top:.75em}.pair li::before{content:counter(s);font:800 1.05rem/1.7 var(--mono)}:lang(ar) .pair li::before{line-height:2}
+footer{margin-top:36px}
+
+@media (max-width:900px){.top{display:block;padding-bottom:64px}.film video{margin-top:22px}.film figcaption{padding-top:14px}.film button{margin:14px 0 10px}.say,.pair{grid-template-columns:minmax(0,1fr)}.after p{grid-column:1}}
+@media (max-width:640px){
+h1{font-size:8.3vw}
+.film video{width:calc(100% + 36px);margin-inline:-18px}.switch .c{display:none}
+.list li,.list li:first-child .num{clip-path:none}
+.at,:lang(ar) .at{grid-column:1/-1;grid-row:1;padding:18px 18px 5px}.at .tb{display:inline}time{display:none}
+.list :is(.pre,.num,.post){grid-row:2;line-height:2.5}.list li:first-child :is(.pre,.num,.post){padding-top:0}.list li:first-child .num i[data-m]::after{top:-1px;padding-top:0}
+.list li:last-child .num{padding-bottom:0;clip-path:none}.list li:last-child .num i[data-m]::after{bottom:-1px}
+.switch :is(button,.pre,.post),.switch::before{grid-row:2}.switch button{line-height:2.5}.switch .at{padding-top:30px}
+.cards .pre,.cards .post{padding-inline:9px;line-height:1.25}.cards :is(.pre,.num,.post){grid-row:auto}.cards .num{line-height:2.9}.cards li:last-child :is(.pre,.post){padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){.num i[data-m]::after{transition:none}}

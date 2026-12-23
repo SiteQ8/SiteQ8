@@ -1,0 +1,72 @@
+@font-face{font-family:"League Spartan";font-style:normal;font-weight:800;font-display:swap;src:url("fonts/league-spartan-latin-800-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"League Spartan";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/league-spartan-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Albert Sans";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/albert-sans-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Albert Sans";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/albert-sans-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Albert Sans";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/albert-sans-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"DM Mono";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/dm-mono-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"DM Mono";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/dm-mono-latin-500-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cairo Play";font-style:normal;font-weight:900;font-display:swap;src:url("fonts/cairo-play-arabic-900-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;src:url("fonts/cairo-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-palette-values --deck{font-family:"Cairo Play";base-palette:0;override-colors:0 #e8432e,1 #1f8fd1,2 #f2b51d,3 #2f9e5b}
+/* white card stock, the coloured edges of the deck behind it, a black desk, and a needle of steel with a red handle */
+:root{--ink:#17181a;--desk:#1d1e20;--soft:#55585c;--rule:#c9cbc8;--red:#e8432e;--blue:#1f8fd1;--green:#2f9e5b;--yellow:#f2b51d;--pink:#ef86a5;--steel:#c3ccd3;--head:"League Spartan",sans-serif;--text:"Albert Sans",sans-serif;--mono:"DM Mono",monospace}
+:lang(ar){--head:"League Spartan","Cairo Play",sans-serif;--text:"Albert Sans","Cairo",sans-serif}
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#fff}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:clip}:lang(ar) body{font-size:1.09rem;line-height:1.85}
+h1,h2,p,ol,figure{margin:0;padding:0}ol{list-style:none}[hidden]{display:none!important}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.24em}:lang(ar) a{text-underline-offset:.4em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+kbd,code{font-family:var(--mono);font-size:.93em;letter-spacing:-.02em}
+.skip{position:absolute;inset-inline-start:16px;top:-90px;z-index:4;padding:12px 16px;background:var(--ink);color:#fff}.skip:focus{top:12px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+h2{font:800 clamp(1.9rem,1.35rem + 1.9vw,2.9rem)/1.06 var(--head);letter-spacing:-.015em;text-wrap:balance}
+:lang(ar) h2{font-weight:900;font-size:clamp(1.8rem,1.3rem + 1.75vw,2.7rem);line-height:1.42;letter-spacing:0;font-palette:--deck}
+
+/* ---- the front card, with the deck behind its upper edge */
+.top{padding:124px 0 76px;background:#fff url("deck.svg") top center/2720px 124px no-repeat}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;font-weight:600;font-size:1rem}nav a{display:inline-flex;align-items:center;min-height:44px}.go{padding-inline:18px;background:var(--ink);color:#fff;text-decoration:none}.go:hover{background:var(--red)}
+h1{margin-top:22px;font:800 clamp(2.05rem,.5rem + 6.1vw,6.1rem)/.95 var(--head);letter-spacing:-.03em}:lang(ar) h1{text-align:right}
+.ask{max-width:34em;margin-top:20px;font-size:clamp(1.14rem,1.05rem + .42vw,1.38rem);line-height:1.45;font-weight:600}:lang(ar) .ask{line-height:1.75;font-size:clamp(1.14rem,1.05rem + .4vw,1.34rem)}
+.ask2{margin-top:8px;color:var(--soft)}
+.film{position:relative;max-width:1060px;margin-top:28px}.film video{display:block;width:100%;height:auto;border:2px solid var(--ink)}
+.film figcaption{max-width:42em;padding-top:12px;padding-inline-end:68px;color:var(--soft)}
+.film button{position:absolute;inset-inline-end:0;bottom:0;transform:translateY(8px);width:52px;height:52px;border:0;border-radius:50%;background:var(--ink);cursor:pointer}.film button:hover{background:var(--red)}
+.film button::before{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;transform:translateX(2px)}.film button.on::before{width:15px;height:17px;border:0;border-inline:5px solid #fff;transform:none}
+
+/* ---- the desk: one card seen from the front, the deck seen from the side */
+.desk{padding-block:84px 92px;background:var(--desk);color:#fff}.desk :focus-visible{outline-color:var(--yellow)}
+.say{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px 56px;align-items:start}.say p+p{margin-top:12px}
+.keys{display:grid;margin-top:44px;background:#fff;color:var(--ink);clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%)}:lang(ar) .keys{clip-path:polygon(34px 0,100% 0,100% 100%,0 100%,0 34px)}
+.holes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.down{grid-template-columns:repeat(5,minmax(0,1fr))}
+.hole{position:relative;display:grid;justify-items:center;align-content:start;gap:2px;min-height:128px;padding:68px 10px 12px;border:0;background:none;color:inherit;font:400 .95rem/1.3 var(--text);text-align:center;cursor:pointer}
+.down .hole{align-content:end;min-height:112px;padding:12px 10px 68px}
+.hole i{position:absolute;top:18px;left:50%;width:38px;height:38px;margin-left:-19px;border-radius:50%;background:var(--desk)}.down .hole i{top:auto;bottom:18px}
+.hole.cut i{top:0;height:56px;border-radius:0 0 19px 19px}.down .hole.cut i{top:auto;bottom:0;border-radius:19px 19px 0 0}
+/* the end of the needle, seen when it stands in the hole */
+.hole i::after{content:"";position:absolute;left:5px;bottom:5px;width:28px;height:28px;border-radius:50%;background:var(--red);border:5px solid #fff;transform:scale(0);transition:transform .18s}.down .hole i::after{bottom:auto;top:5px}
+.hole[aria-pressed=true] i::after{transform:none}.hole b{font-weight:700;font-size:1.06rem}.hole small{font-size:.875rem;color:var(--soft)}.hole:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
+.face{padding:16px 24px 18px;font:800 clamp(1.25rem,1rem + 1.1vw,1.9rem)/1.2 var(--head);text-align:center;letter-spacing:-.01em}:lang(ar) .face{font-weight:900;line-height:1.55;font-palette:--deck}.face small{display:block;margin-bottom:4px;font:400 .95rem/1.4 var(--text);letter-spacing:0;color:var(--soft)}
+.rack{position:relative;display:flex;justify-content:space-between;height:252px;margin-top:38px}
+.needle{position:absolute;inset-inline:0;top:23px;height:6px;background:var(--steel);clip-path:polygon(0 0,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%)}:lang(ar) .needle{transform:scaleX(-1)}
+.rack i{position:relative;flex:0 1 13px;margin-inline:2px;height:150px;background:#fff;transition:transform .5s cubic-bezier(.5,0,.7,1)}
+.rack .bank,.mark.bank{background:var(--red)}.rack .mail,.mark.mail{background:var(--yellow)}.rack .sign,.mark.sign{background:var(--blue)}.rack .file,.mark.file{background:var(--green)}.rack .gulf,.mark.gulf{background:var(--pink)}
+.rack .fell{transform:translateY(98px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:20px;font-size:.95rem;color:#c9ced2}.mark{display:inline-block;width:7px;height:17px;margin-inline-end:9px;vertical-align:-2px;background:#fff}
+.count{margin-top:34px;font:800 clamp(1.4rem,1.1rem + 1vw,1.95rem)/1.2 var(--head)}:lang(ar) .count{font-weight:900;line-height:1.5;font-palette:--deck}
+.need{margin-top:4px;color:#c9ced2}
+.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}.asks li{padding-block:12px 13px;border-top:1px solid #4b4e52}
+.asks a{font-weight:600;font-size:1.08rem;line-height:1.4;text-decoration-color:#83888d}:lang(ar) .asks a{line-height:1.7;font-weight:700}.asks a:hover{text-decoration-color:currentColor}.asks p{margin-top:2px;font-size:.9rem;line-height:1.5;color:#c0c6cb;overflow-wrap:anywhere}
+
+/* ---- white again */
+.plain{padding-top:84px}.pair{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:36px 72px;align-items:start}.pair h2+p{margin-top:20px}.pair p+p{margin-top:13px}
+.race p{font-size:1.06rem;line-height:1.3}.race p+p{margin-top:22px}.race b{display:inline-block;margin-inline-end:6px;font:800 3.6rem/1 var(--head);letter-spacing:-.03em}
+.race i{display:block;height:13px;margin-bottom:8px;background:var(--ink);clip-path:polygon(0 0,calc(100% - 24px) 0,100% 50%,calc(100% - 24px) 100%,0 100%)}.race .short{width:13.5%;background:var(--red)}:lang(ar) .race i{transform:scaleX(-1)}
+.code{margin-top:26px;padding-block:14px;border-block:2px solid var(--ink);overflow-x:auto}.code code{display:block;font-size:.93rem;line-height:1.7;white-space:pre}
+.even ol{margin-top:18px;counter-reset:n}.even li{counter-increment:n;display:grid;grid-template-columns:1.7em minmax(0,1fr);padding-block:13px;border-top:1px solid var(--rule)}.even li::before{content:counter(n);font:800 1.4rem/1.15 var(--head)}
+.last{margin-top:88px;padding-block:52px 60px;border-top:2px solid var(--ink)}footer p{font-size:1rem}
+
+@media (max-width:900px){.say,.pair{grid-template-columns:minmax(0,1fr)}.asks{grid-template-columns:minmax(0,1fr)}.hole small{display:none}.hole{min-height:112px}.race{max-width:560px}}
+@media (max-width:640px){.top{padding:96px 0 56px;background-size:2104px 96px}h1{margin-top:14px;font-size:clamp(1.78rem,9.1vw,2.5rem)}.desk{padding-block:56px 64px}.keys{margin-top:30px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}:lang(ar) .keys{clip-path:polygon(12px 0,100% 0,100% 100%,0 100%,0 12px)}.hole{padding-inline:3px;font-size:.875rem}.hole b{font-size:.9rem;line-height:1.25}.down .hole b{font-size:.875rem}
+.hole i{width:30px;height:30px;margin-left:-15px;top:14px}.hole.cut i{height:44px;border-radius:0 0 15px 15px}.down .hole i{bottom:14px}.down .hole.cut i{border-radius:15px 15px 0 0}.hole i::after{left:4px;bottom:4px;width:22px;height:22px;border-width:4px}.down .hole i::after{top:4px}.hole{padding-top:54px;min-height:104px}.down .hole{padding-bottom:54px;min-height:100px}
+.rack{height:190px;margin-top:28px}.rack i{height:112px;margin-inline:1px}.rack .fell{transform:translateY(74px)}.needle{height:4px;top:18px}.plain{padding-top:60px}.pair{gap:44px}.last{margin-top:60px;padding-block:40px 48px}.race b{font-size:2.9rem}.code code{white-space:pre-wrap;font-size:.875rem;padding-inline-start:1.2em;text-indent:-1.2em}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

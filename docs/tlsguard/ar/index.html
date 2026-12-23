@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>TLSGuard | درجة لإعداد TLS وما يرفعها</title>
+<meta name="description" content="درجة لإعداد TLS في خادمك وما الذي يرفعها.">
+<meta name="author" content="علي العنزي">
+<link rel="canonical" href="https://github.3li.info/tlsguard/ar/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/tlsguard/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/tlsguard/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TLSGuard | درجة لإعداد TLS وما يرفعها">
+<meta property="og:description" content="درجة لإعداد TLS في خادمك وما الذي يرفعها.">
+<meta property="og:url" content="https://github.3li.info/tlsguard/ar/">
+<meta property="og:image" content="https://github.3li.info/tlsguard/share-ar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfd8ab">
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../page.css">
+<script src="../film.js" defer></script>
+<script src="../balloon.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#room">انتقل إلى الغرفة</a>
+<header>
+  <div class="balloon" aria-hidden="true"><svg viewBox="0 0 200 400"><g class="pressed"><path class="t" d="M101 246c-14 28 18 48 4 78s-16 44 2 74"/><path class="r" d="M52 0h96c30 14 48 50 48 92 0 62-44 122-90 140h-12C48 214 4 154 4 92 4 50 22 14 52 0z"/><path class="d" d="M176 26c-6 76-38 146-100 196 8 5 14 8 19 10h12c46-18 90-78 90-140 0-26-7-49-21-66z"/><ellipse class="s" cx="56" cy="62" rx="15" ry="31" transform="rotate(24 56 62)"/><path class="d" d="M100 226l-13 20h26z"/></g></svg></div>
+  <nav><a href="../" lang="en" hreflang="en">English</a><a href="https://github.com/SiteQ8/TLSGuard">الشيفرة على GitHub</a></nav>
+  <h1 dir="ltr">TLSGuard</h1>
+  <p class="ask">لمن يدير خادما ويريد درجة لإعداد TLS فيه وما يرفعها، أما ترتيب شهادات كثيرة بحسب موعد انتهائها فله <a href="https://siteq8.github.io/tls-cert-expiry-radar/about/ar/">TLS Cert Expiry Radar</a>.</p>
+  <figure class="film"><video src="../flow.mp4" poster="../flow.jpg" data-phone="../flow-phone" width="1298" height="1228" loop muted playsinline preload="metadata" aria-label="عشر ثوان من TLSGuard: خادم يأخذ C، ثم تتغير ثلاثة إعدادات فيه فيأخذ A+"></video><figcaption>خادم متجر مختلق على جهازي يأخذ C ومعها أربعة أسباب، ثم تتغير ثلاثة إعدادات ويعاد الأمر نفسه فتصير الدرجة <bdi dir="ltr">A+</bdi>.</figcaption><button type="button" hidden></button></figure>
+</header>
+<main>
+<section id="room">
+  <h2>الدرجة تقف تحت أدنى سقف</h2>
+  <div class="say"><p>الدرجة كالبالون تريد أن ترتفع، وكل عيب في الإعداد سقف على ارتفاعه، فيقف البالون تحت أدنى سقف ولا ينفعك أن ترفع ما فوقه.</p><p>هذا هو الخادم الذي في العرض، فأصلح عيوبه الثلاثة بأي ترتيب وانظر متى يتحرك البالون.</p></div>
+  <div class="shaft" data-at="3"><ol><li class="top"><div class="level"><b dir="ltr">A+</b><p>لا عيب فيه</p></div></li><li data-k="hsts"><div class="slab"><p>HSTS غير مضبوط</p><button type="button"><span class="do">اضبطه</span><span class="undo">أعد العيب</span></button></div><div class="level"><b dir="ltr">A</b><p>HSTS غير مضبوط أو مدته أقل من 180 يوما، أو الخادم لا يعرف TLS 1.3</p></div></li><li data-k="certificate"><div class="slab"><p>الشهادة تنتهي بعد 12 يوما</p><button type="button"><span class="do">جددها</span><span class="undo">أعد العيب</span></button></div><div class="level"><b dir="ltr">B</b><p>لو تسرب المفتاح غدا قرئ ما سجل اليوم، أو الشهادة تنتهي خلال 30 يوما</p></div></li><li class="here" data-k="versions"><div class="slab"><p>TLS 1.0 و1.1 يعملان</p><button type="button"><span class="do">أوقفهما</span><span class="undo">أعد العيب</span></button></div><div class="level"><b dir="ltr">C</b><p>TLS 1.0 أو 1.1 يعمل، أو الخوارزمية ضعيفة، أو الشهادة تنتهي خلال 7 أيام</p></div></li><li class="none"><div class="level"><b dir="ltr">F</b><p>الشهادة منتهية أو تحمل اسما آخر أو أصدرتها جهة لا يثق بها هذا الجهاز، أو SSL 3.0 يعمل، أو لا يعمل إصدار حديث</p></div></li></ol><div class="balloon" aria-hidden="true"><svg viewBox="0 0 200 400"><g class="pressed"><path class="t" d="M101 246c-14 28 18 48 4 78s-16 44 2 74"/><path class="r" d="M52 0h96c30 14 48 50 48 92 0 62-44 122-90 140h-12C48 214 4 154 4 92 4 50 22 14 52 0z"/><path class="d" d="M176 26c-6 76-38 146-100 196 8 5 14 8 19 10h12c46-18 90-78 90-140 0-26-7-49-21-66z"/><ellipse class="s" cx="56" cy="62" rx="15" ry="31" transform="rotate(24 56 62)"/><path class="d" d="M100 226l-13 20h26z"/></g><g class="free"><path class="t" d="M101 252c-14 28 18 48 4 78s-16 40 2 68"/><path class="r" d="M100 2c56 0 96 42 96 96 0 62-44 122-90 140H94C48 220 4 160 4 98 4 44 44 2 100 2z"/><path class="d" d="M176 40c-4 76-38 140-100 188 8 5 14 8 19 10h12c46-18 90-78 90-140 0-22-8-42-21-58z"/><ellipse class="s" cx="54" cy="66" rx="15" ry="31" transform="rotate(28 54 66)"/><path class="d" d="M100 232l-13 20h26z"/></g></svg></div></div>
+  <p class="now" role="status">الدرجة الآن <b dir="ltr">C</b></p>
+</section>
+<section class="split">
+  <div><h2>المرفوض غير ما لم يختبر</h2>
+  <p>تطلب الأداة من الخادم كل إصدار من TLS وحده، ثم تكتب أمامه كلمة من ثلاث.</p></div>
+  <div><dl class="words"><div><dt class="on">on</dt><dd>قبله الخادم</dd></div><div><dt class="off">off</dt><dd>رفضه الخادم</dd></div><div><dt class="un">untested</dt><dd>لم يعرف شيء، لأن جهازك أنت لا يستطيع أن يعرض هذا الإصدار أو لأن الرد لم يصل في وقته</dd></div></dl>
+  <p>ولهذا تقرأ untested أمام SSL 3.0 في أكثر الأجهزة، لأن OpenSSL اليوم يبنى من دونه، والأداة لا تدعي فحصا لم تستطع أن تجريه.</p></div>
+</section>
+<div class="two">
+<section>
+  <h2>شغلها على خادمك</h2>
+  <pre dir="ltr" tabindex="0"><code>pipx install git+https://github.com/<wbr>SiteQ8/<wbr>TLSGuard.git
+tlsguard scan www.bank.example</code></pre>
+  <p>تحتاج إلى Python 3.9 أو أحدث ولا شيء غيره، وتفتح مع كل خادم تسعة اتصالات قصيرة أو أحد عشر على الأكثر، وتطلب صفحة واحدة لتقرأ HSTS ولا تجرب هجوما، ومع ذلك لا تفحص بها إلا خادما تملكه أو معك إذن مكتوب بفحصه.</p>
+  <p>وفي خط التسليم يوقف <kbd>--fail-under B</kbd> المهمة إذا نزل خادم عن B، والشهادة التي بقي لها أقل من سبعة أيام درجتها C، فتفشل المهمة قبل أن يتوقف الموقع بأسبوع.</p>
+</section>
+<section>
+  <h2>ثلاثة عشر خادما للتدريب</h2>
+  <pre dir="ltr" tabindex="0"><code>python3 tests/lab.py</code></pre>
+  <p>في المستودع مختبر يشغل ثلاثة عشر خادما على جهازك بأمر واحد، اثنان منها سليمان وفي كل واحد من الباقي عيب تبحث عنه، كشهادة منتهية أو إصدار قديم ترك يعمل، ولا يخرج شيء من جهازك.</p>
+</section>
+</div>
+<div class="two">
+<section>
+  <h2>ما لا تراه الأداة</h2>
+  <ul class="blind"><li>ترى ما يجيب به عنوان واحد، وخلف موزع الأحمال قد يكون إعداد الخادم الثاني مختلفا.</li><li>تذكر الخوارزمية التي اتفق عليها الطرفان، ولا تسرد كل ما يقبله الخادم.</li><li>لا تسأل هل ألغيت الشهادة.</li><li>تثق بجهات الإصدار المثبتة على الجهاز الذي تعمل عليه، فإن كانت لك جهة إصدار داخلية فثبتها عليه أولا.</li></ul>
+</section>
+<section>
+  <h2>في الكتاب</h2>
+  <p>يطلب فصل التشفير في كتابي <a href="https://gulfcyber.3li.info/">«المرجع الخليجي الشامل في الأمن السيبراني»</a> تعطيل الإصدارات القديمة من TLS وضبط HSTS وترك الشهادات ذاتية التوقيع في الأنظمة العاملة، وهذه من الأشياء التي تنزل بها الدرجة هنا، ومختبر الأداة يريك كل واحد منها على خادم يعمل.</p>
+</section>
+</div>
+</main>
+<footer><p>TLSGuard من عمل <a href="https://3li.info">علي العنزي</a>، وهو مهندس وقيادي في أمن المعلومات في الكويت، ودرجته عن TLS وحده ولا تحكم على أمن الموقع كله.</p><p><a href="https://github.com/SiteQ8/TLSGuard">الشيفرة على GitHub</a> <a href="https://github.3li.info/ar/">بقية أدواتي</a></p></footer>
+</body>
+</html>

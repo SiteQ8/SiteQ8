@@ -1,0 +1,137 @@
+@font-face{font-family:"Bungee";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/bungee-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Signika";font-style:normal;font-weight:300 700;font-display:swap;src:url("fonts/signika-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Tajawal";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/tajawal-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Tajawal";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/tajawal-arabic-500-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Tajawal";font-style:normal;font-weight:900;font-display:swap;src:url("fonts/tajawal-arabic-900-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+
+/* A market at night. Everything on the wall is there twice: once in the dark, and once in daylight colours that only show where the torch falls. */
+:root{--night:#1a1e27;--text:#efe9da;--soft:#b4bccb;--lit:#ffe3a3;--ink:#1a1e27;--blue:#1c4a86;--gut:clamp(18px,4vw,64px);--w:1280px;
+  --head:Bungee,Tajawal,Impact,sans-serif;--body:Signika,Tajawal,system-ui,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}
+html{background:var(--night);color:var(--text);font:400 clamp(17px,.3vw + 15.4px,20px)/1.55 var(--body);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:10px}
+[lang=ar]{line-height:1.85}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,figure,dl,dd,pre{margin:0;padding:0}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--lit);outline-offset:3px}
+kbd,code{font-family:var(--mono);font-size:.86em;direction:ltr;unicode-bidi:isolate}
+kbd{white-space:nowrap}
+.defs{position:absolute}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:10px;top:10px;z-index:9;background:var(--lit);color:var(--ink);padding:10px 16px}
+header,main,footer{max-width:calc(var(--w) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;padding-top:16px;position:relative;z-index:2}
+nav a{padding-block:6px}
+
+/* the torch */
+.dark{position:relative;--x:50%;--y:50%;--rx:182px;--ry:134px;--over:0px}
+.half,.lit{position:absolute;inset:calc(-1*var(--over));z-index:2;pointer-events:none}
+.half{clip-path:ellipse(calc(var(--rx)*1.22) calc(var(--ry)*1.22) at calc(var(--x) + var(--over)) calc(var(--y) + var(--over)))}
+.lit{clip-path:ellipse(var(--rx) var(--ry) at calc(var(--x) + var(--over)) calc(var(--y) + var(--over)))}
+.half::after{content:"";position:absolute;inset:0;background:#1a1e27b0}
+
+.board{margin-inline:calc(-1*var(--gut));padding:clamp(18px,3.4vw,48px) var(--gut);--rx:clamp(84px,20.5vw,292px);--ry:clamp(34px,8.1vw,117px);--x:46%}
+.board .half,.board .lit{background:var(--lit);padding:inherit}
+h1,.name{font:400 clamp(48px,14.9vw,206px)/.94 Bungee,Impact,sans-serif;letter-spacing:-.012em;white-space:nowrap;color:#707b90;direction:ltr;text-align:left}
+[dir=rtl] :is(h1,.name){text-align:right}
+.half .name,.lit .name{color:var(--blue)}
+.ask{font-size:clamp(20px,2.1vw,29px);line-height:1.38;max-width:32em;padding-bottom:clamp(20px,2.6vw,36px);text-wrap:pretty}
+[lang=ar] .ask{line-height:1.7;font-weight:500}
+.film{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:start}
+.film video{grid-column:1/-1;display:block;width:100%;height:auto;background:#10131a;border:2px solid #394150}
+.film figcaption{color:var(--soft);max-width:44em}
+.film button{width:48px;height:48px;border:0;background:var(--lit);cursor:pointer;display:grid;place-items:center}
+.film button[hidden]{display:none}
+.film button::before{content:"";border-block:8px solid transparent;border-left:13px solid var(--ink);margin-left:3px}
+.film button.on::before{width:12px;height:14px;border:0;border-inline:4px solid var(--ink);margin:0}
+
+h2{font:400 clamp(30px,4.3vw,62px)/1.02 var(--head);text-wrap:balance}
+[lang=ar] h2{font-weight:900;line-height:1.3;font-size:clamp(30px,4vw,56px)}
+.market{padding-top:clamp(70px,9vw,140px)}
+.say{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px clamp(28px,5vw,80px);align-items:start;padding-bottom:clamp(28px,5.4vw,78px)}
+.say p + p{margin-top:.8em}
+.say p{text-wrap:pretty}
+
+/* the wall: three alleys of shops, and the same again in the light */
+.wall{user-select:none;-webkit-user-select:none;--over:60px;--frame:#282f3b;--wood:#20252f;--trim:#2a313e;--line:#3b4452;--iron:#4a5567;--pave:#12151c;--sign:#262d39;--signt:#c3cad7;--plate:#3a4352;--platet:#dfe4ec;--slip:#b8b099;--nm:#cdd3de}
+.wall .half,.wall .lit{padding:60px;background:var(--lit);--pave:#d8ae62;--sign:var(--blue);--signt:#fff;--plate:var(--blue);--platet:#fff;--slip:#fff;--nm:var(--ink)}
+.alley{display:flex;justify-content:space-between;gap:clamp(14px,2.4vw,34px);background:linear-gradient(to top,var(--pave) 32px,transparent 0)}
+.alley + .alley{margin-top:18px}
+.sign{background:var(--sign);color:var(--signt);font:400 16px/1 var(--head);text-align:center;padding:7px 6px 6px;margin-bottom:19px}
+[lang=ar] .sign{font-weight:900;font-size:18px;padding:5px 6px 5px;line-height:1.2}
+.doors{display:flex;gap:clamp(3px,.6vw,9px)}
+.door{position:relative;isolation:isolate;display:block;width:clamp(58px,6.9vw,97px);padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-align:center}
+.door svg{display:block;width:100%;height:auto;aspect-ratio:100/130}
+.door b{position:absolute;top:-12px;left:50%;transform:translateX(-50%);z-index:1;min-width:34px;padding:4px 6px 3px;background:var(--plate);color:var(--platet);font:400 17px/1 Bungee,sans-serif}
+.door i{position:absolute;bottom:38px;right:10%;width:24px;height:29px;background:var(--slip);color:var(--ink);font:600 16px/29px Signika,sans-serif;transform:rotate(7deg)}
+.door span{display:block;height:32px;font:500 clamp(13px,1.05vw,15.5px)/32px Signika,sans-serif;letter-spacing:-.01em;color:var(--nm);white-space:nowrap}
+.door.on span{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.wall > .alley .door.on span{color:var(--lit)}
+.door:focus-visible{outline-offset:-2px}
+.lit .teal,.half .teal{--frame:#7b4a22;--wood:#1f8f94;--trim:#5fbcbb;--line:#0f5458;--iron:#2b2118}
+.lit .green,.half .green{--frame:#7b4a22;--wood:#4c7d34;--trim:#86ad5c;--line:#2c4c1d;--iron:#2b2118}
+.lit .blue,.half .blue{--frame:#6b4326;--wood:#2f5fae;--trim:#7a9fdc;--line:#1c3a70;--iron:#2b2118}
+.lit .ochre,.half .ochre{--frame:#6b4326;--wood:#c98a1e;--trim:#ecbf5d;--line:#7d5209;--iron:#2b2118}
+.lit .red,.half .red{--frame:#5a3620;--wood:#a8402c;--trim:#d97a5c;--line:#66210f;--iron:#2b2118}
+.lit .wood,.half .wood{--frame:#4a2c14;--wood:#8f5a2e;--trim:#bf8a55;--line:#553315;--iron:#2b2118}
+
+/* what he wrote at the door, on the same lit yellow */
+.note{position:relative;z-index:3;background:var(--lit);color:var(--ink);margin-top:22px;padding:clamp(20px,2.4vw,34px);display:grid;grid-template-columns:minmax(0,19em) minmax(0,1fr);gap:18px clamp(24px,3.4vw,54px);align-items:start;min-height:300px}
+.note :focus-visible{outline-color:var(--ink)}
+.who{grid-column:1}
+.big{font:400 clamp(84px,9.4vw,138px)/.8 Bungee,sans-serif;color:var(--blue);margin-bottom:16px;direction:ltr}
+[dir=rtl] .big{text-align:right}
+h3{font:700 1.12em/1.3 var(--mono)}
+[dir=rtl] h3{text-align:right}
+#what{margin-top:.3em;text-wrap:pretty}
+.run{grid-column:1}
+.run code{display:inline-block;background:var(--ink);color:var(--lit);padding:9px 12px;font-size:14.5px;line-height:1.4;overflow-wrap:anywhere}
+.found{grid-column:1;border-top:4px solid #a8402c;padding-top:10px;font-weight:600}
+.wrote{grid-column:2;grid-row:1/span 4;columns:2;column-gap:34px;font:400 16px/1.42 Signika,sans-serif;min-width:0}
+.wrote p{break-inside:avoid;padding-block:5px;overflow-wrap:anywhere}
+.wrote :is(.l,.p,.s){display:grid;grid-template-columns:44px minmax(0,1fr)}
+.wrote p b{font-weight:700}
+.wrote .p{color:#5b4c28}
+.wrote .l b{color:#a02f18}
+.wrote .s b{color:#a02f18}
+.wrote.raw{columns:1;overflow-x:auto}
+.wrote .i{padding:12px 0 2px;font-weight:700}
+.wrote .r{padding:0;overflow-wrap:normal;font:400 13.5px/1.6 var(--mono);white-space:pre}
+
+.begin,.self{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px clamp(28px,5vw,80px);padding-top:clamp(80px,10vw,150px);align-items:start}
+.begin dl{border-top:2px solid #394150}
+.begin dl div{border-bottom:2px solid #394150;padding-block:18px 20px}
+.begin dt{font-weight:600;font-size:1.22em;line-height:1.35}
+[lang=ar] .begin dt{font-weight:900;font-size:1.15em;line-height:1.6}
+.begin dd{color:var(--soft);text-wrap:pretty}
+.go{font-family:var(--mono);font-size:.88em;color:var(--lit);white-space:nowrap;unicode-bidi:isolate}
+pre{font:400 max(14.5px,.92em)/1.75 var(--mono);background:#10131a;border:2px solid #394150;padding:20px 22px;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left}
+.self p{margin-top:18px;text-wrap:pretty}
+.rest{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:50px clamp(36px,6vw,96px);padding-top:clamp(80px,10vw,150px)}
+.rest h2{font-size:clamp(26px,2.9vw,42px)}
+.rest p{margin-top:.9em;text-wrap:pretty}
+footer{padding-block:clamp(60px,8vw,120px) 56px;color:var(--soft)}
+footer p + p{margin-top:.5em}
+footer a{color:var(--text)}
+
+/* on a phone the thirty doors stand in one alley, and swiping is walking: the torch stays in the middle and the shops go by */
+@media (max-width:860px){
+  .say,.begin,.self,.rest{grid-template-columns:minmax(0,1fr)}
+  .street{overflow-x:auto;overscroll-behavior-x:contain;margin-inline:calc(-1*var(--gut));scroll-snap-type:x proximity;scrollbar-width:none}
+  .street::-webkit-scrollbar{display:none}
+  .wall{width:max-content;--over:0px;--rx:74px;--ry:106px}
+  .wall,.wall .half,.wall .lit{display:flex;padding:40px calc(50vw - 46px) 0}
+  .alley{gap:26px;padding-inline-end:26px}
+  .alley + .alley{margin-top:0}
+  .wall > .alley:last-of-type,.half > .alley:last-of-type,.lit > .alley:last-of-type{padding-inline-end:0}
+  .door{width:92px;scroll-snap-align:center}
+  .door span{font-size:15px}
+  .note{display:block;margin:0 calc(-1*var(--gut));padding:22px var(--gut) 28px;min-height:560px}
+  .who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;align-items:start}
+  .big{font-size:76px;min-width:1.3em;margin-bottom:0}
+  pre{font-size:13px;padding-inline:15px}
+  .found,.run{margin-top:16px}
+  .wrote{columns:1;margin-top:16px;border-top:2px solid #1a1e2744;padding-top:12px}
+}
+@media (min-width:861px) and (max-width:1100px){.wrote{columns:1}}

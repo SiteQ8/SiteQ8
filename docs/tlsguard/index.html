@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>TLSGuard | A grade for your TLS and what would raise it</title>
+<meta name="description" content="A grade for your server’s TLS, and what would raise it.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://github.3li.info/tlsguard/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/tlsguard/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/tlsguard/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TLSGuard | A grade for your TLS and what would raise it">
+<meta property="og:description" content="A grade for your server’s TLS, and what would raise it.">
+<meta property="og:url" content="https://github.3li.info/tlsguard/">
+<meta property="og:image" content="https://github.3li.info/tlsguard/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfd8ab">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<script src="balloon.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#room">Skip to the room</a>
+<header>
+  <div class="balloon" aria-hidden="true"><svg viewBox="0 0 200 400"><g class="pressed"><path class="t" d="M101 246c-14 28 18 48 4 78s-16 44 2 74"/><path class="r" d="M52 0h96c30 14 48 50 48 92 0 62-44 122-90 140h-12C48 214 4 154 4 92 4 50 22 14 52 0z"/><path class="d" d="M176 26c-6 76-38 146-100 196 8 5 14 8 19 10h12c46-18 90-78 90-140 0-26-7-49-21-66z"/><ellipse class="s" cx="56" cy="62" rx="15" ry="31" transform="rotate(24 56 62)"/><path class="d" d="M100 226l-13 20h26z"/></g></svg></div>
+  <nav><a href="ar/" lang="ar" hreflang="ar">العربية</a><a href="https://github.com/SiteQ8/TLSGuard">Code on GitHub</a></nav>
+  <h1 dir="ltr">TLSGuard</h1>
+  <p class="ask">For whoever runs a server and wants a grade for its TLS, with what would raise it. To see which of many certificates ends first, use <a href="https://siteq8.github.io/tls-cert-expiry-radar/about/">TLS Cert Expiry Radar</a>.</p>
+  <figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1298" height="1228" loop muted playsinline preload="metadata" aria-label="Ten seconds of TLSGuard: a server is graded C, three of its settings are changed, and it is graded A+"></video><figcaption>The server of an invented shop, on my own machine, gets a C with four reasons. Three settings are changed, the same command runs again, and the grade is A+.</figcaption><button type="button" hidden></button></figure>
+</header>
+<main>
+<section id="room">
+  <h2>The grade stops under the lowest ceiling</h2>
+  <div class="say"><p>A grade wants to rise, like a balloon. Every fault is a ceiling at its own height, and the balloon stops under the lowest one. Raising anything above it changes nothing.</p><p>This is the server of the film. Mend its three faults in any order, and see when the balloon moves.</p></div>
+  <div class="shaft" data-at="3"><ol><li class="top"><div class="level"><b dir="ltr">A+</b><p>Nothing found.</p></div></li><li data-k="hsts"><div class="slab"><p>HSTS is not set</p><button type="button"><span class="do">Set it</span><span class="undo">Put it back</span></button></div><div class="level"><b dir="ltr">A</b><p>HSTS is not set, or for less than 180 days. Or the server has no TLS 1.3.</p></div></li><li data-k="certificate"><div class="slab"><p>The certificate ends in 12 days</p><button type="button"><span class="do">Renew it</span><span class="undo">Put it back</span></button></div><div class="level"><b dir="ltr">B</b><p>What is recorded today can be read if the key leaks tomorrow. Or the certificate ends within 30 days.</p></div></li><li class="here" data-k="versions"><div class="slab"><p>TLS 1.0 and 1.1 are on</p><button type="button"><span class="do">Turn them off</span><span class="undo">Put it back</span></button></div><div class="level"><b dir="ltr">C</b><p>TLS 1.0 or 1.1 is on, the cipher is weak, or the certificate ends within 7 days.</p></div></li><li class="none"><div class="level"><b dir="ltr">F</b><p>The certificate has ended, names another host or comes from an authority this machine does not trust. Or SSL 3.0 is on, or no current version is.</p></div></li></ol><div class="balloon" aria-hidden="true"><svg viewBox="0 0 200 400"><g class="pressed"><path class="t" d="M101 246c-14 28 18 48 4 78s-16 44 2 74"/><path class="r" d="M52 0h96c30 14 48 50 48 92 0 62-44 122-90 140h-12C48 214 4 154 4 92 4 50 22 14 52 0z"/><path class="d" d="M176 26c-6 76-38 146-100 196 8 5 14 8 19 10h12c46-18 90-78 90-140 0-26-7-49-21-66z"/><ellipse class="s" cx="56" cy="62" rx="15" ry="31" transform="rotate(24 56 62)"/><path class="d" d="M100 226l-13 20h26z"/></g><g class="free"><path class="t" d="M101 252c-14 28 18 48 4 78s-16 40 2 68"/><path class="r" d="M100 2c56 0 96 42 96 96 0 62-44 122-90 140H94C48 220 4 160 4 98 4 44 44 2 100 2z"/><path class="d" d="M176 40c-4 76-38 140-100 188 8 5 14 8 19 10h12c46-18 90-78 90-140 0-22-8-42-21-58z"/><ellipse class="s" cx="54" cy="66" rx="15" ry="31" transform="rotate(28 54 66)"/><path class="d" d="M100 232l-13 20h26z"/></g></svg></div></div>
+  <p class="now" role="status">The grade is now <b dir="ltr">C</b></p>
+</section>
+<section class="split">
+  <div><h2>Refused is not the same as untested</h2>
+  <p>It asks the server for each version of TLS in turn, and writes one of three words beside it.</p></div>
+  <div><dl class="words"><div><dt class="on">on</dt><dd>The server took it.</dd></div><div><dt class="off">off</dt><dd>The server refused it.</dd></div><div><dt class="un">untested</dt><dd>Nothing was learned. Your own machine cannot offer this version, or no answer came in time.</dd></div></dl>
+  <p>That is why SSL 3.0 reads untested nearly everywhere. The OpenSSL of today is built without it, and TLSGuard does not claim a check it could not make.</p></div>
+</section>
+<div class="two">
+<section>
+  <h2>Run it on your server</h2>
+  <pre dir="ltr" tabindex="0"><code>pipx install git+https://github.com/<wbr>SiteQ8/<wbr>TLSGuard.git
+tlsguard scan www.bank.example</code></pre>
+  <p>It needs Python 3.9 or newer and nothing else. It opens nine short connections to each host, or up to eleven, reads one page for the HSTS header, and tries no attack. Even so, use it only on servers you own or have written permission to test.</p>
+  <p>In a pipeline, <kbd>--fail-under B</kbd> stops the job when a host falls below B. A certificate with less than seven days left is a C, so the job fails a week before the site does.</p>
+</section>
+<section>
+  <h2>Thirteen servers to practise on</h2>
+  <pre dir="ltr" tabindex="0"><code>python3 tests/lab.py</code></pre>
+  <p>The repository has a lab. One command starts thirteen servers on your own machine, two that are right and eleven with a fault to find, such as a certificate that has ended or an old version left on. Nothing leaves the machine.</p>
+</section>
+</div>
+<div class="two">
+<section>
+  <h2>What it does not see</h2>
+  <ul class="blind"><li>It sees what one address answers. Behind a load balancer the next server may be set another way.</li><li>It names the cipher that was agreed on, not all that the server would take.</li><li>It does not ask whether a certificate was revoked.</li><li>It trusts the authorities of the machine it runs on, so an authority of your own has to be installed there.</li></ul>
+</section>
+<section>
+  <h2>In the book</h2>
+  <p>Chapter 7 of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, asks four things of TLS: current versions only, modern ciphers, certificates from trusted authorities with the right names, and HSTS. TLSGuard asks a running server the same four, and the lab shows what each looks like when it is wrong.</p>
+</section>
+</div>
+</main>
+<footer><p>TLSGuard is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. Its grade is about TLS and says nothing of the rest of the site.</p><p><a href="https://github.com/SiteQ8/TLSGuard">Code on GitHub</a> <a href="https://github.3li.info/">My other tools</a></p></footer>
+</body>
+</html>

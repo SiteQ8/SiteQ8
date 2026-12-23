@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ics-iot-ot-framework | من كلمة لا إلى توقيع التشغيل</title>
+<meta name="description" content="عشرون ضابطا وقائمة فحص ودليل تنقلها إلى معيار مصنعك، أما التي تقيس المصنع وتكتب قواعد جدار الحماية فهي ics-iot-ot-hardening.">
+<meta name="author" content="علي العنزي">
+<link rel="canonical" href="https://github.3li.info/ics-iot-ot-framework/ar/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/ics-iot-ot-framework/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/ics-iot-ot-framework/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ics-iot-ot-framework | من كلمة لا إلى توقيع التشغيل">
+<meta property="og:description" content="عشرون ضابطا وقائمة فحص ودليل تنقلها إلى معيار مصنعك، أما التي تقيس المصنع وتكتب قواعد جدار الحماية فهي ics-iot-ot-hardening.">
+<meta property="og:url" content="https://github.3li.info/ics-iot-ot-framework/ar/">
+<meta property="og:image" content="https://github.3li.info/ics-iot-ot-framework/share-ar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b7bdc0">
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../page.css">
+<script src="../film.js" defer></script>
+<script src="../tag.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#tag">انتقل إلى البطاقة</a>
+<header>
+  <nav><a class="go" href="https://github.com/SiteQ8/ics-iot-ot-framework">اقرأها على GitHub</a><a href="../" lang="en" hreflang="en">English</a></nav>
+  <h1 dir="ltr">ics-iot-ot-framework</h1>
+  <p class="ask">عشرون ضابطا وقائمة فحص ودليل تنقلها إلى معيار مصنعك، أما التي تقيس المصنع وتكتب قواعد جدار الحماية فهي <a href="https://siteq8.github.io/ics-iot-ot-hardening/gui/about/ar/">ics-iot-ot-hardening</a>.</p>
+</header>
+<main>
+<figure class="film"><video src="../flow.mp4" poster="../flow.jpg" data-phone="../flow-phone" width="1446" height="802" loop muted playsinline preload="metadata" aria-label="إحدى عشرة ثانية من checker.py: يسأل جهازا مختلقا فيجيب المنفذ 23 ويكون الجواب عن Telnet لا، ثم توقف الخدمة ويعاد السؤال فيكون الجواب نعم"></video><figcaption>جهاز مختلق يعمل على الحاسوب نفسه، والجواب عن Telnet لا لأن المنفذ 23 يجيب، ثم توقف الخدمة ويعاد السؤال فيصير نعم.</figcaption><button type="button" hidden></button></figure>
+<div class="tag signed" id="tag">
+  <div class="intro"><h2>بطاقة واحدة من لا إلى التوقيع</h2><p>في المصنع تعلق على الآلة التي تحت الإصلاح بطاقة حمراء وقفل، فلا يشغلها أحد حتى تنزع عنها، وهذه البطاقة معلقة على خادم.</p></div>
+  <div class="top"><svg class="hang" viewBox="0 0 620 316" aria-hidden="true"><path class="bar" d="M96 30h428"/><path class="bar hi" d="M96 24h428"/><path class="foot" d="M84 12h34v44H84zM502 12h34v44h-34z"/>
+<path class="paper" d="M64 236H556L620 292V316H0V292Z"/><circle class="eye" cx="310" cy="272" r="17"/><path class="wire" d="M298 100C262 150 266 236 304 272M322 100C358 150 354 236 316 272"/><g class="shackle"><path d="M272 150V74a38 38 0 0 1 76 0v76"/><path class="in" d="M272 150V74a38 38 0 0 1 76 0v76"/></g><rect class="lock" x="238" y="134" width="144" height="100" rx="14"/><circle class="key" cx="310" cy="176" r="12"/><path class="key" d="M304 180h12l5 28h-22z"/>
+</svg><div class="band"><b>لم ينته بعد</b><span>لا تنزعها قبل أن يوقع التشغيل في آخرها</span></div></div>
+  <div class="sheet">
+<section class="row"><div class="n"><h2>يبدأ بكلمة لا</h2><p>في قائمة الفحص 64 سطرا، والسطر <span class="nw">DEV-06</span> يسأل هل أوقفت الخدمات التي لا يستعملها أحد، وعلى خادم محطة ضخ متخيلة فتح <code>checker.py</code> المنفذ 23 فأجابه شيء، وهذا Telnet، فالجواب لا.</p></div><div class="f"><p class="l">السطر <b>DEV-06</b></p><p class="q">الخدمات التي لا يستعملها أحد موقوفة على كل خادم وشاشة</p><span class="opts"><span>نعم</span> <span>جزئيا</span> <span class="on">لا<svg class="ring" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M96 12C70 -1 24 2 9 24C-3 44 20 65 58 66C94 67 117 52 113 32C109 14 78 4 44 9"/></svg></span> <span>لا ينطبق</span></span><p class="l">ما رأيناه</p><p class="pen">المنفذ 23 يجيب</p></div></section>
+<section class="row"><div class="n"><h2>ولكل لا صاحب وموعد</h2><p>لا تكتب نعم إلا عن شيء رأيته، شاشة أو ملف أو قاعدة، أما لا فتحتاج إلى من يتولاها وإلى يوم تنتهي فيه، وعندها تعلق البطاقة.</p></div><div class="f"><div class="pair"><div><p class="l">يتولاها</p><p class="pen">مهندس SCADA</p></div><div><p class="l">قبل</p><p class="pen">توقف 14 مارس</p></div></div></div></section>
+<section class="row"><div class="n"><h2>والسطر يقودك إلى ضابط</h2><p>السطر <span class="nw">DEV-06</span> يشير إلى الضابط DH-02، وهو واحد من عشرين كتبت بكلام واضح لتنقلها إلى معيارك أنت، ولكل منها رقم يشير إليه المعيار.</p></div><div class="f"><p class="l">الضابط <b>DH-02</b></p><p class="q">شاشات المشغلين وأجهزة Windows الأخرى</p></div></section>
+<section class="row"><div class="n"><h2>طريق الرجوع أولا</h2><p>يبدأ دليل خادم SCADA بكتابة ما هو موجود في <code>C:&#92;Before</code>، من الخدمات والاتصالات والمستخدمين وجدار الحماية، ثم صورة للجهاز ونسخة احتياطية تستعادان في مكان آخر، لأن النسخة التي لم يستعدها أحد أمنية.</p></div><div class="f"><p class="l">طريق الرجوع <b class="c" dir="ltr">C:&#92;Before</b></p><p class="pen">قائمة الخدمات محفوظة، واستعيدت الصورة مرة</p></div></section>
+<section class="row"><div class="n"><h2>ثم تغيير واحد ومناوبة كاملة</h2><p>في يوم التوقف توقف الخدمة، ثم يشغل الخادم من جديد ويعمل عليه مشغل مناوبة كاملة قبل أن يلمس أحد شيئا آخر، وإذا تعطل شيء أعدت آخر ما غيرته وحده.</p></div><div class="f"><p class="l">ما تم</p><p class="pen">أوقف Telnet يوم 14 مارس، ومرت مناوبة بلا شكوى</p></div></section>
+<section class="row"><div class="n"><h2>والسؤال نفسه مرة أخرى</h2><p>يعمل <code>checker.py</code> مرة ثانية فيقول نعم، لكنه يرى من مكانه فقط، والمنفذ الذي يصمت هنا قد يجيب من مكان آخر.</p></div><div class="f"><p class="l">السؤال نفسه <b>DEV-06</b></p><span class="opts"><span class="on">نعم<svg class="ring" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M96 12C70 -1 24 2 9 24C-3 44 20 65 58 66C94 67 117 52 113 32C109 14 78 4 44 9"/></svg></span> <span>جزئيا</span> <span>لا</span> <span>لا ينطبق</span></span><p class="pen">المنفذ 23 صامت</p></div></section>
+<section class="row"><div class="n"><h2>يوقع التشغيل فتنزع البطاقة</h2><p>يجلس مشغل أمام الشاشة ويرى أن القيم حية وأن الإنذار يسمع وأن الخادم الاحتياطي يتسلم العمل، ثم يوقع، وقبل توقيعه لا يعد التغيير منتهيا.</p></div><div class="f"><p class="l">توقيع التشغيل</p><svg class="sign" viewBox="0 0 360 120" aria-hidden="true"><path pathLength="1" d="M12 78C30 30 52 10 60 24C70 42 34 98 46 100C58 102 80 44 92 46C100 48 86 84 96 86C108 88 116 50 128 52C138 54 122 88 136 88C152 88 158 30 176 22C188 18 178 62 170 92C176 66 196 52 204 60C212 70 196 88 210 88C226 88 232 62 246 60C258 58 246 86 262 84C284 80 300 58 348 52"/><path pathLength="1" d="M40 108C130 98 230 98 330 88"/></svg><b class="stamp" aria-hidden="true">انتهى</b><button type="button" class="put" hidden>وقع عن التشغيل</button><p class="said" aria-live="polite" data-said="وقع التشغيل، فانتهى التغيير ونزعت البطاقة."></p></div></section>
+  </div>
+</div>
+<div class="floor">
+  <section class="wide"><h2>ابدأ بجولة</h2><p>امش في المصنع مع من يشغله واكتب كل جهاز تراه، ثم اقرأ معه القائمة سطرا سطرا، ودع الأداتين تجيبان عما تستطيعان الجواب عنه.</p><pre dir="ltr" tabindex="0">git clone https://github.com/SiteQ8/ics-iot-ot-framework
+cd ics-iot-ot-framework/tools
+python3 compliance-checker/checker.py -t 203.0.113.45
+python3 asset-inventory/inventory.py -n 203.0.113.0/28</pre><p>يكتب <code>inventory.py</code> قائمة بالأجهزة التي تجيب، منفذا بعد منفذ وبينهما توقف، ولا يقبل أكثر من 256 عنوانا في المرة.</p><p class="docs"><a href="https://github.com/SiteQ8/ics-iot-ot-framework/blob/main/checklists/ics-baseline.md">قائمة الفحص</a> <a href="https://github.com/SiteQ8/ics-iot-ot-framework/blob/main/guides/scada-hardening.md">دليل خادم SCADA</a></p></section>
+  <section><h2>ما لا يفعله</h2><p>لا يغني عن معيار ولا يمنح شهادة، وليس فيه بعد وثيقة عن التحديثات أو الحوادث أو الموردين، لكن القائمة فيها أسطر عن الثلاثة.</p><p>حتى اتصال واحد قد يوقف وحدة تحكم قديمة، فأخبر غرفة التحكم قبل أن تشغل أيا من الأداتين.</p><p>كانت نسخة سابقة من <code>checker.py</code> تقول PASS وTelnet مفتوح، فإذا كنت استعملتها فأعد السؤال.</p><p>الوثائق كلها بالإنجليزية.</p></section>
+  <section><h2>في الكتاب</h2><p>القائمة في فصل أمن الأنظمة الصناعية من كتابي <a href="https://gulfcyber.3li.info/">«المرجع الخليجي الشامل في الأمن السيبراني»</a>، وتحصين الخادم إلى توقيع المشغل في فصل أمن الأنظمة، وإذا قال من طبق ضابطا إنه لم ينجح في المناوبة الليلية عدلت صيغته هنا وفي الكتاب.</p></section>
+</div>
+</main>
+<footer><p>ics-iot-ot-framework من عمل <a href="https://3li.info">علي العنزي</a>، وهو مهندس وقيادي في أمن المعلومات في الكويت.</p><p>لا تشغل الأداتين إلا على أنظمة تملكها أو معك إذن مكتوب بفحصها.</p><p class="ways"><a href="https://github.com/SiteQ8/ics-iot-ot-framework">الشيفرة والوثائق على GitHub</a><a href="https://github.3li.info/ar/">بقية أدواتي</a></p></footer>
+</body>
+</html>

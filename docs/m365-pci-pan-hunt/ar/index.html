@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>m365-pci-pan-hunt | يجد رقم البطاقة في عنوان رسالة أو اسم ملف</title>
+<meta name="description" content="هل مر رقم بطاقة في عنوان رسالة أو اسم ملف؟ هذه الاستعلامات تكشفه.">
+<meta name="author" content="علي العنزي">
+<link rel="canonical" href="https://github.3li.info/m365-pci-pan-hunt/ar/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/m365-pci-pan-hunt/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/m365-pci-pan-hunt/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="m365-pci-pan-hunt | يجد رقم البطاقة في عنوان رسالة أو اسم ملف">
+<meta property="og:description" content="هل مر رقم بطاقة في عنوان رسالة أو اسم ملف؟ هذه الاستعلامات تكشفه.">
+<meta property="og:url" content="https://github.3li.info/m365-pci-pan-hunt/ar/">
+<meta property="og:image" content="https://github.3li.info/m365-pci-pan-hunt/share-ar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5f7f5">
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../page.css">
+<script src="../film.js" defer></script>
+<script src="../mask.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#places">انتقل إلى المواضع السبعة</a>
+<main>
+<header class="wrap top">
+  <nav><a href="https://github.com/SiteQ8/m365-pci-pan-hunt">الاستعلامات على GitHub</a> <a href="../" lang="en" hreflang="en">English</a></nav>
+  <h1 lang="en" dir="ltr">m365-pci-pan-hunt</h1>
+  <p class="ask">استعلامات تبحث في سجلات Microsoft Defender عن أرقام البطاقات البنكية التي مرت في عنوان رسالة أو اسم ملف أو رابط أو أمر، فإن كانت أرقامك داخل نصوص الملفات فاستعمل <a href="https://github.com/SiteQ8/M365-PCI-Kuwait-Scanner"><bdi>M365-PCI-Kuwait-Scanner</bdi></a>.</p>
+  <figure class="film"><video src="../flow.mp4" poster="../flow.jpg" width="1600" height="992" data-phone="../flow-phone" loop muted playsinline preload="metadata" aria-label="عشر ثوان من m365-pci-pan-hunt: يقرأ الاستعلام عشرة سطور من سبعة سجلات فتصطف عند رقم البطاقة وتبقى سبعة، ثم يختفي وسط الرقم فيها كلها"></video><figcaption>يقرأ الاستعلام عشرة سطور مختلقة من سبعة سجلات ويبقي منها سبعة، وقد شغل نصه لهذا العرض مفسر صغير على جهاز واحد، ومر كل استعلام في الأداة على محلل مايكروسوفت، لكن لم يشغل أي منها على بيئة حقيقية.</figcaption><button type="button" hidden></button></figure>
+</header>
+<section id="places">
+  <div class="wrap say"><h2>رقم واحد كتب سبع مرات</h2><p>طلبت نورة استرداد مبلغ الساعة 09:12 ووضعت في عنوان الرسالة رقم البطاقة التي دفع بها الزبون، فلم تأت الساعة 09:31 حتى كان الرقم في سبعة سجلات، ولم يقصد أحد أن يحفظه فيها، والصباح كله مختلق والرقم من أرقام الاختبار المنشورة.</p></div>
+  <ol class="list" id="list"><li><span class="pre">Refund for card </span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post"> please</span><time>09:12</time><p class="at"><b>عنوان الرسالة</b> <bdi class="tb">EmailEvents, Subject</bdi></p></li><li><span class="pre">receipt_</span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post">.pdf</span><time>09:12</time><p class="at"><b>اسم المرفق</b> <bdi class="tb">EmailAttachmentInfo, FileName</bdi></p></li><li><span class="pre">https://pay.example/refund?card=</span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post">&amp;amount=18.500</span><time>09:15</time><p class="at"><b>رابط في رسالة</b> <bdi class="tb">EmailUrlInfo, Url</bdi></p></li><li><span class="pre">https://files.shop.example/Finance/Refunds/</span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post">.xlsx</span><time>09:19</time><p class="at"><b>اسم ملف في SharePoint أو OneDrive أو Teams</b> <bdi class="tb">CloudAppEvents, RawEventData</bdi></p></li><li><span class="pre">refund.exe --card </span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post"> --amount 18.500</span><time>09:24</time><p class="at"><b>سطر أوامر</b> <bdi class="tb">DeviceProcessEvents, ProcessCommandLine</bdi></p></li><li><span class="pre">C:\Refunds\done\</span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post">.txt</span><time>09:24</time><p class="at"><b>ملف على جهاز</b> <bdi class="tb">DeviceFileEvents, FileName</bdi></p></li><li><span class="pre">https://gateway.example/v1/refunds/</span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post">/confirm</span><time>09:31</time><p class="at"><b>موقع فتحه برنامج</b> <bdi class="tb">DeviceNetworkEvents, RemoteUrl</bdi></p></li>
+  <li class="switch"><span class="pre">let maskOutput =</span><button type="button" id="mask" aria-pressed="true" aria-label="إخفاء وسط الرقم">true</button><span class="post">;<span class="c">  // false shows the number in full</span></span><p class="at">يخفي الاستعلام ست خانات من الوسط، فاضغط على الكلمة لترى ما يحدث لو أظهرها.</p></li>
+  <li class="own"><span class="pre">answer.csv: </span><span class="num">424242<i data-m="******">424242</i>4242</span><span class="post"></span><time></time><p class="at"><b id="own" data-say='[&quot;نتيجتك أنت، ووسط الرقم مخفي فيها&quot;, &quot;نتيجتك أنت، وقد صارت النسخة الثامنة&quot;]'>نتيجتك أنت، ووسط الرقم مخفي فيها</b></p></li></ol>
+</section>
+<section>
+  <div class="wrap say"><h2>كيف يعرف البطاقة من بين الأرقام</h2><div><p>يأخذ كل سلسلة من ثلاث عشرة خانة فأكثر، ويبقي ما كانت بدايته وطوله كإحدى هذه البطاقات، ثم يحسب الخانة الأخيرة من سائر الخانات، غير أن واحدا من كل عشرة أرقام عشوائية يجتاز هذا الحساب، فانظر إلى ما كتب بجانبه قبل أن تحكم.</p><p>وتستطيع أن تجرب الحساب خانة خانة في <a href="https://github.3li.info/m365-pci-kuwait-scanner/ar/#front">صفحة <bdi>M365-PCI-Kuwait-Scanner</bdi></a>.</p></div></div>
+  <ol class="list cards"><li><b class="pre">Visa</b><span class="num">4<i>•••••••••••••••</i></span><span class="post">13 أو 16 خانة</span></li><li><b class="pre">Mastercard</b><span class="num">51<i>••••••••••••••</i></span><span class="post">حتى 55، ومن 2221 إلى 2720</span></li><li><b class="pre">American Express</b><span class="num">34<i>•••••••••••••</i></span><span class="post">أو 37، وهي 15 خانة</span></li><li><b class="pre">Discover</b><span class="num">6011<i>••••••••••••</i></span><span class="post">أو من 644 إلى 649، أو 65</span></li><li><b class="pre">Diners</b><span class="num">300<i>•••••••••••</i></span><span class="post">حتى 305، أو 36 أو 38، وهي 14 خانة</span></li><li><b class="pre">JCB</b><span class="num">3528<i>••••••••••••</i></span><span class="post">حتى 3589</span></li><li><b class="pre">JCB القديمة</b><span class="num">2131<i>•••••••••••</i></span><span class="post">أو 1800، وهي 15 خانة</span></li></ol>
+  <div class="wrap say after"><p>أما الرقم المكتوب في مجموعات مثل <bdi class="nb">4242 4242 4242 4242</bdi> فلا يراه هذا الاستعلام، وإنما يجده الاستعلامان الأول والثالث في <a href="https://github.com/SiteQ8/m365-pci-pan-hunt/blob/main/pan_hunting_example.kql"><bdi>pan_hunting_example.kql</bdi></a> من غير أن يحسبا خانته الأخيرة.</p></div>
+</section>
+<section class="wrap pair">
+  <div><h2>شغله على يوم واحد أولا</h2><ol><li><span>افتح <bdi>Hunting</bdi> ثم <bdi>Advanced hunting</bdi> في بوابة Defender والصق <a href="https://github.com/SiteQ8/m365-pci-pan-hunt/blob/main/pci-pan-hunt-pack.kql"><bdi>pci-pan-hunt-pack.kql</bdi></a>، ويكفيك دور <bdi>Security Reader</bdi>.</span></li><li><span>احذف منه جداول المنتجات التي ليست عندك، لأن الجدول الناقص يوقف الاستعلام كله، فالبريد يحتاج إلى <bdi>Defender for Office 365 Plan 2</bdi> والأجهزة إلى <bdi>Defender for Endpoint Plan 2</bdi> والملفات المشتركة إلى <bdi>Defender for Cloud Apps</bdi>.</span></li><li><span>يقرأ يوما واحدا، فإذا نجح فزد <kbd>lookback</kbd>، لكن ثلاثين يوما من سبعة جداول تستغرق وقتا.</span></li></ol></div>
+  <div><h2>إذا ظهر لك رقم</h2><ol><li><span>أبق وسطه مخفيا، حتى في ملاحظاتك.</span></li><li><span>ابحث عما كتبه هناك، نموذجا كان أو برنامجا أو عادة، وأوقفه قبل كل شيء.</span></li><li><span>احذف الرقم من مصدره، أما السجل فلا يعدل، فاكتب من يستطيع قراءته وإلى متى يحفظ.</span></li><li><span>وثق ما حدث، لأن معيار PCI DSS 4.0.1 يطلب إجراء لهذه اللحظة في البند 12.10.7، والموضع الذي وجدته فيه يدخل في مراجعة النطاق القادمة وهي في البند 12.5.2.</span></li></ol></div>
+  <div><h2>ما الذي لا يراه</h2><p>نص الرسالة ونص المستند ليسا في أي من هذه السجلات، ومن رسائل Teams مقتطف يقرؤه الاستعلام الثالث في <bdi>pan_hunting_example.kql</bdi> إذا كان لحسابك دور <bdi>Preview</bdi> أيضا، أما النص نفسه فله سياسة DLP في <bdi>Microsoft Purview</bdi>.</p><p>والجواب الفارغ يخص هذه المواضع وهذه الأيام وحدها.</p></div>
+  <div><h2>في الكتاب</h2><p>المواضع السبعة التي يظهر فيها رقم البطاقة، ومع كل موضع جدوله، في الفصل 11 من كتابي <a href="https://gulfcyber.3li.info/">«المرجع الخليجي الشامل في الأمن السيبراني»</a>، وما يفعله الفريق حين يعثر على رقم في الفصل 4.</p>
+  <footer><p><bdi>m365-pci-pan-hunt</bdi> من عمل <a href="https://3li.info">علي العنزي</a>، وهو مهندس وقيادي في أمن المعلومات في الكويت.</p><p>هذه الاستعلامات عمل مستقل لا يمثل مايكروسوفت ولا الجهة التي تصدر معيار PCI DSS، وهي تقرأ ولا تغير شيئا، وما تجده بيانات بطاقات فعاملها كما يطلب المعيار.</p><p><a href="https://github.3li.info/ar/">بقية أدواتي</a></p></footer></div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CISO Dashboard | Risks, incidents and vendors on one table</title>
+<meta name="description" content="Risks, incidents and vendors on one page, with your own figures.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://github.3li.info/ciso-dashboard/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/ciso-dashboard/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/ciso-dashboard/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CISO Dashboard | Risks, incidents and vendors on one table">
+<meta property="og:description" content="Risks, incidents and vendors on one page, with your own figures.">
+<meta property="og:url" content="https://github.3li.info/ciso-dashboard/">
+<meta property="og:image" content="https://github.3li.info/ciso-dashboard/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#tiles">Skip to the ten risks</a>
+<header>
+<nav><a class="go" href="https://github.com/SiteQ8/CISO-Dashboard">Get it from GitHub</a><a class="slip" href="ar/" lang="ar" hreflang="ar">العربية</a></nav>
+<h1 dir="ltr">CISO Dashboard</h1>
+<p class="ask sheet">The risks are in one file, the incidents in another and the vendors in a third. What do you see when they all lie on one table?</p>
+</header>
+<main>
+<figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1600" height="1086" loop muted playsinline preload="metadata" aria-label="Ten seconds of the dashboard: the incidents, an old flaw in the identity provider, the vendor with the highest risk, and the risk register sorted by date"></video><div class="sheet"><figcaption>A flaw in the identity provider is 33 days old, the identity service is the riskiest vendor, and in the register accounts stay active after people leave. Sorted by date, the late risk comes first.</figcaption><button type="button" hidden></button></div></figure>
+<section class="chain" id="tiles"><div class="sheet"><h2>Every risk is a tile</h2><p>The blue dots say how likely it is and the black ones how bad it would be, each from 1 to 5. The score is one times the other, and the register sorts by it. The score hides something, though. Four of these ten risks have a 12: one of them is likely and hurts less, three are less likely and hurt more.</p></div><ol><li class="r08"><span class="tile up" aria-hidden="true"><i class="p3 how"></i><i class="p3"></i></span><p><b>Key systems known to one engineer only</b> IT director <span dir="ltr">3 × 3 = 9</span></p></li><li class="r09"><span class="tile up" aria-hidden="true"><i class="p3 how"></i><i class="p3"></i></span><p><b>Too few people on the night shift of the SOC</b> CISO <span dir="ltr">3 × 3 = 9</span></p></li><li class="r02"><span class="tile" aria-hidden="true"><i class="p3 how"></i><i class="p5"></i></span><p><b>Ransomware stops a core service</b> Head of operations <span dir="ltr">3 × 5 = 15</span></p></li><li class="r07"><span class="tile" aria-hidden="true"><i class="p5"></i><i class="p2 how"></i></span><p><b>Restoring from backup takes longer than the business accepts</b> Head of operations <span dir="ltr">2 × 5 = 10</span></p></li><li class="r10"><span class="tile" aria-hidden="true"><i class="p2 how"></i><i class="p4"></i></span><p><b>Cloud storage left public by mistake</b> Cloud lead <span dir="ltr">2 × 4 = 8</span></p></li><li class="r01"><span class="tile up" aria-hidden="true"><i class="p4 how"></i><i class="p4"></i></span><p><b>Old systems that no longer get patches</b> IT director <span dir="ltr">4 × 4 = 16</span></p></li><li class="r03"><span class="tile" aria-hidden="true"><i class="p4 how"></i><i class="p3"></i></span><p><b>Accounts stay active after people leave</b> HR director <span dir="ltr">4 × 3 = 12</span></p></li><li class="r04"><span class="tile" aria-hidden="true"><i class="p3 how"></i><i class="p4"></i></span><p><b>One supplier hosts three critical services</b> Head of procurement <span dir="ltr">3 × 4 = 12</span></p></li><li class="r05"><span class="tile up" aria-hidden="true"><i class="p4"></i><i class="p3 how"></i></span><p><b>Payment fraud through a compromised mailbox</b> Finance director <span dir="ltr">3 × 4 = 12</span></p></li><li class="r06"><span class="tile up" aria-hidden="true"><i class="p3 how"></i><i class="p4"></i></span><p><b>Customer data sent to the wrong recipient</b> Head of customer service <span dir="ltr">3 × 4 = 12</span></p></li></ol></section>
+<section class="one"><span class="tile big" aria-hidden="true"><i class="p4 how"></i><i class="p3"></i></span><div class="sheet"><h2>Three lists talk about one thing</h2><dl><div><dt>Risk register</dt><dd>Accounts stay active after people leave. It scores 12, and the HR director owns it.</dd></div><div><dt>Vendors</dt><dd>The identity service has the highest risk of all seven, 71 of 100, and was last assessed in January.</dd></div><div><dt>Vulnerabilities</dt><dd>The identity provider has a flaw scored 8.8 that has been open for 33 days.</dd></div></dl><p>In three files, each of these can wait another month. On one page they are a single question for the next meeting: who looks after our identities? The dashboard does not draw that line. It lays the lists side by side, and you draw it.</p></div></section>
+<section class="yours"><div class="sheet"><h2>The blank tile is yours</h2><p>Every list is a JSON file in <kbd>website/data</kbd>, and a risk is one record in it. Write the score yourself, because the page sorts by it and does not multiply.</p><pre dir="ltr" tabindex="0">{
+  &quot;risk_id&quot;: &quot;R-003&quot;,
+  &quot;title&quot;: &quot;Accounts stay active after people leave&quot;,
+  &quot;owner&quot;: &quot;HR director&quot;,
+  &quot;likelihood&quot;: 4,
+  &quot;impact&quot;: 3,
+  &quot;score&quot;: 12,
+  &quot;status&quot;: &quot;In treatment&quot;,
+  &quot;target_date&quot;: &quot;2027-01-31&quot;
+}</pre><p>Any web server shows the page. Once the figures are yours, set <kbd>sample</kbd> to <kbd>false</kbd> in <kbd>kpis.json</kbd> and the note about sample figures goes.</p><pre dir="ltr" tabindex="0">cd website
+python3 -m http.server 8080</pre><p><kbd>docker compose up --build</kbd> starts an API beside it. Each function in <kbd>backend/sample_metrics.py</kbd> returns one list, and a query to your own system takes its place.</p></div><span class="tile big up" aria-hidden="true"><i class="p0 how"></i><i class="p0"></i></span></section>
+<section class="last"><div class="sheet"><h2>It has no lock</h2><p>There is no sign-in. Put your own in front of it before anyone else can reach it with real figures. It has no connectors and keeps no history, so it shows what your files or functions return at this moment.</p></div><div class="sheet"><h2>In my textbook</h2><p>Chapter 5 of <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a> prints three entries from a Gulf risk register, and each names the local condition that makes the risk real. They are good first tiles for a register of your own.</p></div></section>
+</main>
+<footer class="sheet"><div><p>CISO Dashboard is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait.</p><p>The figures are samples of an organization that does not exist.</p></div><p class="ways"><a href="https://github.com/SiteQ8/CISO-Dashboard">Code on GitHub</a><a href="https://github.3li.info/">My other tools</a></p></footer>
+</body>
+</html>

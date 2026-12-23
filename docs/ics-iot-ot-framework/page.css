@@ -1,0 +1,127 @@
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/anton-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Mada";font-style:normal;font-weight:200 900;font-display:swap;src:url("fonts/mada-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Barlow Semi Condensed";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/barlow-semi-condensed-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Barlow Semi Condensed";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/barlow-semi-condensed-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Reenie Beanie";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/reenie-beanie-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Aref Ruqaa";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/aref-ruqaa-arabic-700-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Source Code Pro";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/source-code-pro-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* The door of a cabinet in galvanised steel, grey flakes of zinc, and on it one lockout tag: white card, red and white stripes, black print, and a blue pen for what people write on it. */
+:root{--steel:#b7bdc0;--ink:#14171a;--card:#fbfaf6;--red:#c4141e;--pen:#1a3da8;--dark:#2a2f33;
+  --w:620px;--gut:clamp(18px,5vw,84px);--side:max(var(--gut),calc((100% - 1290px)/2));--title:Anton,Mada,sans-serif;--stripes:repeating-linear-gradient(-45deg,var(--red) 0 15px,var(--card) 15px 30px)}
+*{box-sizing:border-box}
+html{background:var(--steel) url(steel.webp) 0 0/512px;color:var(--ink);font:400 clamp(18.5px,.32vw + 17px,21.500px)/1.5 "Barlow Semi Condensed",Mada,system-ui,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[lang=ar]{font-size:clamp(19px,.32vw + 17.600px,22px);line-height:1.75;font-weight:500}
+body{margin:0}
+h1,h2,p,figure,pre{margin:0;padding:0}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:3px}
+b{font-weight:600}
+.nw{white-space:nowrap}
+code{font:400 .84em/1.4 "Source Code Pro",ui-monospace,monospace}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:10px;top:10px;z-index:9;background:var(--ink);color:#fff;padding:10px 16px}
+.go{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:.58em 1.25em;line-height:1.35;transition:transform .14s}
+.go:active,.put:active{transform:scale(.98)}
+main{overflow-x:clip}
+
+header{padding:clamp(16px,2vw,26px) var(--side) 0}
+nav{display:flex;align-items:center;gap:24px}
+h1{margin:clamp(20px,2.4vw,36px) 0 0 -.02em;font:400 clamp(38px,10.95vw,158px)/1.04 var(--title);letter-spacing:-.012em;white-space:nowrap}
+[dir=rtl] h1{text-align:right;margin-inline:0 -.01em}
+.ask{margin-top:clamp(12px,1.4vw,20px);max-width:33em;font-size:clamp(21px,2.05vw,29.500px);line-height:1.36;text-wrap:pretty}
+.ask a{white-space:nowrap}
+[lang=ar] .ask{line-height:1.6}
+.film{padding:clamp(20px,2.4vw,34px) var(--side) 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:start}
+.film video{grid-column:1/-1;display:block;width:100%;height:auto;background:#17191b}
+.film figcaption{max-width:46em;text-wrap:pretty}
+.film button{width:46px;height:46px;border:0;background:var(--ink);cursor:pointer;display:grid;place-items:center}
+.film button::before{content:"";border-block:8px solid transparent;border-left:13px solid #fff;margin-left:3px}
+.film button.on::before{width:12px;height:14px;border:0;border-inline:4px solid #fff;margin:0}
+
+h2{font:400 clamp(28px,3.150vw,46px)/1.14 var(--title);letter-spacing:-.004em;text-wrap:balance}
+[lang=ar] h2{font-weight:900;font-size:clamp(29px,3.200vw,47px);line-height:1.3}
+h2~p{margin-top:.6em;max-width:34em;text-wrap:pretty}
+
+/* the tag */
+.tag{position:relative;margin:clamp(70px,8vw,124px) var(--side) 0}
+.sheet{position:relative}
+.sheet::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:var(--w);border-radius:0 0 26px 26px;background:linear-gradient(var(--card) 0 0) center/calc(100% - 40px) 100% no-repeat,var(--stripes)}
+.intro{position:absolute;inset-inline:calc(var(--w) + clamp(34px,5.500vw,92px)) 0;top:clamp(20px,3vw,48px)}
+.top{position:relative;width:var(--w)}
+.hang{display:block;width:100%;height:auto;overflow:visible}
+.bar{fill:none;stroke:#59626a;stroke-width:26;stroke-linecap:round}
+.bar.hi{stroke:#8b959c;stroke-width:5}
+.foot{fill:#454d53}
+.shackle path{fill:none;stroke:var(--dark);stroke-width:24}
+.shackle .in{stroke:#dfe4e7;stroke-width:15}
+.shackle{transition:transform .35s ease-out 1.350s}
+.signed .shackle{transform:translateY(-26px)}
+.lock{fill:var(--red)}
+.key,.eye{fill:var(--ink)}
+.paper{fill:var(--card)}
+.wire{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}
+.band{position:relative;margin-top:-1px;background:var(--red);color:#fff;padding:8px 38px 20px;text-align:center}
+.band b{position:relative;display:inline-block;white-space:nowrap;font:400 clamp(58px,17vw,112px)/1.1 var(--title)}
+[lang=ar] .band b{font-weight:900;font-size:clamp(50px,15vw,96px);line-height:1.3}
+.band b::after{content:"";position:absolute;inset:52% -3% auto;height:9px;border-radius:9px;background:var(--pen);transform:rotate(-2.200deg) scaleX(0);transform-origin:0 50%;transition:transform .35s ease-out 1.350s}
+[dir=rtl] .band b::after{transform-origin:100% 50%}
+.signed .band b::after{transform:rotate(-2.200deg) scaleX(1)}
+.wait *,.wait *::after{transition:none!important}
+.band span{display:block;line-height:1.35;text-wrap:balance}
+.row{display:grid;grid-template-columns:var(--w) minmax(0,1fr);column-gap:clamp(34px,5.500vw,92px)}
+.row .n{position:relative;grid-column:2;grid-row:1;padding-block:34px 44px}
+.row .f{position:relative;grid-column:1;grid-row:1;margin-inline:20px;padding:24px 30px 30px;border-bottom:2.5px solid var(--ink)}
+.row:nth-last-of-type(1) .f{border-bottom:0;padding-bottom:58px}
+.f .l{font-size:.95em}
+.f .l b{font:400 1.7em/1.2 var(--title);margin-inline-start:.2em}
+.f .l .c{font:400 1.05em/1.2 "Source Code Pro",monospace}
+.f .q{margin-top:2px;font-weight:600;font-size:1.12em;line-height:1.36;text-wrap:balance}
+.pen{position:relative;margin-top:2px;color:var(--pen);font:400 clamp(38px,8vw,47px)/.92 "Reenie Beanie","Aref Ruqaa",cursive;-webkit-text-stroke:.5px;transform:rotate(-1.300deg);transform-origin:0 100%}
+[lang=ar] .pen{font-family:"Aref Ruqaa","Reenie Beanie",cursive;font-weight:700;font-size:clamp(27px,6vw,34px);line-height:1.5;-webkit-text-stroke:0;transform:rotate(1deg);transform-origin:100% 100%}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+.opts{display:flex;flex-wrap:wrap;gap:8px 30px;margin:16px 0 18px}
+.opts>span{position:relative}
+.opts .on{font-weight:600}
+.ring{position:absolute;left:-17px;top:-9px;width:calc(100% + 34px);height:calc(100% + 18px);overflow:visible}
+.ring path,.sign path{fill:none;stroke:var(--pen);stroke-width:3.600;stroke-linecap:round;stroke-linejoin:round}
+.ring path{vector-effect:non-scaling-stroke}
+.f>.opts+.pen{margin-top:6px}
+.sign{display:block;width:min(100%,400px);height:auto;margin-top:6px}
+.sign path{stroke-dasharray:1 1.2;stroke-dashoffset:1.07;transition:stroke-dashoffset 1s linear}
+.sign path+path{transition:stroke-dashoffset .2s linear 1.050s}
+.signed .sign path{stroke-dashoffset:0}
+.stamp{position:absolute;inset-inline-end:26px;top:34px;padding:.02em .34em .06em;border:5px solid var(--red);color:var(--red);font:400 clamp(30px,7vw,46px)/1.25 var(--title);opacity:0;transform:rotate(-9deg) scale(1.7);transition:opacity .1s linear 1.350s,transform .16s ease-in 1.350s}
+[lang=ar] .stamp{font-weight:900}
+.signed .stamp{opacity:1;transform:rotate(-9deg)}
+.put{position:absolute;inset-inline-start:30px;top:88px;min-height:52px;padding:8px 24px;border:0;background:var(--ink);color:#fff;font-family:inherit;font-size:1em;font-weight:600;line-height:1.3;cursor:pointer;transition:transform .14s}
+.said{min-height:1.5em;margin-top:8px;font-weight:600;outline:0}
+
+.floor{padding:clamp(80px,9vw,144px) var(--side) clamp(76px,9vw,136px);display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,4.800vw,78px)}
+.floor p+p{margin-top:.75em}
+pre{margin-top:1em;padding:18px 20px;background:#17191b;color:#fff;font:400 14.500px/1.75 "Source Code Pro",ui-monospace,monospace;overflow-x:auto;text-align:left}
+.docs{display:flex;flex-wrap:wrap;gap:6px 26px;font-weight:600}
+footer{background:var(--ink);color:#fff;padding:clamp(28px,3vw,44px) var(--side)}
+footer :focus-visible{outline-color:#fff}
+footer p{max-width:52em;text-wrap:pretty}
+footer .ways{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:12px;font-weight:600}
+
+@media (max-width:1180px){:root{--w:min(520px,54vw)}.floor{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{grid-column:1/-1}.band b{font-size:clamp(50px,8.600vw,92px)}[lang=ar] .band b{font-size:clamp(46px,7.600vw,82px)}}
+@media (max-width:860px){
+  /* one column: the words stand on the tag itself, over the field they explain */
+  :root{--w:100%}
+  .tag{max-width:620px;margin-inline:max(var(--gut),calc((100% - 620px)/2))}
+  .intro{position:static;margin-bottom:34px}
+  .row{display:block;margin-inline:14px}
+  .sheet::before{background:linear-gradient(var(--card) 0 0) center/calc(100% - 28px) 100% no-repeat,var(--stripes)}
+  .row .n{padding:26px clamp(16px,4vw,28px) 0}
+  .row .f{margin:0;padding:14px clamp(16px,4vw,28px) 28px}
+  .band{padding-inline:20px}.band b{font-size:clamp(50px,14.6vw,104px)}[lang=ar] .band b{font-size:clamp(46px,14vw,92px)}
+  .pair{grid-template-columns:minmax(0,1fr);gap:14px}
+  .floor{grid-template-columns:minmax(0,1fr)}
+  .put{inset-inline-start:clamp(16px,4vw,28px);top:78px}
+  .stamp{top:22px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}

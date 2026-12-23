@@ -1,0 +1,164 @@
+@font-face{font-family:"Scheherazade New";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/scheherazade-new-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Scheherazade New";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/scheherazade-new-arabic-700-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Gentium Book Plus";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/gentium-book-plus-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Gentium Book Plus";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/gentium-book-plus-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Gentium Book Plus";font-style:italic;font-weight:400;font-display:swap;src:url("fonts/gentium-book-plus-latin-400-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* A bilingual dictionary, open: white paper, black ink, thumb notches cut into both edges and one green ribbon. */
+:root{--ink:#131313;--soft:#565656;--hair:#b9b9b9;--green:#007a4d;--gut:clamp(16px,3.8vw,58px);--w:1340px;
+  --ar:"Scheherazade New","Gentium Book Plus",serif;--en:"Gentium Book Plus","Scheherazade New",Georgia,serif}
+*{box-sizing:border-box}
+html{background:#fff;color:var(--ink);font:400 clamp(18px,.25vw + 16.6px,20.5px)/1.5 var(--en);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[lang=ar]{font-family:var(--ar)}
+html[lang=ar]{font-size:clamp(21px,.4vw + 19px,25px);line-height:1.62}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,figure,dl,ol{margin:0;padding:0}
+i,dfn,em{font-style:normal}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:10px;top:10px;z-index:9;background:#fff;padding:10px 16px}
+header,main,footer{max-width:calc(var(--w) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;padding-block:14px 8px;border-bottom:1px solid var(--ink)}
+.top a{padding-block:4px}
+bdi[lang=en],i[lang=en]{font-family:var(--en);font-size:.8em}
+
+/* the title is the first entry of the book: a headword, and its meaning set in under it */
+h1{font-weight:700;font-size:clamp(50px,9.6vw,142px);line-height:1;letter-spacing:-.015em;margin-top:clamp(18px,3vw,44px)}
+html[lang=ar] h1{font-size:clamp(56px,10.6vw,158px);line-height:1.32;letter-spacing:0;margin-top:0}
+.ask{font-size:clamp(21px,2.25vw,32px);line-height:1.36;max-width:33em;padding-inline-start:clamp(18px,4.2vw,62px);margin-block:clamp(10px,1.4vw,20px) clamp(22px,3vw,42px);text-wrap:pretty}
+html[lang=ar] .ask{font-size:clamp(25px,2.7vw,38px);line-height:1.55;margin-top:0}
+.film{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:start}
+.film video{grid-column:1/-1;display:block;width:100%;height:auto;background:#fff;border:1px solid var(--ink)}
+.film figcaption{max-width:46em;text-wrap:pretty}
+.film button{width:48px;height:48px;border:0;background:var(--ink);cursor:pointer;display:grid;place-items:center}
+.film button[hidden]{display:none}
+.film button::before{content:"";border-block:8px solid transparent;border-left:13px solid #fff;margin-left:3px}
+.film button.on::before{width:12px;height:14px;border:0;border-inline:4px solid #fff;margin:0}
+
+h2{font-weight:700;font-size:clamp(32px,4.1vw,58px);line-height:1.08;text-wrap:balance}
+html[lang=ar] h2{font-size:clamp(38px,4.9vw,70px);line-height:1.4}
+.dict{padding-top:clamp(60px,8vw,120px)}
+.say{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px clamp(28px,5vw,80px);align-items:start;padding-bottom:clamp(26px,3.4vw,48px)}
+.say p{text-wrap:pretty}
+.say p + p{margin-top:.7em}
+
+/* the running head: the first and the last word of each half, and between them the place to type */
+.bar{position:sticky;top:0;z-index:3;background:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,520px) minmax(0,1fr);gap:12px 24px;align-items:end;padding-block:14px 9px;border-bottom:4px solid var(--ink);direction:ltr}
+.guide{display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:17px;line-height:1.3;white-space:nowrap}
+.guide[lang=ar]{font-size:22px;line-height:1.2}
+.bar form{position:relative;display:block}
+.bar input{width:100%;height:52px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);padding:0 14px;font:400 22px/1.3 var(--en)}
+.bar input::-webkit-search-cancel-button{filter:grayscale(1) brightness(0);cursor:pointer}
+.bar input::placeholder{color:#6a6a6a;opacity:1}
+html[lang=ar] .bar input{font-size:23px}
+html[lang=ar] .bar input:placeholder-shown{direction:rtl;font-family:var(--ar);font-size:25px}
+.bar input:focus-visible{outline-offset:0}
+.bar form p{position:absolute;top:2px;height:48px;right:100px;display:flex;align-items:center;font-size:17px;color:var(--soft);background:#fff;padding-inline:8px}
+.bar form p:empty{display:none}
+.bar form p:has(+ [hidden]){right:44px}
+.bar button{position:absolute;top:0;right:0;height:52px;min-width:92px;border:0;background:var(--ink);color:#fff;font:700 18px/1 var(--en);cursor:pointer;padding:0 14px}
+html[lang=ar] .bar button{font-family:var(--ar);font-size:22px;padding-bottom:6px}
+[dir=rtl] .bar form p{direction:rtl}
+.bar form.rtl p{right:auto;left:100px}
+.bar form.rtl p:has(+ [hidden]){right:auto;left:44px}
+.bar form.rtl button{right:auto;left:0}
+.bar form.rtl input::-webkit-search-cancel-button{margin-inline-end:0}
+
+.spread{display:grid;grid-template-columns:32px minmax(0,318px) minmax(0,1fr) 32px;border-bottom:4px solid var(--ink)}
+.spread.wide-en{grid-template-columns:32px minmax(0,1fr) minmax(0,318px) 32px}
+.half{position:relative;padding:24px 26px 28px}
+.half.thin{padding:0}
+/* the other half stays beside the words and rolls to its own */
+.roll{position:sticky;top:79px;height:calc(100vh - 79px);overflow-y:auto;scrollbar-width:none;padding:22px 18px 40vh}
+.roll::-webkit-scrollbar{display:none}
+.roll:focus-visible{outline-offset:-3px}
+.half.full{columns:3;column-gap:34px;column-rule:1px solid var(--hair)}
+.english{border-inline-start:1px solid var(--ink)}
+.arabic{border-left:1px solid var(--ink);border-right:1px solid var(--ink)}
+.half::after{content:"";position:absolute;inset-block:0;width:14px;pointer-events:none}
+.english::after{right:0;background:linear-gradient(90deg,#fff0,#0000001f)}
+.arabic::after{left:0;background:linear-gradient(270deg,#fff0,#0000001f)}
+.cap{scroll-margin-top:110px;break-after:avoid;font-weight:700;font-size:40px;line-height:1.05;margin:2px 0 6px}
+.arabic .cap{font-size:46px;line-height:1.5;margin:-14px 0 0}
+.e + .cap{margin-top:14px}
+.e{break-inside:avoid;cursor:pointer;padding-inline-start:16px;text-indent:-16px;margin-bottom:7px}
+.e p{text-indent:-16px}
+.arabic .e{font-size:21.5px;line-height:1.42}
+.arabic dfn{font-weight:700;font-size:1.1em}
+.arabic .e i{font-size:16.5px}
+.english .e{font-size:17.5px;line-height:1.42}
+.english dfn{font-weight:700}
+.english .e i{font-family:var(--ar);font-size:23px;line-height:1.2}
+.english .e > p + p{text-indent:0;font-size:20.5px;line-height:1.42;padding-inline-start:0}
+.full .e:hover dfn,.thin .e:hover dfn{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.e.on dfn{color:var(--green);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.2em}
+.ribbon{position:absolute;top:-4px;left:0;width:14px;height:0;background:var(--green);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 9px),0 100%);transition:height .55s cubic-bezier(.3,.8,.3,1),transform .4s;z-index:1;text-indent:0;pointer-events:none}
+.thumbs{display:flex;flex-direction:column;gap:7px;position:sticky;top:96px;align-self:start;padding-block:20px}
+.thumbs a{display:grid;place-items:center;height:36px;background:var(--ink);color:#fff;text-decoration:none;font:700 16px/1 var(--en)}
+.t-en a{border-radius:0 18px 18px 0;padding-right:5px}
+.t-ar a{border-radius:18px 0 0 18px;font:700 22px/1 var(--ar);padding:0 0 7px 5px}
+.thumbs a:hover{background:var(--green)}
+
+.thin .cap{position:absolute;left:12px;font-size:26px;line-height:1.1;margin:0}
+.arabic.thin .cap{left:auto;right:9px;font-size:27px;line-height:1.3;margin-top:-1px}
+.half .roll{padding-inline-start:62px}
+.thin .e,.thin .e + .cap{margin-top:0}
+.thin .e{margin-bottom:0;padding-block:3px}
+
+/* the long entries, and the back matter */
+.texts,.names{padding-top:clamp(64px,8vw,120px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,5.4vw,84px);align-items:start}
+.texts .two{margin-top:clamp(18px,2.4vw,34px)}
+.long h3{font-weight:700;font-size:clamp(27px,2.8vw,40px);line-height:1.15}
+html[lang=ar] .long h3{font-size:clamp(33px,3.6vw,52px);line-height:1.4}
+.own{font-size:1.08em;padding-bottom:.5em;border-bottom:1px solid var(--ink);margin-bottom:.7em}
+.own i{display:block;color:var(--soft)}
+html[lang=ar] .own i{font-size:.82em;text-align:right}
+html[lang=en] .own i{font-size:1.3em;line-height:1.3;text-align:left}
+.long > p + p{margin-top:.55em}
+.long p{text-wrap:pretty}
+.group{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px clamp(28px,4vw,64px);align-items:center;border-top:1px solid var(--ink);margin-top:clamp(40px,5vw,72px);padding-top:clamp(28px,3.4vw,48px)}
+.group h3 + p{margin-top:.4em}.group p + p{margin-top:.6em}
+.rings{display:block;width:100%;height:auto;direction:ltr}
+.rings use{fill:none;stroke:var(--ink)}
+.rings .thin use{stroke-width:.42}.rings .thick use{stroke-width:2.6}
+.mark path{fill:none;stroke:var(--ink);stroke-width:1.2}
+.mark circle{fill:#fff;stroke:var(--ink);stroke-width:2}
+.mark text{font:700 34px/1 "Gentium Book Plus",serif;fill:var(--ink)}
+figcaption{color:var(--soft)}
+.group figcaption{font-size:.92em;max-width:34em;margin-top:10px}
+.names ol{columns:3;column-gap:38px;column-rule:1px solid var(--hair);margin-top:clamp(18px,2.4vw,32px);padding-inline-start:1.6em}
+.names li{break-inside:avoid;padding-bottom:8px;line-height:1.35}
+.names li::marker{font-weight:700;font-family:"Gentium Book Plus",serif;font-size:.86em}
+.names i{display:block;color:var(--soft)}
+html[lang=en] .names i{font-size:1.22em;line-height:1.2;direction:rtl;text-align:left}
+html[lang=ar] .names i{text-align:right}
+.rest{padding-top:clamp(64px,8vw,120px)}
+.rest h2{font-size:clamp(28px,3vw,42px)}
+html[lang=ar] .rest h2{font-size:clamp(33px,3.7vw,52px)}
+.rest p{margin-top:.6em;text-wrap:pretty}
+footer{margin-top:clamp(60px,8vw,110px);padding-bottom:50px}
+footer p{max-width:56em}
+footer p:first-child{border-top:1px solid var(--ink);padding-top:22px;max-width:none}
+footer p + p{margin-top:.5em}
+
+@media (max-width:1320px){.half.full,.names ol{columns:2}}
+@media (max-width:1100px){.guide{display:none}.bar{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){
+  .say,.two,.group{grid-template-columns:minmax(0,1fr)}
+  .spread,.spread.wide-en{grid-template-columns:minmax(0,1fr)}
+  .half.full,.names ol{columns:1}
+  .half{border:0!important;padding:14px 0 26px}
+  .half::after,.half.thin,.wide-ar .t-en,.wide-en .t-ar{display:none}
+  .thumbs{position:static;flex-flow:row wrap;gap:5px;padding-block:14px 4px}
+  .wide-ar .thumbs{direction:rtl;grid-row:1}
+  .thumbs a{width:44px;height:44px;border-radius:0 0 22px 22px!important;padding:0 0 9px!important}
+  .full .e{margin-bottom:0;padding-block:5px;border-bottom:1px solid #dedede}
+  .full .e.on{padding-block:9px 12px}
+  .arabic.full .e:not(.on) span,.english.full .e:not(.on) p + p{display:none}
+  .full .e i{margin-inline-start:.3em}
+  .ribbon{display:none}
+  .full .e.on{border-inline-start:12px solid var(--green);padding-inline-start:26px}
+}
+@media (prefers-reduced-motion:reduce){.ribbon{transition:none}}

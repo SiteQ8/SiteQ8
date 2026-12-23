@@ -1,0 +1,133 @@
+@font-face{font-family:"Bagel Fat One";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/bagel-fat-one-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/rubik-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/rubik-arabic-500-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:900;font-display:swap;src:url("fonts/rubik-arabic-900-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/rubik-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/rubik-latin-500-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Ubuntu Mono";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/ubuntu-mono-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* The back of a phone: black glass, a camera in the corner, and stickers. Each sticker is a sign the bot knows, and its colour is the number of points. */
+:root{--glass:#15171a;--edge:#50565e;--desk:#c9ced5;--white:#fff;--soft:#b4bac2;--gut:clamp(20px,5.600vw,92px);--w:1180px;--cut:#fff;
+  --red:#ff3b30;--orange:#ff8a00;--yellow:#ffbf00;--pink:#ff5fa2;--blue:#2f7bff;--green:#12b76a;--grey:#66707c;
+  --fat:"Bagel Fat One",Rubik,sans-serif;--mono:"Ubuntu Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:var(--desk);color:var(--white);font:400 clamp(16.5px,.25vw + 15.4px,19px)/1.6 Rubik,system-ui,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[lang=ar]{line-height:1.8}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,pre{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.26em}
+a:hover{text-decoration-thickness:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:40px;top:30px;z-index:9;background:#fff;color:#000;padding:10px 16px}
+code{font:400 1.05em var(--mono)}
+.back{background:var(--glass);border:4px solid var(--edge);border-radius:clamp(44px,6vw,86px);margin:clamp(6px,1.200vw,18px);overflow:hidden}
+header,main,footer{max-width:calc(var(--w) + 2*var(--gut));margin:auto;padding-inline:var(--gut)}
+
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;padding-top:clamp(20px,2.600vw,38px);gap:0 clamp(24px,4vw,60px)}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;min-height:44px}
+.cam{width:clamp(120px,18vw,252px);height:auto;grid-area:1/2/4/3}
+h1{margin:clamp(-6px,-.4vw,0px) 0 0 -14px;width:min(100%,790px)}
+[dir=rtl] h1{margin:0 -14px 0 0}
+h1 svg{display:block;width:100%;height:auto;transform:rotate(-2.200deg);overflow:visible}
+.cut{fill:#fff;stroke:#fff;stroke-width:106;stroke-linejoin:round}
+.ink{fill:var(--red)}
+.ask{grid-column:1;font-size:clamp(18.5px,1.750vw,25px);line-height:1.45;max-width:33em;text-wrap:pretty;padding-top:clamp(6px,1vw,14px)}
+[lang=ar] .ask{line-height:1.7}
+.film{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,270px);grid-template-rows:auto minmax(0,1fr) auto;gap:18px clamp(22px,3vw,44px);margin-top:clamp(24px,2.800vw,42px)}
+.film video{grid-row:1/4;display:block;width:100%;height:auto;background:#cfd8de;border-radius:20px}
+.film figcaption{color:var(--soft);text-wrap:pretty}
+.deco{align-self:center;display:grid;gap:12px;justify-items:center}
+.deco .st{font-size:clamp(44px,4.200vw,62px)}
+.deco .st:nth-child(2){transform:rotate(7deg)}
+.film button{width:52px;height:52px;border:0;border-radius:50%;background:var(--yellow);display:grid;place-items:center}
+.film button[hidden]{display:none}
+.film button::before{content:"";border-block:9px solid transparent;border-left:14px solid #15171a;margin-left:4px}
+.film button.on::before{width:14px;height:16px;border:0;border-inline:5px solid #15171a;margin:0}
+
+h2{font:400 clamp(34px,4.400vw,64px)/1.08 var(--fat);font-synthesis:none;text-wrap:balance}
+[lang=ar] h2{font-weight:900;font-size:clamp(29px,3.500vw,50px);line-height:1.4}
+h3{font:500 1.25rem/1.4 Rubik,sans-serif}
+.lead{max-width:38em;margin-top:.8em;color:var(--soft);text-wrap:pretty}
+.try{padding-top:clamp(70px,9vw,140px)}
+.try form{position:relative;margin-top:26px;max-width:860px}
+.try label{display:block;margin-bottom:6px;color:var(--soft)}
+textarea{display:block;width:100%;min-height:96px;border:2px solid var(--edge);border-radius:26px;background:#20242a;color:#fff;font:400 clamp(17px,1.600vw,22px)/1.45 var(--mono),Rubik;padding:16px 88px 16px 22px;resize:vertical}
+[dir=rtl] textarea{padding:16px 22px 16px 88px}
+textarea::placeholder{color:var(--soft);opacity:1}
+.send{position:absolute;inset-inline-end:16px;bottom:20px;width:56px;height:56px;border:0;border-radius:50%;background:var(--blue);padding:0;display:grid;place-items:center}
+.send svg{width:26px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.eg{margin-top:12px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 20px;color:var(--soft)}
+.eg button{border:0;background:none;padding:8px 0;color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em}
+.eg button:hover{text-decoration-thickness:3px}
+.answer{margin-top:clamp(34px,4vw,60px);min-height:430px}
+.said{width:fit-content;max-width:100%;background:#fff;color:#15171a;font:400 clamp(19px,2.640vw,38px)/1.3 var(--mono);padding:.7em .8em 1.15em;border-radius:22px;overflow-wrap:anywhere}
+.said mark{background:none;color:inherit;border-bottom:.17em solid var(--c)}
+.said.words{font:400 clamp(19px,2.200vw,30px)/1.5 Rubik,sans-serif;max-width:30em}
+.got{display:flex;flex-wrap:wrap;gap:18px clamp(30px,4.400vw,70px);margin-top:-30px;padding-inline-start:clamp(8px,3vw,44px);min-height:120px}
+.got li,.sheet li{display:grid;justify-items:start;align-content:end;gap:13px;max-width:250px;line-height:1.35;font-size:16px}
+[lang=ar] .got li,[lang=ar] .sheet li{line-height:1.6}
+.got strong,.sheet strong{font-weight:500;color:var(--c)}
+.c35{--c:var(--red)}.c30{--c:var(--orange)}.c25{--c:var(--yellow)}.c20{--c:var(--pink)}.c15{--c:#6aa2ff}.c10{--c:#2fd089}.c0{--c:var(--grey)}
+.c15 .st,.st.c15{--c:var(--blue)}.c10 .st,.st.c10{--c:var(--green)}
+/* a die-cut sticker: the white goes round the letters */
+.st{display:block;width:fit-content;font:400 54px/1.18 var(--fat);font-synthesis:none;color:var(--c);-webkit-text-stroke:.29em var(--cut);paint-order:stroke fill;stroke-linejoin:round;text-shadow:.06em .02em var(--cut),-.05em -.03em var(--cut),0 .08em var(--cut),0 -.05em var(--cut);white-space:nowrap;padding:.1em .16em}
+.st:not([dir]){font-weight:900;-webkit-text-stroke-width:.25em;line-height:1.5}
+.z1{font-size:92px}.z2{font-size:66px}.z3{font-size:50px}.z4{font-size:36px}
+.t0{transform:rotate(-5deg)}.t1{transform:rotate(4deg)}.t2{transform:rotate(-2deg)}.t3{transform:rotate(6deg)}.t4{transform:rotate(-7deg)}.t5{transform:rotate(2deg)}
+.end{display:flex;align-items:center;gap:10px 28px;flex-wrap:wrap;margin-top:22px;font-size:clamp(20px,2vw,28px)}
+.end .st{font-size:clamp(64px,8.600vw,124px);transform:rotate(-3deg);-webkit-text-stroke-width:.34em}
+[lang=en] .end .st{background:linear-gradient(#fff 0 0) .36em .47em/.34em .26em no-repeat}
+[lang=ar] .end .st{-webkit-text-stroke-width:.25em;font-size:clamp(58px,7.400vw,106px)}
+.end strong{font:400 clamp(54px,6.600vw,96px)/1 var(--fat);color:#fff;margin-inline-end:.08em}
+.end.wait .st{visibility:hidden}
+.more{max-width:36em;margin-top:16px}
+.more button{display:block;border:2px solid #fff;border-radius:26px;background:none;padding:9px 20px;margin-top:12px}
+.more button:hover{background:#fff;color:#15171a}
+.line{margin-top:26px;color:var(--soft);max-width:38em}
+@media (prefers-reduced-motion:no-preference){.got li .st{animation:slap .16s ease-in}@keyframes slap{from{scale:1.7;opacity:.4}}}
+
+.all{padding-top:clamp(70px,9vw,140px)}
+.all h3{margin-top:clamp(36px,4vw,60px)}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(212px,45%),1fr));gap:30px 24px;margin-top:20px}
+.sheet li{max-width:none;grid-template-columns:minmax(0,1fr);font-size:15px;color:var(--soft)}
+.sheet li>span{max-width:200px}
+.sheet .z1{font-size:84px}.sheet .z2{font-size:51px}.sheet .z3{font-size:35px}.sheet .z4{font-size:30px}
+.all h3 + .lead{margin-top:.3em}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(50px,6vw,90px) clamp(30px,6vw,96px);padding-top:clamp(70px,9vw,140px)}
+.two h2{font-size:clamp(29px,3.200vw,47px);margin-bottom:.5em}
+[lang=ar] .two h2{font-size:clamp(25px,2.600vw,37px)}
+.two p,.two li{text-wrap:pretty;max-width:34em}
+.not{display:grid;gap:.75em}
+pre{font:400 clamp(14.5px,1.200vw,17.5px)/1.65 var(--mono);background:#20242a;border-radius:18px;padding:16px 20px;margin-top:18px;overflow-x:auto;text-align:left}
+/* what is etched at the foot of a phone */
+footer{text-align:center;color:var(--soft);font-size:15px;padding-block:clamp(80px,10vw,150px) clamp(40px,5vw,70px)}
+footer p{max-width:44em;margin:auto;text-wrap:balance}
+.ways{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;padding-top:12px}
+
+@media (max-width:900px){
+  .film{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto}
+  .film video{grid-area:1/1/2/3}
+  .deco{display:none}
+  .two{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  :root{--gut:18px}
+  nav a+a{display:none}
+  .cam{width:104px;grid-area:1/2/2/3;margin:2px 2px 0 0}
+  header{padding-top:16px;gap:0}
+  nav{align-items:flex-start;padding:10px 6px}
+  h1,.ask{grid-column:1/-1}
+  h1{margin:-6px 0 0}
+  [dir=rtl] h1{margin:-6px 0 0}
+  .film video{border-radius:12px}
+  .got li{max-width:46%}
+  .got{gap:8px 20px;padding-inline-start:4px}
+  .z1{font-size:76px}.z2{font-size:48px}.z3{font-size:36px}.z4{font-size:27px}
+  .sheet{gap:22px 16px}
+  .sheet .z1{font-size:60px}.sheet .z2{font-size:36px}.sheet .z3{font-size:26px}.sheet .z4{font-size:23px}
+  .answer{min-height:500px}
+  pre{white-space:pre-wrap;overflow-wrap:anywhere}
+}

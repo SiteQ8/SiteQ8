@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<!-- head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CyberSec Toolkit | Get in where you can stand</title>
+<meta name="description" content="Twenty tools for a beginner, and what to try first in each.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://github.3li.info/cybersec-toolkit/">
+<link rel="alternate" hreflang="ar" href="https://github.3li.info/cybersec-toolkit/ar/">
+<link rel="alternate" hreflang="en" href="https://github.3li.info/cybersec-toolkit/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CyberSec Toolkit | Get in where you can stand">
+<meta property="og:description" content="Twenty tools for a beginner, and what to try first in each.">
+<meta property="og:url" content="https://github.3li.info/cybersec-toolkit/">
+<meta property="og:image" content="https://github.3li.info/cybersec-toolkit/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5bcfee">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<script src="tools.js" defer></script>
+<script src="pool.js" defer></script>
+<!-- /head -->
+</head>
+<body>
+<a class="skip" href="#tools">Skip to the twenty tools</a>
+<header>
+  <nav><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav>
+  <h1><picture><source media="(max-width: 640px)" srcset="name-phone.svg"><img src="name.svg" width="2800" height="311" alt="CyberSec Toolkit"></picture></h1>
+  <div class="deck front">
+    <p class="ask">Which security tool do you start with, and what do you do with it on the first evening? If you already know the job, look in <a href="https://siteq8.github.io/CyberArsenal/">CyberArsenal</a> instead.</p>
+    <figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1760" height="1104" loop muted playsinline preload="metadata" aria-label="Ten seconds of the guide: Nmap lies open, then Wireshark is opened with its three first tries and its three rules"></video><figcaption>The guide itself. Under each name are three things to try, and beside them the rules that come first.</figcaption><button type="button" hidden></button></figure>
+  </div>
+</header>
+<main>
+<section class="deck choose" id="tools">
+  <div><h2>Get in where you can stand</h2><p>Each of the twenty has three steps into the water, which are things to try, and a sign with three rules to read before you go in. Choose one.</p></div>
+  <dl><div><dt>Reconnaissance</dt><dd><button type="button" dir="ltr" data-t="nmap" aria-pressed="true">Nmap</button> <button type="button" dir="ltr" data-t="amass">Amass</button> <button type="button" dir="ltr" data-t="bloodhound-ce">BloodHound CE</button></dd></div><div><dt>Web security</dt><dd><button type="button" dir="ltr" data-t="burp-suite-community">Burp Suite Community</button> <button type="button" dir="ltr" data-t="owasp-zap">ZAP</button> <button type="button" dir="ltr" data-t="ffuf">ffuf</button></dd></div><div><dt>Blue team and incident response</dt><dd><button type="button" dir="ltr" data-t="wireshark">Wireshark</button> <button type="button" dir="ltr" data-t="wazuh">Wazuh</button> <button type="button" dir="ltr" data-t="velociraptor">Velociraptor</button> <button type="button" dir="ltr" data-t="sigma">Sigma</button> <button type="button" dir="ltr" data-t="thehive">TheHive</button></dd></div><div><dt>GRC and threat intelligence</dt><dd><button type="button" dir="ltr" data-t="openvas-greenbone">OpenVAS by Greenbone</button> <button type="button" dir="ltr" data-t="misp">MISP</button> <button type="button" dir="ltr" data-t="mitre-attack">MITRE ATT&amp;CK</button></dd></div><div><dt>Application security</dt><dd><button type="button" dir="ltr" data-t="trivy">Trivy</button> <button type="button" dir="ltr" data-t="semgrep">Semgrep</button></dd></div><div><dt>Research and analysis</dt><dd><button type="button" dir="ltr" data-t="ghidra">Ghidra</button> <button type="button" dir="ltr" data-t="hashcat">Hashcat</button> <button type="button" dir="ltr" data-t="john-the-ripper">John the Ripper</button> <button type="button" dir="ltr" data-t="cyberchef">CyberChef</button></dd></div></dl>
+</section>
+<section class="pool" id="pool" aria-live="polite">
+  <div class="deck who"><h2 dir="ltr" id="name">Nmap</h2><p id="what">Finds the hosts on a network and the services they expose, so you know what you are responsible for.</p></div>
+  <div class="side"><div class="sign"><h3>Before you run it</h3><ul id="rules"><li>Write the list of targets first, and keep it to your own lab.</li><li>Start with version detection on a machine you own.</li><li>Note the command and the scope before you run it.</li></ul></div><p class="to" id="links"><a href="https://nmap.org/book/install.html">Installation and documentation</a> <a href="https://github.com/nmap/nmap">Source code</a></p><p id="note" hidden></p></div>
+  <ol id="tries"><li><p>List the hosts of a lab network</p><b aria-hidden="true">0.4 m</b></li><li><p>See which services run on one host, and their versions</p><b aria-hidden="true">0.8 m</b></li><li><p>Check a firewall change from the outside</p><b aria-hidden="true">1.2 m</b></li></ol>
+</section>
+<div class="line"><svg class="rope" aria-hidden="true"><defs><pattern id="f" width="104" height="34" patternUnits="userSpaceOnUse"><path d="M0 17H104" stroke="#0a2f52" stroke-width="4"/><rect x="5" y="3" width="42" height="28" rx="11" fill="#d3271b"/><rect x="57" y="3" width="42" height="28" rx="11" fill="#fff"/></pattern></defs><rect width="100%" height="34" fill="url(#f)"/></svg></div>
+<div class="far">
+  <section class="own"><h2>Past the rope, the water is not yours</h2><p>Every step above happens on machines that belong to you. A system that belongs to someone else needs written permission first. Testing it without one is a crime in Kuwait and across the Gulf, whatever the intention.</p></section>
+  <section><h2>Take the guide home</h2><p>It is one page in a repository, in English, and it opens without a server or a connection.</p><pre dir="ltr"><code>git clone https://github.com/<wbr>SiteQ8/cybersec-toolkit.git</code></pre><p>Open <code>index.html</code>. The same repository has a workspace where you save a tool, tick what you have tried and write notes. The <a href="https://github.com/SiteQ8/cybersec-toolkit#the-workspace">README says how to run it</a>.</p></section>
+  <section><h2>What it does not do</h2><p>It takes you in as far as your waist. After the third step you go on with the documentation of the tool, which is linked under the sign. A name in it is not a recommendation, and I last checked the links in December 2026.</p></section>
+  <section><h2>In the book</h2><p>The workforce chapter of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, wants students to hear in their first week that scanning without permission is a crime. Here that rule stands beside every tool.</p></section>
+</div>
+</main>
+<footer><p>CyberSec Toolkit is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. It is independent, and the names of the tools belong to their authors.</p><p class="ways"><a href="https://github.com/SiteQ8/cybersec-toolkit">Code on GitHub</a><a href="https://github.3li.info/">My other tools</a></p></footer>
+</body>
+</html>

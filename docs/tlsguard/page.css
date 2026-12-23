@@ -1,0 +1,122 @@
+@font-face{font-family:"DynaPuff";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/dynapuff-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Marhey";font-style:normal;font-weight:300 700;font-display:swap;src:url("fonts/marhey-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:200 1000;font-display:swap;src:url("fonts/nunito-sans-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Readex Pro";font-style:normal;font-weight:160 700;font-display:swap;src:url("fonts/readex-pro-arabic-wght-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Source Code Pro";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/source-code-pro-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Code Pro";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/source-code-pro-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* A tall room with an old striped wallpaper. The ceilings run from wall to wall, and the balloon stops under the lowest. */
+:root{--ink:#222b17;--soft:#424d31;--plaster:#fffdf5;--edge:#c9ccb4;--red:#df3026;--deep:#a81c17;--shine:#ff9a8e;--string:#5c664f;--on:#2b6f2d;--off:#5c664f;
+  --gut:clamp(18px,6.2vw,96px);--puff:"DynaPuff","Marhey",system-ui,sans-serif;--mono:"Source Code Pro",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:#cfd8ab;color:var(--ink);font:400 clamp(17px,.35vw + 15.5px,20px)/1.58 "Nunito Sans","Readex Pro",system-ui,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[lang=ar]{line-height:1.85;font-size:clamp(17px,.35vw + 15.5px,20px);font-weight:350}
+body{margin:0;overflow-x:clip;background:repeating-linear-gradient(90deg,#cfd8ab 0 38px,#bcc894 38px 40px,#cfd8ab 40px 44px,#bcc894 44px 46px,#c6d09f 46px 78px,#bcc894 78px 80px,#cfd8ab 80px 84px) 50% 0}
+h1,h2,p,figure,ol,ul,dl,dd,pre{margin:0;padding:0}
+ol,ul{list-style:none}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:10px;top:10px;z-index:9;background:var(--ink);color:#fff;padding:10px 16px}
+.balloon{pointer-events:none}
+.balloon svg{display:block;width:100%;height:auto;overflow:visible}
+.balloon .r{fill:var(--red)}.balloon .d{fill:var(--deep)}.balloon .s{fill:var(--shine)}.balloon .t{fill:none;stroke:var(--string);stroke-width:2.4}
+
+header{position:relative;padding:18px var(--gut) 0}
+header .balloon{position:absolute;top:0;inset-inline-end:clamp(14px,6vw,110px);width:clamp(96px,23vw,350px)}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;min-height:44px;align-items:center}
+h1{font:700 clamp(54px,11.4vw,184px)/.98 var(--puff);letter-spacing:-.02em;margin-top:clamp(14px,1.8vw,30px)}
+[dir=rtl] h1{text-align:right}
+.ask{font-size:1.22em;line-height:1.42;max-width:32em;margin-top:clamp(14px,1.4vw,22px);text-wrap:pretty}
+[lang=ar] .ask{line-height:1.62}
+.film{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:start;max-width:740px;margin-top:clamp(22px,2.4vw,38px)}
+.film video{grid-column:1/-1;display:block;width:100%;height:auto;border:1px solid var(--edge);border-bottom:9px solid var(--edge);background:#fdfcf5}
+.film figcaption{max-width:36em;text-wrap:pretty}
+.film button{width:46px;height:46px;border:0;border-radius:50%;background:var(--red);cursor:pointer;display:grid;place-items:center}
+.film button[hidden]{display:none}
+.film button::before{content:"";border-block:8px solid transparent;border-left:13px solid #fff;margin-left:4px}
+.film button.on::before{width:12px;height:14px;border:0;border-inline:4px solid #fff;margin:0}
+
+section{padding:clamp(60px,7.4vw,124px) var(--gut) 0}
+h2{font:700 clamp(29px,4vw,62px)/1.1 var(--puff);letter-spacing:-.015em;max-width:17em;text-wrap:balance}
+[lang=ar] h2{line-height:1.34;letter-spacing:0;font-size:clamp(28px,3.7vw,56px)}
+h2 + *{margin-top:clamp(14px,1.5vw,24px)}
+section > p,.say p{max-width:39em;text-wrap:pretty}
+section > p + p,.say p + p{margin-top:.8em}
+
+/* ---- the room. --at is the number of the ceiling the balloon is under, 0 when there is none */
+.shaft{--h0:188px;--h:236px;--s:84px;--at:3;position:relative;margin:clamp(34px,4vw,60px) calc(-1*var(--gut)) 0}
+.shaft li{position:relative;height:var(--h)}
+.shaft li.top{height:var(--h0)}
+.level{display:grid;grid-template-columns:clamp(74px,11vw,168px) minmax(0,27em);gap:0 clamp(12px,2vw,34px);align-items:center;padding-inline:var(--gut);height:calc(var(--h) - var(--s))}
+.top .level{height:var(--h0)}
+.none .level{height:var(--h);padding-top:24px}
+.level b{font:700 clamp(54px,7.6vw,118px)/1 var(--puff);letter-spacing:-.04em;color:#96a468}
+[dir=rtl] .level b{text-align:right}
+.here .level b{color:var(--red)}
+.level p{line-height:1.42;text-wrap:pretty}
+[lang=ar] .level p{line-height:1.6}
+.slab{height:var(--s);display:flex;align-items:center;gap:12px 28px;padding-inline:var(--gut);background:var(--plaster);border-block:1px solid var(--edge);border-bottom-width:10px}
+.slab p{font-weight:700;font-size:1.12em;line-height:1.3}
+.slab button{flex:none;min-height:46px;padding:6px 20px;border:2px solid var(--ink);border-radius:23px;background:var(--ink);color:#fff;font:inherit;font-weight:700;line-height:1.2;cursor:pointer}
+.slab button:hover{background:var(--deep);border-color:var(--deep)}
+.slab .undo{display:none}
+.mended .slab{background:none;border-color:transparent;border-block:2px dashed #7d8a55}
+.mended .slab p{text-decoration:line-through;text-decoration-thickness:2px;font-weight:400}
+.mended .slab .do{display:none}.mended .slab .undo{display:inline}
+.mended .slab button{background:none;color:var(--ink)}
+.mended .slab button:hover{background:var(--plaster)}
+.shaft .balloon{position:absolute;inset-inline-end:clamp(12px,13vw,250px);width:clamp(84px,11.6vw,150px);top:calc(min(1,var(--at))*(var(--h0) + var(--s)) + max(0,var(--at) - 1)*var(--h));z-index:2}
+.shaft .free{display:none}
+.shaft[data-at="0"] .pressed{display:none}.shaft[data-at="0"] .free{display:block}
+.shaft[data-at="0"] .balloon{top:18px}
+@media (prefers-reduced-motion:no-preference){.shaft .balloon{transition:top 1.100s cubic-bezier(.25,.9,.35,1)}}
+.ground{border-top:12px solid var(--plaster);box-sizing:content-box}
+.now{margin-top:22px;font-weight:700;font-size:1.15em}
+.now b{display:inline-block;font:700 1.5em/1 var(--puff);color:var(--deep);margin-inline-start:.15em}
+
+.words{display:grid;gap:4px 28px;max-width:46em;margin-top:18px}
+.words div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:0 18px;align-items:baseline;padding:12px 0;border-top:2px solid #a9b57e}
+.words dt{font:600 1.05em/1.4 var(--mono);direction:ltr}
+[dir=rtl] .words dt{text-align:right}
+.words .on{color:var(--on)}.words .un{color:#4c5540}
+code{font:inherit}
+pre{padding:18px 22px;max-width:46em;background:#fdfcf5;border:1px solid var(--edge);border-bottom:9px solid var(--edge);font:400 clamp(14px,1.1vw,17.5px)/1.75 var(--mono);white-space:pre-wrap;text-align:left}
+pre + p{margin-top:20px}
+kbd{font:600 .93em var(--mono);direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+p + pre{margin-top:18px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 clamp(30px,5vw,80px);align-items:start}
+.split .words{margin-top:10px}
+.split .words + p{margin-top:16px;max-width:38em;text-wrap:pretty}
+.split p{text-wrap:pretty}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(30px,5vw,80px);padding-inline:var(--gut)}
+.two section{padding-inline:0}
+.two h2{font-size:clamp(26px,2.900vw,44px)}
+.blind{display:grid;gap:.75em;max-width:38em}
+.blind li{text-wrap:pretty}
+footer{margin-top:clamp(64px,8vw,120px);padding:26px var(--gut) 40px;border-top:22px solid var(--plaster);background:#39452a;color:#f4f5e6;display:grid;gap:8px}
+footer p{max-width:46em;text-wrap:pretty}
+footer p:last-child{display:flex;flex-wrap:wrap;gap:6px 28px}
+footer :focus-visible{outline-color:#fff}
+
+@media (min-width:1100px){header .film{margin-bottom:-6px}}
+@media (max-width:860px){.two,.split{grid-template-columns:minmax(0,1fr)}.split .words{margin-top:20px}}
+@media (max-width:760px){
+  h1{font-size:15.200vw;margin-top:22px}
+  header .balloon{width:19vw;inset-inline-end:12px}
+  .film{margin-inline:calc(-1*var(--gut));gap:14px 16px}
+  .film video{border-inline:0}
+  .film figcaption{padding-inline-start:var(--gut)}
+  .film button{margin-inline-end:var(--gut)}
+  .shaft{--h0:150px;--h:282px;--s:104px}
+  .slab{flex-wrap:wrap;align-content:center;gap:8px 16px;justify-content:space-between}
+  .slab p{font-size:1.05em}
+  .level{grid-template-columns:54px minmax(0,1fr);gap:0 10px;padding-inline-end:calc(27vw + 12px)}
+  .level b{font-size:50px}
+  .top .level b{font-size:42px}
+  .level p{font-size:.94em}
+  .shaft .balloon{width:25vw;inset-inline-end:12px}
+  .none .level{padding-inline-end:var(--gut)}
+  .words div{grid-template-columns:minmax(0,1fr)}
+}
