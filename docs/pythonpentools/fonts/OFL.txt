@@ -1,8 +1,6 @@
-noto-sans-arabic-condensed-black.woff2 is one instance (weight 900, width 62.5) of the variable Noto Sans Arabic below.
-Asap Condensed: Copyright 2018 The Asap Project Authors (https://github.com/Omnibus-Type/Asap)
-Asap: Copyright 2018 The Asap Project Authors (https://github.com/Omnibus-Type/Asap)
 IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved.
 Noto Sans Arabic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+Sofia Sans Semi Condensed: Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

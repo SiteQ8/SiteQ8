@@ -1,8 +1,6 @@
-Cairo: Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)
-Encode Sans Semi Expanded: Copyright 2012 The Encode Project Authors (impallari@gmail.com), with Reserved Font Name "Encode Sans".
-Jetbrains Mono: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
-Lemonada: Copyright 2011 The Lemonada Project Authors (https://github.com/Gue3bara/Lemonada)
-Molle: Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name "Spinnaker".
+Almarai: Copyright (c) 2019 by Almarai. All rights reserved.
+Commissioner: Copyright 2019 The Commissioner Project Authors (github.com/kosbarts/Commissioner)
+Source Code Pro: Copyright 2010-2023 Adobe, with Reserved Font Name "Source"
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

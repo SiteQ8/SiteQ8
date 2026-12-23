@@ -1,8 +1,6 @@
-DynaPuff: Copyright 2021 The DynaPuff Project Authors (https://github.com/googlefonts/dynapuff)
-Marhey: Copyright 2022 The Marhey Project Authors (https://github.com/namelatype/Marhey)
-Nunito Sans: Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)
-Readex Pro: Copyright 2019 The Readex Pro Project Authors (https://github.com/ThomasJockin/readexpro)
-Source Code Pro: Copyright Adobe (http://www.adobe.com/), with Reserved Font Name "Source".
+Cairo: Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)
+Overpass: Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)
+Overpass Mono: Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
