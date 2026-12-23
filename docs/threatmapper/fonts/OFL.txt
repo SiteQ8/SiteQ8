@@ -1,6 +1,6 @@
-Rods Kufi, changed from Reem Kufi Fun: Copyright 2015-2022 The Reem Kufi Fun Project Authors (https://github.com/aliftype/reem-kufi).
-Andika: Copyright (c) 2004-2022 SIL International
-Vazirmatn: Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)
+Noto Sans Arabic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+Source Code Pro: Copyright 2010-2023 Adobe, with Reserved Font Name "Source"
+Source Sans 3: Copyright 2010-2023 Adobe, with Reserved Font Name "Source"
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
