@@ -27,7 +27,7 @@
 </head>
 <body class="f-sheet">
 <a class="skip" href="#file">Skip to the file and the drawing</a>
-<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/">Tools by Ali AlEnezi</a><nav><a class="code" href="https://github.com/SiteQ8/InfraCode">Code</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav></div></header>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/"><span class="by">Tools by&nbsp;</span>Ali AlEnezi</a><nav><a class="code" href="https://github.com/SiteQ8/InfraCode">Code</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav></div></header>
 <main>
 <div class="row top"><div class="w"><h1 dir="ltr">InfraCode</h1><p class="ask">You describe your cloud setup in a file before you build it. InfraCode reads the file, points at its security mistakes and scores it out of 100. It creates nothing in a cloud.</p></div>
 <div class="c"><div class="cmd"><pre tabindex="0"><b>infracode scan templates/aws/weak.yaml</b>
@@ -59,7 +59,7 @@ Note: main-vpc is deleted and created again, because one of its fields cannot be
     remediation: Set storage_encrypted to true</pre><div class="cmd"><pre tabindex="0"><b>infracode compliance \
   --config templates/aws/weak.yaml \
   --policy policies/cis_benchmarks.yaml</b></pre></div></div></section>
-<section class="row rule" id="run"><div class="w"><h2>How to start</h2><p>You need Python 3.10 and no cloud account. The page opens at <code>localhost:8000</code> with the shop you have just seen.</p></div><div class="c"><div class="cmd has" data-done="Copied"><pre tabindex="0">git clone https://github.com/SiteQ8/InfraCode.git
+<section class="row rule" id="run"><div class="w"><h2>How to start</h2><p>You need Python 3.10 and no cloud account. The page opens at <code>localhost:8000</code> with the shop you have just seen.</p></div><div class="c"><div class="cmd has" data-done="Copied"><pre tabindex="0">git clone https://github.com/<wbr>SiteQ8/<wbr>InfraCode.git
 cd InfraCode
 pip install -e ".[api]"
 infracode serve</pre><button type="button" hidden>Copy</button></div></div></section>

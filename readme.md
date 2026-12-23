@@ -40,7 +40,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[CBK Compliance Toolkit](https://siteq8.github.io/CBK-Compliance-Toolkit/)**: An example of how to show management a bank’s result against the 2020 CBK framework. [How it works](https://siteq8.github.io/CBK-Compliance-Toolkit/about/).
 - **[CBK CORF Toolkit](https://siteq8.github.io/cbk-corf-toolkit/)**: Thirty questions for a first idea of where you stand on CORF, before the full assessment. [How it works](https://siteq8.github.io/cbk-corf-toolkit/about/).
 - **[CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/)**: Go through the CIS safeguards one at a time and take the result away in a file. [How it works](https://siteq8.github.io/CIS-Audit-Tool/about/).
-- **[CIS Benchmark Compliance Checker](https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/)**: Checks five settings of an Ubuntu server with one command and prints the fix for each that fails. [How it works](https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/about/).
+- **[CIS Benchmark Compliance Checker](https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/)**: Checks five settings of an Ubuntu server with one command and prints the fix for each that fails.
 - **[CIS Controls Platform](https://siteq8.github.io/cis-controls-platform/)**: What each CIS Control asks for, and the free tools to start with. [How it works](https://siteq8.github.io/cis-controls-platform/about/).
 - **[CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/)**: Mark how far you have come on the CIS Controls and get a plan with phases and dates. [How it works](https://siteq8.github.io/cis-controls-tool/about/).
 - **[CIS Controls Education Tool](https://siteq8.github.io/cis-edu-tool/)**: The CIS Controls for someone meeting them for the first time, and where they meet NIST and ISO 27001. [How it works](https://siteq8.github.io/cis-edu-tool/about/).
@@ -98,7 +98,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[SecOpsDash](https://siteq8.github.io/secopsdash/)**: The shift’s screen, from the worst alert to the handover note. [How it works](https://siteq8.github.io/secopsdash/about/).
 - **[SecureOps Compass](https://github.3li.info/secureops-compass/)**: Twenty-six questions that end with what to fix first.
 - **[Sentinel Studio](https://siteq8.github.io/sentinel-studio/)**: Record the findings of an assessment with their evidence, then print the report. [How it works](https://siteq8.github.io/sentinel-studio/about/).
-- **[ShadowPulse](https://siteq8.github.io/ShadowPulse/)**: The first look at a Linux machine after a break-in. What disappears first is saved first. [How it works](https://siteq8.github.io/ShadowPulse/about/).
+- **[ShadowPulse](https://siteq8.github.io/ShadowPulse/)**: The first look at a Linux machine after a break-in. What disappears first is saved first.
 - **[SOC Tools](https://siteq8.github.io/soc-tools/)**: Tools for a security operations centre by job, each with its licence. [How it works](https://siteq8.github.io/soc-tools/about/).
 
 </details>
@@ -114,7 +114,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[FalconOT](https://siteq8.github.io/FalconOT/)**: Know the devices of a plant, and where they are weak, before you send them a single packet. [How it works](https://siteq8.github.io/FalconOT/about/).
 - **[ics-iot-ot-framework](https://github.3li.info/ics-iot-ot-framework/)**: Twenty controls, a checklist and a guide to copy into your plant’s own standard.
 - **[OpenICS-Atlas](https://siteq8.github.io/OpenICS-Atlas/)**: Eight protocols that run plants, and the protection each one lacks. [How it works](https://siteq8.github.io/OpenICS-Atlas/about/).
-- **[OTAUD](https://siteq8.github.io/OTAUD/gui/)**: What a controller gives away to anyone who asks it over the network. [How it works](https://siteq8.github.io/OTAUD/gui/about/).
+- **[OTAUD](https://siteq8.github.io/OTAUD/gui/)**: What a controller gives away to anyone who asks it over the network.
 
 </details>
 
@@ -141,12 +141,12 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 
 - **[Shabakah](https://shabakah.3li.info/?lang=en)**: Learn network security by hand, in a lab on your own machine. [How it works](https://shabakah.3li.info/about/).
 - **[Soor](https://soor.3li.info/)**: Which devices are on your home network, and which of them are open to the internet? [How it works](https://soor.3li.info/about/en/).
-- **[HardHat](https://siteq8.github.io/HardHat/)**: Check a Red Hat server against the CIS Benchmark, and close the findings you choose. [How it works](https://siteq8.github.io/HardHat/about/).
-- **[HardNix](https://siteq8.github.io/hardnix/)**: A score out of 100 for a Linux server, with the reason for every point. [How it works](https://siteq8.github.io/hardnix/about/).
+- **[HardHat](https://siteq8.github.io/HardHat/)**: Check a Red Hat server against the CIS Benchmark, and close the findings you choose.
+- **[HardNix](https://siteq8.github.io/hardnix/)**: A score out of 100 for a Linux server, with the reason for every point.
 - **[KWT5H13LD](https://github.3li.info/kwt5h13ld/)**: Checks a Linux server, its network and its cloud accounts, and changes nothing.
 - **[LANEye](https://siteq8.github.io/LANEye/)**: A message when a new device joins your network.
 - **[NetMap](https://siteq8.github.io/NetMap/)**: A register of your devices and who holds each one. [How it works](https://siteq8.github.io/NetMap/about/).
-- **[PowerShield](https://siteq8.github.io/PowerShield/)**: Reads the settings of a Windows server, says what each should be and changes only the modules you choose. [How it works](https://siteq8.github.io/PowerShield/about/).
+- **[PowerShield](https://siteq8.github.io/PowerShield/)**: Reads the settings of a Windows server, says what each should be and changes only the modules you choose.
 - **[Python Network](https://github.3li.info/python_network/)**: Two scripts for networking lessons. The first shows a password crossing the network in the clear.
 
 </details>
@@ -154,7 +154,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Applications and cloud</b></summary>
 
-- **[APIShield](https://siteq8.github.io/APIShield/)**: Put OWASP’s ten questions to your API. The test only reads, unless you tell it to write. [How it works](https://siteq8.github.io/APIShield/about/).
+- **[APIShield](https://siteq8.github.io/APIShield/)**: Put OWASP’s ten questions to your API. The test only reads, unless you tell it to write.
 - **[InfraCode](https://github.3li.info/infracode/)**: Write your cloud setup in a file and find its mistakes before anything is created.
 - **[Kashif](https://siteq8.github.io/Kashif/)**: Check a text before you send it. There may be a key or a card number in it. [How it works](https://siteq8.github.io/Kashif/about/).
 - **[LeakHound](https://github.3li.info/leakhound/)**: You deleted the key from the file. This finds it in the git history.
@@ -170,7 +170,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Encryption and certificates</b></summary>
 
-- **[Miftah](https://siteq8.github.io/miftah/)**: Which of your encryption a quantum computer would break, and what to replace it with. [How it works](https://siteq8.github.io/miftah/about/).
+- **[Miftah](https://siteq8.github.io/miftah/)**: Which of your encryption a quantum computer would break, and what to replace it with.
 - **[Tayyar](https://tayyar.3li.info/)**: Reads certificates as they are issued and tells you which ones imitate your name. [How it works](https://tayyar.3li.info/about/en/).
 - **[TLS Cert Expiry Radar](https://siteq8.github.io/tls-cert-expiry-radar/)**: Which of your certificates expires first, and how long it has. [How it works](https://siteq8.github.io/tls-cert-expiry-radar/about/).
 - **[TLSGuard](https://github.3li.info/tlsguard/)**: A grade for your server’s TLS, and what would raise it.
@@ -180,9 +180,9 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Artificial intelligence</b></summary>
 
-- **[CloudMCP Arsenal](https://siteq8.github.io/CloudMCP-Arsenal/)**: What a stranger sees of your cloud, and the steps to close it. [How it works](https://siteq8.github.io/CloudMCP-Arsenal/about/).
+- **[CloudMCP Arsenal](https://siteq8.github.io/CloudMCP-Arsenal/)**: What a stranger sees of your cloud, and the steps to close it.
 - **[KaliMCP](https://siteq8.github.io/KaliMCP/)**: Run Kali’s tools from a script or a language model.
-- **[MCP-CTF-Demo](https://siteq8.github.io/MCP-CTF-Demo/)**: Watch an AI agent test a target step by step, and what the defender sees. [How it works](https://siteq8.github.io/MCP-CTF-Demo/about/).
+- **[MCP-CTF-Demo](https://siteq8.github.io/MCP-CTF-Demo/)**: Watch an AI agent test a target step by step, and what the defender sees.
 
 </details>
 

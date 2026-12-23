@@ -236,11 +236,12 @@
    "more": "«مفتاح» أداة لمن يدير أمن الأنظمة، تجرد التشفير المستخدم في الشيفرة والشهادات والخوادم، وتبين ما يكسره الحاسوب الكمي منه وما يحل محله. Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.",
    "site": "https://siteq8.github.io/miftah/",
    "open": {
-    "en": "https://siteq8.github.io/miftah/"
+    "en": "https://siteq8.github.io/miftah/",
+    "ar": "https://siteq8.github.io/miftah/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/miftah/about/ar/",
-    "en": "https://siteq8.github.io/miftah/about/"
+    "en": "https://siteq8.github.io/miftah/",
+    "ar": "https://siteq8.github.io/miftah/ar/"
    },
    "lang": "en",
    "topic": "crypto",
@@ -746,11 +747,12 @@
    "more": "APIShield ملف واحد بلغة بايثون يختبر واجهات البرمجة وفق الفئات العشر التي نشرتها OWASP عام 2023، وهو لمن يبني واجهة أو يراجع أمنها. APIShield is a single Python file that tests an API against the ten categories OWASP published in 2023. It is for those who build APIs and those who review them.",
    "site": "https://siteq8.github.io/APIShield/",
    "open": {
-    "en": "https://siteq8.github.io/APIShield/"
+    "en": "https://siteq8.github.io/APIShield/",
+    "ar": "https://siteq8.github.io/APIShield/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/APIShield/about/ar/",
-    "en": "https://siteq8.github.io/APIShield/about/"
+    "en": "https://siteq8.github.io/APIShield/",
+    "ar": "https://siteq8.github.io/APIShield/ar/"
    },
    "lang": "en",
    "topic": "app",
@@ -970,11 +972,12 @@
    "more": "أمر صغير بلغة بايثون يفحص خمسة إعدادات في خادم Ubuntu وفق معيار CIS للتهيئة الآمنة ويكتب تقريرا بالنتيجة. A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark and writes a report.",
    "site": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
    "open": {
-    "en": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/"
+    "en": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
+    "ar": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/about/ar/",
-    "en": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/about/"
+    "en": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
+    "ar": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/ar/"
    },
    "lang": "en",
    "topic": "law",
@@ -1163,11 +1166,12 @@
    "more": "CloudMCP Arsenal خادمان صغيران فيهما 12 أداة، يبين الأول ما يراه الغريب من حسابك السحابي، ويجيب الثاني بخطوات إغلاق ما انكشف منه. CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open.",
    "site": "https://siteq8.github.io/CloudMCP-Arsenal/",
    "open": {
-    "en": "https://siteq8.github.io/CloudMCP-Arsenal/"
+    "en": "https://siteq8.github.io/CloudMCP-Arsenal/",
+    "ar": "https://siteq8.github.io/CloudMCP-Arsenal/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/CloudMCP-Arsenal/about/ar/",
-    "en": "https://siteq8.github.io/CloudMCP-Arsenal/about/"
+    "en": "https://siteq8.github.io/CloudMCP-Arsenal/",
+    "ar": "https://siteq8.github.io/CloudMCP-Arsenal/ar/"
    },
    "lang": "en",
    "topic": "ai",
@@ -1650,11 +1654,12 @@
    "more": "HardHat أداة لمدير الخوادم تفحص خادم Red Hat على 127 نقطة من معيار CIS وتكتب تقريرا بها، ثم تعالج ما يمكن علاجه إذا أذنت لها. HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.",
    "site": "https://siteq8.github.io/HardHat/",
    "open": {
-    "en": "https://siteq8.github.io/HardHat/"
+    "en": "https://siteq8.github.io/HardHat/",
+    "ar": "https://siteq8.github.io/HardHat/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/HardHat/about/ar/",
-    "en": "https://siteq8.github.io/HardHat/about/"
+    "en": "https://siteq8.github.io/HardHat/",
+    "ar": "https://siteq8.github.io/HardHat/ar/"
    },
    "lang": "en",
    "topic": "net",
@@ -1674,11 +1679,12 @@
    "more": "أمر بلغة Bash يقرأ إعدادات خادم لينكس ويعرضها على 107 فحوص في 12 مجموعة، ثم يعطي الخادم درجة من 100 دون أن يغير فيه شيئا. HardNix is a Bash script that reads the settings of a Linux host, holds them against 107 checks and gives the host a score out of 100. It changes nothing on the host.",
    "site": "https://siteq8.github.io/hardnix/",
    "open": {
-    "en": "https://siteq8.github.io/hardnix/"
+    "en": "https://siteq8.github.io/hardnix/",
+    "ar": "https://siteq8.github.io/hardnix/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/hardnix/about/ar/",
-    "en": "https://siteq8.github.io/hardnix/about/"
+    "en": "https://siteq8.github.io/hardnix/",
+    "ar": "https://siteq8.github.io/hardnix/ar/"
    },
    "lang": "en",
    "topic": "net",
@@ -2198,11 +2204,12 @@
    "more": "MCP-CTF-Demo خادم صغير فيه ستة فحوص أمنية يستدعيها نموذج لغوي بأسمائها، وتعرض صفحته جولة واحدة منها خطوة بخطوة، فترى ما يطلبه الوكيل وما يراه المدافع. MCP-CTF-Demo is a small server with six security checks that a language model can call by name. Its page shows one run of them, with what the agent asks and what the defender sees.",
    "site": "https://siteq8.github.io/MCP-CTF-Demo/",
    "open": {
-    "en": "https://siteq8.github.io/MCP-CTF-Demo/"
+    "en": "https://siteq8.github.io/MCP-CTF-Demo/",
+    "ar": "https://siteq8.github.io/MCP-CTF-Demo/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/MCP-CTF-Demo/about/ar/",
-    "en": "https://siteq8.github.io/MCP-CTF-Demo/about/"
+    "en": "https://siteq8.github.io/MCP-CTF-Demo/",
+    "ar": "https://siteq8.github.io/MCP-CTF-Demo/ar/"
    },
    "lang": "en",
    "topic": "ai",
@@ -2494,11 +2501,12 @@
    "more": "أداة من سطر الأوامر تفحص جهازا واحدا في المصنع عبر الشبكة، فتبين ما يجيب من الخدمات الصناعية وما بقي من الخدمات القديمة وما العمل في كل منها، وهي لمن يؤمن المصنع ومعه إذن بفحصه. A command-line tool that checks one device of a plant from the network. It shows which industrial services answer, which old ones are still on and what to do about each, for people who secure a plant and may test it.",
    "site": "https://siteq8.github.io/OTAUD/gui/",
    "open": {
-    "en": "https://siteq8.github.io/OTAUD/gui/"
+    "en": "https://siteq8.github.io/OTAUD/gui/",
+    "ar": "https://siteq8.github.io/OTAUD/gui/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/OTAUD/gui/about/ar/",
-    "en": "https://siteq8.github.io/OTAUD/gui/about/"
+    "en": "https://siteq8.github.io/OTAUD/gui/",
+    "ar": "https://siteq8.github.io/OTAUD/gui/ar/"
    },
    "lang": "en",
    "topic": "ot",
@@ -2674,11 +2682,12 @@
    "more": "PowerShield أداة لمدير الخوادم تقرأ 126 إعدادا في خادم ويندوز وتبين القيمة التي ينبغي أن يكون عليها كل إعداد، ثم تغير 48 منها إذا طلبت ذلك. PowerShield is for administrators. It reads 126 settings of a Windows server, says what each should be and, when asked, changes 48 of them.",
    "site": "https://siteq8.github.io/PowerShield/",
    "open": {
-    "en": "https://siteq8.github.io/PowerShield/"
+    "en": "https://siteq8.github.io/PowerShield/",
+    "ar": "https://siteq8.github.io/PowerShield/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/PowerShield/about/ar/",
-    "en": "https://siteq8.github.io/PowerShield/about/"
+    "en": "https://siteq8.github.io/PowerShield/",
+    "ar": "https://siteq8.github.io/PowerShield/ar/"
    },
    "lang": "en",
    "topic": "net",
@@ -3080,11 +3089,12 @@
    "more": "ShadowPulse ملف Bash واحد لأول فحص على جهاز لينكس بعد الحادثة، يحفظ ما يزول أولا ويبحث عن آثار المهاجم، ثم يكتب تقريرا فيه بصمة كل ملف جمعه. ShadowPulse is one Bash script for the first look at a Linux machine after an incident. It saves what disappears first, looks for traces of an intruder, and writes a report with a hash for every file it kept.",
    "site": "https://siteq8.github.io/ShadowPulse/",
    "open": {
-    "en": "https://siteq8.github.io/ShadowPulse/"
+    "en": "https://siteq8.github.io/ShadowPulse/",
+    "ar": "https://siteq8.github.io/ShadowPulse/ar/"
    },
    "how": {
-    "ar": "https://siteq8.github.io/ShadowPulse/about/ar/",
-    "en": "https://siteq8.github.io/ShadowPulse/about/"
+    "en": "https://siteq8.github.io/ShadowPulse/",
+    "ar": "https://siteq8.github.io/ShadowPulse/ar/"
    },
    "lang": "en",
    "topic": "soc",

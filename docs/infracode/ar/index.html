@@ -27,7 +27,7 @@
 </head>
 <body class="f-sheet">
 <a class="skip" href="#file">انتقل إلى الملف والرسم</a>
-<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/ar/">أدوات علي العنزي</a><nav><a class="code" href="https://github.com/SiteQ8/InfraCode">الشيفرة</a><a href="../" lang="en" hreflang="en">English</a></nav></div></header>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/ar/"><span class="by">أدوات&nbsp;</span>علي العنزي</a><nav><a class="code" href="https://github.com/SiteQ8/InfraCode">الشيفرة</a><a href="../" lang="en" hreflang="en">English</a></nav></div></header>
 <main>
 <div class="row top"><div class="w"><h1 dir="ltr">InfraCode</h1><p class="ask">تكتب بنيتك السحابية في ملف قبل أن تنشئها، فيقرؤه InfraCode ويدلك على أخطائها الأمنية ويعطيها درجة من 100، ولا ينشئ شيئا في السحابة.</p></div>
 <div class="c"><div class="cmd"><pre tabindex="0"><b>infracode scan templates/aws/weak.yaml</b>
@@ -59,7 +59,7 @@ Note: main-vpc is deleted and created again, because one of its fields cannot be
     remediation: Set storage_encrypted to true</pre><div class="cmd"><pre tabindex="0"><b>infracode compliance \
   --config templates/aws/weak.yaml \
   --policy policies/cis_benchmarks.yaml</b></pre></div></div></section>
-<section class="row rule" id="run"><div class="w"><h2>كيف تبدأ</h2><p>يكفيك Python 3.10 ولا تحتاج إلى حساب في أي سحابة، وتفتح الصفحة على <code dir="ltr">localhost:8000</code> وفيها المتجر الذي رأيته.</p></div><div class="c"><div class="cmd has" data-done="نسخ"><pre tabindex="0">git clone https://github.com/SiteQ8/InfraCode.git
+<section class="row rule" id="run"><div class="w"><h2>كيف تبدأ</h2><p>يكفيك Python 3.10 ولا تحتاج إلى حساب في أي سحابة، وتفتح الصفحة على <code dir="ltr">localhost:8000</code> وفيها المتجر الذي رأيته.</p></div><div class="c"><div class="cmd has" data-done="نسخ"><pre tabindex="0">git clone https://github.com/<wbr>SiteQ8/<wbr>InfraCode.git
 cd InfraCode
 pip install -e ".[api]"
 infracode serve</pre><button type="button" hidden>انسخ</button></div></div></section>

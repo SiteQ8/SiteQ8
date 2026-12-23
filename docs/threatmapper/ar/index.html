@@ -27,7 +27,7 @@
 </head>
 <body class="f-case">
 <a class="skip" href="#order">انتقل إلى ترتيب الأجهزة</a>
-<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/ar/">أدوات علي العنزي</a><nav><a class="code" href="https://github.com/SiteQ8/ThreatMapper">الشيفرة</a><a href="../" lang="en" hreflang="en">English</a></nav></div></header>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/ar/"><span class="by">أدوات&nbsp;</span>علي العنزي</a><nav><a class="code" href="https://github.com/SiteQ8/ThreatMapper">الشيفرة</a><a href="../" lang="en" hreflang="en">English</a></nav></div></header>
 <main>
   <div class="hero wrap">
     <h1 dir="ltr">ThreatMapper Pro</h1>
@@ -44,7 +44,7 @@
     <div class="told"><button type="button" class="btn all" hidden>أغلق telnet في الأجهزة كلها</button><button type="button" class="btn line back" hidden>أعد النتيجة الأولى</button><p aria-live="polite"></p></div></section>
   <section class="s wrap two"><h2>كيف تحسب النقاط</h2><div><div class="scroll"><table class="tab sums"><thead><tr><th scope="col">ما يجده nmap على الجهاز</th><th scope="col">النقاط</th></tr></thead><tbody><tr><th scope="row">أكثر من خمسة منافذ مفتوحة</th><td>1</td></tr><tr><th scope="row">أكثر من عشرة منافذ</th><td>2 بدل الواحدة</td></tr><tr><th scope="row">خدمة مفتوحة من هذه الست: <bdi>ftp</bdi> و<bdi>telnet</bdi> و<bdi>rlogin</bdi> و<bdi>rsh</bdi> و<bdi>vnc</bdi> و<bdi>rdp</bdi></th><td>3 لكل خدمة</td></tr><tr><th scope="row">سكربت من nmap يجيب بكلمة <code dir="ltr">VULNERABLE</code></th><td>5 لكل سكربت</td></tr></tbody></table></div><div class="fig"><p>أما المنفذ المغلق والجواب <code dir="ltr">NOT VULNERABLE</code> ورقم CVE فلا نقاط لها، والتقرير يكتب أرقام CVE تحت الجهاز ولا يجمعها مع نقاطه.</p><p>والحدود الثلاثة 4 و7 و9 في ملف الإعدادات، فغيرها إن لم تناسب شبكتك.</p></div></div></section>
   <section class="s wrap"><h2>أربعة فحوص ومتى تختار كلا منها</h2><div class="fig"><div class="scroll"><table class="tab stack scans"><thead><tr><th scope="col">الفحص</th><th scope="col">خيارات nmap</th><th scope="col">متى تختاره</th></tr></thead><tbody><tr><th scope="row"><bdi>quick</bdi></th><td data-h="خيارات nmap"><code dir="ltr">-sS -T4 -F</code></td><td data-h="متى تختاره">أولا، فهو ينظر في أشهر 100 منفذ ولا يشغل سكربتات فلا تظهر فيه ثغرة</td></tr><tr><th scope="row"><bdi>vulnerability</bdi></th><td data-h="خيارات nmap"><code dir="ltr">-sV --script vuln</code></td><td data-h="متى تختاره">للأجهزة التي تصدرت الترتيب، فسكربتاته تبحث عن الثغرات المعروفة</td></tr><tr><th scope="row"><bdi>comprehensive</bdi></th><td data-h="خيارات nmap"><code dir="ltr">-sS -sV -sC -A -T4 -p-</code></td><td data-h="متى تختاره">حين تريد المنافذ كلها مع الإصدارات ونظام التشغيل</td></tr><tr><th scope="row"><bdi>stealth</bdi></th><td data-h="خيارات nmap"><code dir="ltr">-sS -T1 -f</code></td><td data-h="متى تختاره">لتعرف هل تنتبه مراقبتك، فهو يرسل حزما مجزأة ببطء شديد، فاختر له جهازا واحدا ومنافذ قليلة</td></tr></tbody></table></div></div></section>
-  <section class="s wrap two"><h2>شغله على شبكتك</h2><div><div class="cmd has" data-done="نسخ"><pre tabindex="0">git clone https://github.com/SiteQ8/ThreatMapper.git
+  <section class="s wrap two"><h2>شغله على شبكتك</h2><div><div class="cmd has" data-done="نسخ"><pre tabindex="0">git clone https://github.com/<wbr>SiteQ8/<wbr>ThreatMapper.git
 cd ThreatMapper
 ./install.sh
 sudo .venv/bin/python threatmapper_pro.py \
