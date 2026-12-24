@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T09:51:33.862Z",
+ "at": "2026-12-24T11:24:46.342Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
@@ -11,69 +11,6 @@
  },
  "repos": [
   {
-   "name": "Senyar",
-   "description": "Senyar is a working register for organisations that apply Qatar’s National Information Assurance Standard. It holds every control in Arabic and English.",
-   "url": "https://github.com/SiteQ8/Senyar",
-   "homepage": "https://senyar.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T09:30:12Z",
-   "pushed": "2026-12-23T09:34:51Z",
-   "topics": [
-    "arabic",
-    "compliance",
-    "grc",
-    "information-assurance",
-    "iso27001",
-    "mcp-server"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Tawash",
-   "description": "Tawash is a threat intelligence tool that searches for the registered domains that imitate one you name, for people in Kuwait who protect an organisation’s name and its customers.",
-   "url": "https://github.com/SiteQ8/Tawash",
-   "homepage": "https://tawash.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-25T09:43:19Z",
-   "pushed": "2026-12-23T09:30:23Z",
-   "topics": [
-    "arabic",
-    "brand-protection",
-    "cybersquatting",
-    "dns",
-    "domain-squatting",
-    "homoglyph"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SiteQ8",
-   "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
-   "url": "https://github.com/SiteQ8/SiteQ8",
-   "homepage": "https://github.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-23T09:27:50Z",
-   "topics": [
-    "arabic",
-    "cybersecurity",
-    "gcc",
-    "kuwait",
-    "portfolio",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "KWTCyberWatch",
    "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
    "url": "https://github.com/SiteQ8/KWTCyberWatch",
@@ -82,7 +19,7 @@
    "forks": 1,
    "language": "Python",
    "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-23T09:26:09Z",
+   "pushed": "2026-12-24T10:58:57Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -95,85 +32,43 @@
    "archived": false
   },
   {
-   "name": "Wain",
-   "description": "Wain is a demo of an app where parents in Kuwait look for a nursery, a summer club, an activity or a babysitter and book it, with an admin panel that approves or rejects the requests.",
-   "url": "https://github.com/SiteQ8/Wain",
-   "homepage": "https://siteq8.github.io/Wain/",
+   "name": "Quran_Sunna",
+   "description": "Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit.",
+   "url": "https://github.com/SiteQ8/Quran_Sunna",
+   "homepage": "https://sunnati.3li.info/",
    "stars": 0,
-   "forks": 0,
-   "language": "Dart",
-   "created": "2026-03-28T02:07:19Z",
-   "pushed": "2026-12-23T09:26:05Z",
-   "topics": [
-    "activities",
-    "arabic",
-    "babysitter",
-    "bilingual",
-    "booking",
-    "education"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "MAI",
-   "description": "A prototype, in Arabic and English, of an app that brings the water delivery companies of Kuwait together. You choose a company and a product, then check out.",
-   "url": "https://github.com/SiteQ8/MAI",
-   "homepage": "https://siteq8.github.io/MAI/",
-   "stars": 1,
    "forks": 0,
    "language": "JavaScript",
-   "created": "2026-03-24T17:07:51Z",
-   "pushed": "2026-12-23T09:26:02Z",
+   "created": "2026-03-09T12:03:14Z",
+   "pushed": "2026-12-24T10:50:10Z",
    "topics": [
     "arabic",
-    "bilingual",
-    "delivery",
-    "ecommerce",
-    "kuwait",
-    "mobile-app"
+    "asma-ul-husna",
+    "azkar",
+    "dhikr",
+    "dua",
+    "hadith"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "arabic-infosec-policies",
-   "description": "Four complete information security policies in Arabic, with templates, guides and examples of how a bank, a hospital and a government body would adapt them.",
-   "url": "https://github.com/SiteQ8/arabic-infosec-policies",
-   "homepage": "https://siteq8.github.io/arabic-infosec-policies/",
-   "stars": 3,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2025-10-11T16:29:02Z",
-   "pushed": "2026-12-23T09:25:59Z",
-   "topics": [
-    "cis",
-    "cybersecurity",
-    "infosec",
-    "iso27001",
-    "nist",
-    "policies"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CyberPolicy-KW",
-   "description": "A library of 30 information security documents in Arabic and English, for the people who write policy in Kuwaiti organisations.",
-   "url": "https://github.com/SiteQ8/CyberPolicy-KW",
-   "homepage": "https://siteq8.github.io/CyberPolicy-KW/",
+   "name": "Raed",
+   "description": "Raed is an Arabic register of published vulnerabilities. Every hour it reads what the CVE Program has published and writes a summary in Arabic for the people who manage vulnerabilities.",
+   "url": "https://github.com/SiteQ8/Raed",
+   "homepage": "https://cve.3li.info/",
    "stars": 0,
    "forks": 0,
-   "language": null,
-   "created": "2026-03-09T16:56:11Z",
-   "pushed": "2026-12-23T09:25:56Z",
+   "language": "HTML",
+   "created": "2026-10-25T04:54:26Z",
+   "pushed": "2026-12-24T10:29:10Z",
    "topics": [
-    "access-control",
-    "arabic",
-    "bilingual",
-    "cis-controls",
-    "citra",
-    "compliance"
+    "cve",
+    "cve-scanning",
+    "cve-search",
+    "secure",
+    "security",
+    "security-audit"
    ],
    "fork": false,
    "archived": false
@@ -187,7 +82,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-23T09:17:42Z",
+   "pushed": "2026-12-24T10:17:11Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -200,124 +95,85 @@
    "archived": false
   },
   {
-   "name": "cvedb-api-dashboard",
-   "description": "CVEDB API Dashboard shows a security team the devices in Kuwait that Shodan sees from the internet, with the known vulnerabilities recorded for each.",
-   "url": "https://github.com/SiteQ8/cvedb-api-dashboard",
-   "homepage": "https://siteq8.github.io/cvedb-api-dashboard/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2024-09-11T09:52:16Z",
-   "pushed": "2026-12-23T09:16:03Z",
-   "topics": [
-    "cve",
-    "cvedb",
-    "dashboard",
-    "kuwait",
-    "shodan",
-    "vulnerabilities"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "PhishWatch",
-   "description": "PhishWatch follows the public certificate logs, keeps the names that carry a brand you watch and gives each one a risk score from 0 to 100.",
-   "url": "https://github.com/SiteQ8/PhishWatch",
-   "homepage": "https://siteq8.github.io/PhishWatch/",
-   "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2025-09-26T15:38:41Z",
-   "pushed": "2026-12-23T09:16:00Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "phishing",
-    "phishing-detection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "secureops-compass",
-   "description": "SecureOps Compass scores how an organisation is protected from 26 answers about its network, identity, privileged access, Unix servers, software delivery and governance, and says what to fix first.",
-   "url": "https://github.com/SiteQ8/secureops-compass",
-   "homepage": "https://github.3li.info/secureops-compass/",
+   "name": "GulfCyber",
+   "description": "الموقع والتدريبات والأدوات المرافقة لكتاب المرجع الخليجي الشامل في الأمن السيبراني",
+   "url": "https://github.com/SiteQ8/GulfCyber",
+   "homepage": "https://gulfcyber.3li.info/",
    "stars": 0,
    "forks": 0,
    "language": "Python",
-   "created": "2026-03-08T13:49:59Z",
-   "pushed": "2026-12-23T08:56:53Z",
+   "created": "2026-10-03T15:22:16Z",
+   "pushed": "2026-12-24T10:06:13Z",
    "topics": [
-    "governance",
-    "python",
-    "security-assessment",
-    "security-posture"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "KWT5h13ld",
-   "description": "KWT5H13LD is a command-line tool that checks a Linux server, its network and its cloud accounts in 30 modules, and reports what needs a look without changing any setting.",
-   "url": "https://github.com/SiteQ8/KWT5h13ld",
-   "homepage": "https://github.3li.info/kwt5h13ld/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-08T10:53:23Z",
-   "pushed": "2026-12-23T08:56:49Z",
-   "topics": [
-    "blueteam",
-    "cloud-security",
+    "arabic",
+    "book",
     "cybersecurity",
-    "kuwait",
-    "linux",
-    "security-audit"
+    "cybersecurity-education",
+    "gcc",
+    "kuwait"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "Bunyan",
-   "description": "Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture, for people who design systems, review them or are learning to.",
-   "url": "https://github.com/SiteQ8/Bunyan",
-   "homepage": "https://bunyan.3li.info/",
+   "name": "Miyar",
+   "description": "Miyar is a set of checklists in Arabic and English. With them a security architect assesses one application or one vendor against the controls of the Central Bank of Kuwait, and ends with a cover page for the people who sign it off.",
+   "url": "https://github.com/SiteQ8/Miyar",
+   "homepage": "https://miyar.3li.info/",
    "stars": 0,
    "forks": 0,
    "language": "JavaScript",
-   "created": "2026-09-24T08:20:07Z",
-   "pushed": "2026-12-23T08:54:46Z",
+   "created": "2026-09-28T07:06:08Z",
+   "pushed": "2026-12-24T10:05:48Z",
    "topics": [
     "arabic",
-    "cis-controls",
-    "cybersecurity",
-    "design-patterns",
-    "iso27001",
-    "nist"
+    "banking",
+    "checklist",
+    "compliance",
+    "corf",
+    "kuwait"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "Soor",
-   "description": "An app that scans a home network. It finds the devices, reads their open ports, shows what is exposed to the internet and explains each fix in Arabic and English.",
-   "url": "https://github.com/SiteQ8/Soor",
-   "homepage": "https://soor.3li.info/",
-   "stars": 1,
+   "name": "Sadu",
+   "description": "Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.",
+   "url": "https://github.com/SiteQ8/Sadu",
+   "homepage": "https://sadu.3li.info/",
+   "stars": 0,
    "forks": 0,
-   "language": "Kotlin",
-   "created": "2026-09-24T18:53:48Z",
-   "pushed": "2026-12-23T08:54:44Z",
+   "language": "JavaScript",
+   "created": "2026-09-27T19:42:54Z",
+   "pushed": "2026-12-24T09:43:28Z",
    "topics": [
-    "android",
     "arabic",
-    "camera-security",
-    "home-network",
-    "ios",
-    "iot-security"
+    "bilingual",
+    "cbk",
+    "compliance",
+    "corf",
+    "crosswalk"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SiteQ8",
+   "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
+   "url": "https://github.com/SiteQ8/SiteQ8",
+   "homepage": "https://github.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-09T05:31:07Z",
+   "pushed": "2026-12-24T09:42:56Z",
+   "topics": [
+    "arabic",
+    "cybersecurity",
+    "gcc",
+    "kuwait",
+    "portfolio",
+    "security-tools"
    ],
    "fork": false,
    "archived": false
@@ -331,7 +187,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-09-03T09:13:37Z",
-   "pushed": "2026-12-23T08:54:41Z",
+   "pushed": "2026-12-24T09:05:45Z",
    "topics": [
     "cbom",
     "cryptography",
@@ -344,64 +200,615 @@
    "archived": false
   },
   {
-   "name": "Nokhatha",
-   "description": "Nokhatha reminds you to look after your home and car and to renew subscriptions and documents, on dates set by the seasons of the Arabian Gulf.",
-   "url": "https://github.com/SiteQ8/Nokhatha",
-   "homepage": "https://nokhatha.3li.info/",
+   "name": "Kuwait-NBCC",
+   "description": "A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.",
+   "url": "https://github.com/SiteQ8/Kuwait-NBCC",
+   "homepage": "https://knbcc.3li.info/",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-03T10:09:55Z",
+   "pushed": "2026-12-24T08:22:12Z",
+   "topics": [
+    "arabic",
+    "cis-controls",
+    "compliance",
+    "cybersecurity",
+    "grc",
+    "iso27001"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Markaz",
+   "description": "Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.",
+   "url": "https://github.com/SiteQ8/Markaz",
+   "homepage": "https://siteq8.github.io/Markaz/",
    "stars": 0,
    "forks": 0,
-   "language": "Kotlin",
-   "created": "2026-09-25T14:42:52Z",
-   "pushed": "2026-12-23T08:54:39Z",
+   "language": "HTML",
+   "created": "2026-09-04T09:53:46Z",
+   "pushed": "2026-12-24T07:32:16Z",
+   "topics": [
+    "arabic",
+    "bilingual",
+    "compliance",
+    "cybersecurity",
+    "gcc",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Rawshan",
+   "description": "Rawshan is a working register for Saudi Arabia’s Essential Cybersecurity Controls. You assess each control and see what is left to do.",
+   "url": "https://github.com/SiteQ8/Rawshan",
+   "homepage": "https://rawshan.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-27T14:14:21Z",
+   "pushed": "2026-12-24T07:32:10Z",
+   "topics": [
+    "arabic",
+    "compliance",
+    "cybersecurity",
+    "ecc",
+    "essential-cybersecurity-controls",
+    "grc"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "digital-inventory",
+   "description": "A tool for a family to list its accounts and devices, who receives each one and where the way in is kept. It prints a sheet to keep with the will and a guide for the first days.",
+   "url": "https://github.com/SiteQ8/digital-inventory",
+   "homepage": "https://siteq8.github.io/digital-inventory/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-11-12T16:18:17Z",
+   "pushed": "2026-12-24T07:30:36Z",
+   "topics": [
+    "arabic",
+    "digital-legacy",
+    "family",
+    "kuwait",
+    "offline-first",
+    "privacy"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Tawash",
+   "description": "Tawash is a threat intelligence tool that searches for the registered domains that imitate one you name, for people in Kuwait who protect an organisation’s name and its customers.",
+   "url": "https://github.com/SiteQ8/Tawash",
+   "homepage": "https://tawash.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-25T09:43:19Z",
+   "pushed": "2026-12-24T07:30:32Z",
+   "topics": [
+    "arabic",
+    "brand-protection",
+    "cybersquatting",
+    "dns",
+    "domain-squatting",
+    "homoglyph"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Senyar",
+   "description": "Senyar is a working register for organisations that apply Qatar’s National Information Assurance Standard. It holds every control in Arabic and English.",
+   "url": "https://github.com/SiteQ8/Senyar",
+   "homepage": "https://senyar.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-27T09:30:12Z",
+   "pushed": "2026-12-24T07:30:28Z",
+   "topics": [
+    "arabic",
+    "compliance",
+    "grc",
+    "information-assurance",
+    "iso27001",
+    "mcp-server"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SecureArch",
+   "description": "SecureArch is a drawing board in the browser for anyone planning a system. Place the components in their zones and connect them, and it lists the threats they face and writes a risk report.",
+   "url": "https://github.com/SiteQ8/SecureArch",
+   "homepage": "https://siteq8.github.io/SecureArch/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-03-06T00:56:50Z",
+   "pushed": "2026-12-24T07:13:28Z",
+   "topics": [
+    "architecture",
+    "architectures",
+    "security",
+    "security-architecture",
+    "stride",
+    "threat-modeling"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Najjab",
+   "description": "Najjab is a guide to the first hours of a cyber incident in the Gulf. It tells you who to notify, by when, and what to do before and after.",
+   "url": "https://github.com/SiteQ8/Najjab",
+   "homepage": "https://najjab.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-10-02T15:28:13Z",
+   "pushed": "2026-12-24T07:12:13Z",
    "topics": [
     "arabic",
     "bahrain",
-    "car-maintenance",
+    "breach-notification",
+    "cybersecurity",
     "gcc",
-    "gulf",
-    "home-maintenance"
+    "incident-response"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "ics-iot-ot-framework",
-   "description": "Twenty controls, a checklist of 64 lines and a step-by-step guide for a SCADA server, written so that the people who secure a plant can copy them into its own standard. Two small Python tools help to fill the checklist.",
-   "url": "https://github.com/SiteQ8/ics-iot-ot-framework",
-   "homepage": "https://github.3li.info/ics-iot-ot-framework/",
+   "name": "Asli",
+   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
+   "url": "https://github.com/SiteQ8/Asli",
+   "homepage": "https://asli.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-23T13:30:26Z",
+   "pushed": "2026-12-24T06:05:32Z",
+   "topics": [
+    "anti-fraud",
+    "arabic",
+    "bilingual",
+    "certificate-transparency",
+    "kuwait",
+    "open-data"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "LLM-DFIR",
+   "description": "LLM-DFIR is for the digital investigator. It finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case.",
+   "url": "https://github.com/SiteQ8/LLM-DFIR",
+   "homepage": "https://siteq8.github.io/LLM-DFIR/",
+   "stars": 14,
+   "forks": 1,
+   "language": "Python",
+   "created": "2026-04-07T12:40:00Z",
+   "pushed": "2026-12-23T18:39:30Z",
+   "topics": [
+    "ai-security",
+    "dfir",
+    "forensics",
+    "incident-response",
+    "llm",
+    "mcp"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "barq",
+   "description": "barq: The AWS Cloud Post Exploitation framework!",
+   "url": "https://github.com/SiteQ8/barq",
+   "homepage": null,
    "stars": 0,
    "forks": 0,
    "language": "Python",
-   "created": "2026-03-04T07:07:20Z",
-   "pushed": "2026-12-23T08:54:36Z",
+   "created": "2019-09-02T19:50:08Z",
+   "pushed": "2026-12-23T17:39:00Z",
+   "topics": [],
+   "fork": true,
+   "archived": false
+  },
+  {
+   "name": "PublicEye",
+   "description": "PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organisation the way a stranger does.",
+   "url": "https://github.com/SiteQ8/PublicEye",
+   "homepage": "https://siteq8.github.io/PublicEye/",
+   "stars": 5,
+   "forks": 1,
+   "language": "Python",
+   "created": "2026-03-09T11:43:05Z",
+   "pushed": "2026-12-23T17:01:56Z",
    "topics": [
-    "checklist",
-    "hardening",
-    "ics",
-    "ics-security",
-    "iot",
-    "ot"
+    "certstream",
+    "cryptocurrency",
+    "cybersecurity",
+    "dark-web",
+    "dns",
+    "email-osint"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "ics-iot-ot-hardening",
-   "description": "A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.",
-   "url": "https://github.com/SiteQ8/ics-iot-ot-hardening",
-   "homepage": "https://siteq8.github.io/ics-iot-ot-hardening/gui/",
-   "stars": 17,
-   "forks": 3,
-   "language": "Python",
-   "created": "2025-10-01T04:59:23Z",
-   "pushed": "2026-12-23T08:54:34Z",
+   "name": "phishing",
+   "description": "Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
+   "url": "https://github.com/SiteQ8/phishing",
+   "homepage": "https://siteq8.github.io/phishing/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-11-25T09:37:53Z",
+   "pushed": "2026-12-23T17:01:53Z",
    "topics": [
-    "ics",
-    "ics-security",
-    "iot",
-    "iot-security",
-    "ot",
-    "ot-security"
+    "brand-protection",
+    "certificate-transparency",
+    "newly-registered-domains",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "PhishWatch",
+   "description": "PhishWatch follows the public certificate logs, keeps the names that carry a brand you watch and gives each one a risk score from 0 to 100.",
+   "url": "https://github.com/SiteQ8/PhishWatch",
+   "homepage": "https://siteq8.github.io/PhishWatch/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2025-09-26T15:38:41Z",
+   "pushed": "2026-12-23T16:11:39Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "phishing",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ArabWatch",
+   "description": "A page for anyone who follows more than one Arabic channel at a time. It shows up to nine of them together from YouTube, with the latest news, the weather in Kuwait and exchange rates.",
+   "url": "https://github.com/SiteQ8/ArabWatch",
+   "homepage": "https://siteq8.github.io/ArabWatch/",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-24T10:02:17Z",
+   "pushed": "2026-12-23T13:45:43Z",
+   "topics": [
+    "arabic",
+    "arabic-tv",
+    "bahrain",
+    "dashboard",
+    "gulf",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Qassas",
+   "description": "Qassas is a course in digital forensics for students, new analysts and IT teams in Kuwait and the Gulf, with labs, a practice case and a toolkit.",
+   "url": "https://github.com/SiteQ8/Qassas",
+   "homepage": "https://qassas.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-10-11T13:12:21Z",
+   "pushed": "2026-12-23T13:21:01Z",
+   "topics": [
+    "arabic",
+    "dfir",
+    "digital-forensics",
+    "incident-response",
+    "kuwait",
+    "training"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ThreatMapper",
+   "description": "ThreatMapper Pro is a Python tool that runs nmap on your network, puts the hosts in order of risk, and says where the points of each host came from.",
+   "url": "https://github.com/SiteQ8/ThreatMapper",
+   "homepage": "https://github.3li.info/threatmapper/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-09-26T10:58:50Z",
+   "pushed": "2026-12-23T13:18:37Z",
+   "topics": [
+    "network-security",
+    "nmap",
+    "python",
+    "risk-assessment",
+    "vulnerability-management"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SC-100",
+   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
+   "url": "https://github.com/SiteQ8/SC-100",
+   "homepage": "https://siteq8.github.io/SC-100/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-08T06:16:42Z",
+   "pushed": "2026-12-23T13:18:16Z",
+   "topics": [
+    "azure-security",
+    "certification",
+    "cybersecurity-architect",
+    "defender",
+    "exam-prep",
+    "mct"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "HardHat",
+   "description": "HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.",
+   "url": "https://github.com/SiteQ8/HardHat",
+   "homepage": "https://siteq8.github.io/HardHat/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-09T08:49:01Z",
+   "pushed": "2026-12-23T13:13:42Z",
+   "topics": [
+    "audit",
+    "bash",
+    "centos",
+    "cis-benchmark",
+    "compliance",
+    "cybersecurity"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWT5h13ld",
+   "description": "KWT5H13LD is a command-line tool that checks a Linux server, its network and its cloud accounts in 30 modules, and reports what needs a look without changing any setting.",
+   "url": "https://github.com/SiteQ8/KWT5h13ld",
+   "homepage": "https://github.3li.info/kwt5h13ld/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-08T10:53:23Z",
+   "pushed": "2026-12-23T13:11:42Z",
+   "topics": [
+    "blueteam",
+    "cloud-security",
+    "cybersecurity",
+    "kuwait",
+    "linux",
+    "security-audit"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "security-architecture-motion-lab",
+   "description": "Eleven animated scenes for anyone who explains security architecture or is learning it. They show what a request or an attack meets at a trust boundary. Five blueprints and a list for reviewing a design come with them.",
+   "url": "https://github.com/SiteQ8/security-architecture-motion-lab",
+   "homepage": "https://siteq8.github.io/security-architecture-motion-lab/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-07T09:44:14Z",
+   "pushed": "2026-12-23T13:11:41Z",
+   "topics": [
+    "animation",
+    "education",
+    "security-architecture",
+    "zero-trust"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cvedb-api-dashboard",
+   "description": "CVEDB API Dashboard shows a security team the devices in Kuwait that Shodan sees from the internet, with the known vulnerabilities recorded for each.",
+   "url": "https://github.com/SiteQ8/cvedb-api-dashboard",
+   "homepage": "https://siteq8.github.io/cvedb-api-dashboard/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2024-09-11T09:52:16Z",
+   "pushed": "2026-12-23T13:11:37Z",
+   "topics": [
+    "cve",
+    "cvedb",
+    "dashboard",
+    "kuwait",
+    "shodan",
+    "vulnerabilities"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "PhishBOT",
+   "description": "PhishBOT checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot.",
+   "url": "https://github.com/SiteQ8/PhishBOT",
+   "homepage": "https://github.3li.info/phishbot/",
+   "stars": 0,
+   "forks": 1,
+   "language": "JavaScript",
+   "created": "2026-03-08T19:31:43Z",
+   "pushed": "2026-12-23T13:11:30Z",
+   "topics": [
+    "bot",
+    "phishing",
+    "phishing-detection",
+    "rest-api",
+    "telegram-bot"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "LANEye",
+   "description": "LANEye watches one subnet. It lists the hosts that answer, keeps what it has seen in a local database, and sends a message when a new one appears or a known one stops answering.",
+   "url": "https://github.com/SiteQ8/LANEye",
+   "homepage": "https://siteq8.github.io/LANEye/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-10-18T12:32:52Z",
+   "pushed": "2026-12-23T13:11:22Z",
+   "topics": [
+    "lan",
+    "network",
+    "network-security",
+    "scan",
+    "scanner",
+    "self-hosted"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "secureops-compass",
+   "description": "SecureOps Compass scores how an organisation is protected from 26 answers about its network, identity, privileged access, Unix servers, software delivery and governance, and says what to fix first.",
+   "url": "https://github.com/SiteQ8/secureops-compass",
+   "homepage": "https://github.3li.info/secureops-compass/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-03-08T13:49:59Z",
+   "pushed": "2026-12-23T13:09:13Z",
+   "topics": [
+    "governance",
+    "python",
+    "security-assessment",
+    "security-posture"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KW-OS",
+   "description": "A directory of the projects that developers in Kuwait have published on GitHub, for anyone who wants to learn from them or see who works on what.",
+   "url": "https://github.com/SiteQ8/KW-OS",
+   "homepage": "https://siteq8.github.io/KW-OS/",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-09T00:31:06Z",
+   "pushed": "2026-12-23T13:07:13Z",
+   "topics": [
+    "arabic",
+    "awesome-list",
+    "boursa",
+    "catalog",
+    "cis",
+    "ciso"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "scam-game",
+   "description": "Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away.",
+   "url": "https://github.com/SiteQ8/scam-game",
+   "homepage": "https://siteq8.github.io/scam-game/",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "created": "2026-10-23T12:44:14Z",
+   "pushed": "2026-12-23T12:43:09Z",
+   "topics": [
+    "arabic",
+    "game",
+    "kuwait",
+    "phishing",
+    "scam-detection",
+    "security-awareness"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Zad",
+   "description": "Zad is an index of cybersecurity tools and places to learn, arranged by what you came to do, for people starting out and for those after one particular tool.",
+   "url": "https://github.com/SiteQ8/Zad",
+   "homepage": "https://siteq8.github.io/Zad/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-07T06:14:34Z",
+   "pushed": "2026-12-23T12:30:34Z",
+   "topics": [
+    "awesome-list",
+    "bilingual",
+    "blue-team",
+    "ctf",
+    "cybersecurity",
+    "grc"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Wain",
+   "description": "Wain is a demo of an app where parents in Kuwait look for a nursery, a summer club, an activity or a babysitter and book it, with an admin panel that approves or rejects the requests.",
+   "url": "https://github.com/SiteQ8/Wain",
+   "homepage": "https://siteq8.github.io/Wain/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Dart",
+   "created": "2026-03-28T02:07:19Z",
+   "pushed": "2026-12-23T12:28:45Z",
+   "topics": [
+    "activities",
+    "arabic",
+    "babysitter",
+    "bilingual",
+    "booking",
+    "education"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Wa3i",
+   "description": "An awareness site in Arabic for people who do not work in technology. It has short guides that protect accounts, money and family, a quiz on scam messages, and materials for October.",
+   "url": "https://github.com/SiteQ8/Wa3i",
+   "homepage": "https://siteq8.github.io/Wa3i/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-01T13:43:22Z",
+   "pushed": "2026-12-23T12:28:41Z",
+   "topics": [
+    "arabic",
+    "awareness",
+    "cybersecurity",
+    "cybersecurity-awareness-month",
+    "documentation",
+    "gulf"
    ],
    "fork": false,
    "archived": false
@@ -415,7 +822,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-03-04T07:34:29Z",
-   "pushed": "2026-12-23T08:41:38Z",
+   "pushed": "2026-12-23T12:28:36Z",
    "topics": [
     "cybersecurity",
     "penetration-testing",
@@ -423,6 +830,109 @@
     "python",
     "vulnerability-scanner",
     "web-security"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "TLSGuard",
+   "description": "TLSGuard connects to a server, looks at how its TLS is set, and grades it from A+ to F with the reasons and what to change.",
+   "url": "https://github.com/SiteQ8/TLSGuard",
+   "homepage": "https://github.3li.info/tlsguard/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-08-29T20:25:46Z",
+   "pushed": "2026-12-23T12:28:32Z",
+   "topics": [
+    "appsec",
+    "certificate",
+    "cli",
+    "devsecops",
+    "hardening",
+    "monitoring"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "tls-cert-expiry-radar",
+   "description": "TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left.",
+   "url": "https://github.com/SiteQ8/tls-cert-expiry-radar",
+   "homepage": "https://siteq8.github.io/tls-cert-expiry-radar/",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-19T07:25:18Z",
+   "pushed": "2026-12-23T12:28:28Z",
+   "topics": [
+    "certificate",
+    "radar",
+    "ssl",
+    "ssl-certificate",
+    "ssl-certificates",
+    "tls"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Tayyar",
+   "description": "Tayyar runs on your own machine, reads the public Certificate Transparency logs and shows a security team each new domain that imitates its brands.",
+   "url": "https://github.com/SiteQ8/Tayyar",
+   "homepage": "https://tayyar.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-25T09:31:59Z",
+   "pushed": "2026-12-23T12:28:21Z",
+   "topics": [
+    "arabic",
+    "brand-protection",
+    "certificate-transparency",
+    "homoglyph",
+    "kuwait",
+    "nodejs"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "sp",
+   "description": "A page in Arabic and English about Spread the Passion, a Kuwaiti not-for-profit, with its programs, the institutions it has worked with and a direct way to volunteer.",
+   "url": "https://github.com/SiteQ8/sp",
+   "homepage": "https://siteq8.github.io/sp/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-06-03T11:19:20Z",
+   "pushed": "2026-12-23T12:28:11Z",
+   "topics": [
+    "bilingual",
+    "kuwait",
+    "nonprofit",
+    "volunteering"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Soor",
+   "description": "An app that scans a home network. It finds the devices, reads their open ports, shows what is exposed to the internet and explains each fix in Arabic and English.",
+   "url": "https://github.com/SiteQ8/Soor",
+   "homepage": "https://soor.3li.info/",
+   "stars": 1,
+   "forks": 0,
+   "language": "Kotlin",
+   "created": "2026-09-24T18:53:48Z",
+   "pushed": "2026-12-23T12:28:08Z",
+   "topics": [
+    "android",
+    "arabic",
+    "camera-security",
+    "home-network",
+    "ios",
+    "iot-security"
    ],
    "fork": false,
    "archived": false
@@ -436,13 +946,93 @@
    "forks": 0,
    "language": null,
    "created": "2025-11-25T06:14:37Z",
-   "pushed": "2026-12-23T08:41:35Z",
+   "pushed": "2026-12-23T12:28:03Z",
    "topics": [
     "awesome-list",
     "blue-team",
     "open-source",
     "security-operations",
     "soc"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SiteQ8-CyberToolkit",
+   "description": "SiteQ8 CyberToolkit is eleven command-line checks for a domain, a server or a log, each a Bash script of its own behind one menu.",
+   "url": "https://github.com/SiteQ8/SiteQ8-CyberToolkit",
+   "homepage": "https://github.3li.info/siteq8-cybertoolkit/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-04T06:34:08Z",
+   "pushed": "2026-12-23T12:27:59Z",
+   "topics": [
+    "bash",
+    "linux",
+    "log-analysis",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ShadowPulse",
+   "description": "ShadowPulse is one Bash script for the first look at a Linux machine after an incident. It saves what disappears first, looks for traces of an intruder, and writes a report with a hash for every file it kept.",
+   "url": "https://github.com/SiteQ8/ShadowPulse",
+   "homepage": "https://siteq8.github.io/ShadowPulse/",
+   "stars": 1,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-09T13:40:39Z",
+   "pushed": "2026-12-23T12:27:14Z",
+   "topics": [
+    "bash",
+    "blue-team",
+    "chain-of-custody",
+    "cybersecurity",
+    "dfir",
+    "evidence-collection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Shabakah",
+   "description": "Shabakah is a practice lab for students of network security. It runs on their own machine, they enter it over SSH, and a guide takes them through the lessons and checks their answers.",
+   "url": "https://github.com/SiteQ8/Shabakah",
+   "homepage": "https://shabakah.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-09-14T06:23:39Z",
+   "pushed": "2026-12-23T12:27:10Z",
+   "topics": [
+    "arabic",
+    "bilingual",
+    "capture-the-flag",
+    "ctf",
+    "cybersecurity",
+    "docker"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "sentinel-studio",
+   "description": "Sentinel Studio is a register in the browser for whoever carries out a security assessment. Each finding goes in with its evidence and its owner, and the report prints from the same page.",
+   "url": "https://github.com/SiteQ8/sentinel-studio",
+   "homepage": "https://siteq8.github.io/sentinel-studio/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-07T08:32:16Z",
+   "pushed": "2026-12-23T12:26:56Z",
+   "topics": [
+    "client-side",
+    "findings",
+    "reporting",
+    "security-assessment"
    ],
    "fork": false,
    "archived": false
@@ -456,7 +1046,7 @@
    "forks": 0,
    "language": null,
    "created": "2026-01-13T05:28:05Z",
-   "pushed": "2026-12-23T08:41:32Z",
+   "pushed": "2026-12-23T12:26:52Z",
    "topics": [
     "board-reporting",
     "chartjs",
@@ -477,7 +1067,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2025-10-16T18:39:26Z",
-   "pushed": "2026-12-23T08:41:29Z",
+   "pushed": "2026-12-23T12:26:40Z",
    "topics": [
     "banking",
     "cloud-security",
@@ -490,121 +1080,21 @@
    "archived": false
   },
   {
-   "name": "scam-game",
-   "description": "Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away.",
-   "url": "https://github.com/SiteQ8/scam-game",
-   "homepage": "https://siteq8.github.io/scam-game/",
+   "name": "secure-api-service",
+   "description": "A small API whose security can be read from top to bottom, with signing in, tokens, roles and limits, and a test that attacks each control.",
+   "url": "https://github.com/SiteQ8/secure-api-service",
+   "homepage": "https://github.3li.info/secure-api-service/",
    "stars": 0,
    "forks": 0,
-   "language": "TypeScript",
-   "created": "2026-10-23T12:44:14Z",
-   "pushed": "2026-12-23T08:41:26Z",
+   "language": "Python",
+   "created": "2025-10-03T21:17:25Z",
+   "pushed": "2026-12-23T12:26:36Z",
    "topics": [
-    "arabic",
-    "game",
-    "kuwait",
-    "phishing",
-    "scam-detection",
-    "security-awareness"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "phishing",
-   "description": "Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
-   "url": "https://github.com/SiteQ8/phishing",
-   "homepage": "https://siteq8.github.io/phishing/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-11-25T09:37:53Z",
-   "pushed": "2026-12-23T08:41:23Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "newly-registered-domains",
-    "phishing-detection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "tls-cert-expiry-radar",
-   "description": "TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left.",
-   "url": "https://github.com/SiteQ8/tls-cert-expiry-radar",
-   "homepage": "https://siteq8.github.io/tls-cert-expiry-radar/",
-   "stars": 2,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-19T07:25:18Z",
-   "pushed": "2026-12-23T08:41:22Z",
-   "topics": [
-    "certificate",
-    "radar",
-    "ssl",
-    "ssl-certificate",
-    "ssl-certificates",
-    "tls"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "sentinel-studio",
-   "description": "Sentinel Studio is a register in the browser for whoever carries out a security assessment. Each finding goes in with its evidence and its owner, and the report prints from the same page.",
-   "url": "https://github.com/SiteQ8/sentinel-studio",
-   "homepage": "https://siteq8.github.io/sentinel-studio/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-07T08:32:16Z",
-   "pushed": "2026-12-23T08:41:20Z",
-   "topics": [
-    "client-side",
-    "findings",
-    "reporting",
-    "security-assessment"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "m365-pci-pan-hunt",
-   "description": "Queries in KQL that look for card numbers in the logs of Microsoft Defender: in a subject line, a file name, a link or a command line. A number passes through these places and nobody counts them as card data.",
-   "url": "https://github.com/SiteQ8/m365-pci-pan-hunt",
-   "homepage": "https://github.3li.info/m365-pci-pan-hunt/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-09-28T11:55:21Z",
-   "pushed": "2026-12-23T08:41:17Z",
-   "topics": [
-    "azure",
-    "defender",
-    "kql-threathunting",
-    "m365",
-    "microsoft",
-    "pci"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "security-architecture-motion-lab",
-   "description": "Eleven animated scenes for anyone who explains security architecture or is learning it. They show what a request or an attack meets at a trust boundary. Five blueprints and a list for reviewing a design come with them.",
-   "url": "https://github.com/SiteQ8/security-architecture-motion-lab",
-   "homepage": "https://siteq8.github.io/security-architecture-motion-lab/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-07T09:44:14Z",
-   "pushed": "2026-12-23T08:41:17Z",
-   "topics": [
-    "animation",
+    "api-security",
+    "authentication",
     "education",
-    "security-architecture",
-    "zero-trust"
+    "rate-limiting",
+    "secure-coding"
    ],
    "fork": false,
    "archived": false
@@ -618,526 +1108,12 @@
    "forks": 0,
    "language": null,
    "created": "2025-10-18T15:11:37Z",
-   "pushed": "2026-12-23T08:41:14Z",
+   "pushed": "2026-12-23T12:26:33Z",
    "topics": [
     "ciso",
     "dashboard",
     "secops",
     "soc"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "help-eworldq8",
-   "description": "A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause.",
-   "url": "https://github.com/SiteQ8/help-eworldq8",
-   "homepage": "https://help.eworldq8.com/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-18T07:25:48Z",
-   "pushed": "2026-12-23T08:41:14Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "guides",
-    "help",
-    "troubleshooting"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "sama-csf-assessment",
-   "description": "Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum.",
-   "url": "https://github.com/SiteQ8/sama-csf-assessment",
-   "homepage": "https://siteq8.github.io/sama-csf-assessment/",
-   "stars": 4,
-   "forks": 2,
-   "language": null,
-   "created": "2025-11-16T05:03:16Z",
-   "pushed": "2026-12-23T08:41:11Z",
-   "topics": [
-    "arabic",
-    "assessment-tool",
-    "bilingual",
-    "cis-controls",
-    "compliance",
-    "cybersecurity"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "field-manual",
-   "description": "Field Manual is a command reference for blue and red teams, in the browser and in the terminal, and it works without a connection.",
-   "url": "https://github.com/SiteQ8/field-manual",
-   "homepage": "https://siteq8.github.io/field-manual/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-05T22:47:20Z",
-   "pushed": "2026-12-23T08:41:10Z",
-   "topics": [
-    "blueteam",
-    "blueteaming",
-    "blueteamingtools",
-    "cybersecurity",
-    "pentesting",
-    "redteam"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "osint",
-   "description": "OSINT is a practice console where you follow a suspicious name through its certificate, registration, address and mailbox, and see which public source gives each answer.",
-   "url": "https://github.com/SiteQ8/osint",
-   "homepage": "https://siteq8.github.io/osint/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-11-25T06:00:41Z",
-   "pushed": "2026-12-23T08:41:08Z",
-   "topics": [
-    "certificate-transparency",
-    "investigation",
-    "osint",
-    "phishing",
-    "training"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "domain-squatting",
-   "description": "Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how.",
-   "url": "https://github.com/SiteQ8/domain-squatting",
-   "homepage": "https://siteq8.github.io/domain-squatting/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-11-25T06:18:30Z",
-   "pushed": "2026-12-23T08:41:07Z",
-   "topics": [
-    "brand-protection",
-    "cybersecurity",
-    "domain-squatting",
-    "phishing-detection",
-    "typosquatting"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "mgh-900-github-foundations",
-   "description": "The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.",
-   "url": "https://github.com/SiteQ8/mgh-900-github-foundations",
-   "homepage": "https://siteq8.github.io/mgh-900-github-foundations/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-09-08T05:45:42Z",
-   "pushed": "2026-12-23T08:41:06Z",
-   "topics": [
-    "course-materials",
-    "education",
-    "git",
-    "github",
-    "github-foundations",
-    "version-control"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cyberstrategy-workbench",
-   "description": "Five worksheets for the person who leads security in an organisation, from the first 90 days to the brief that goes to the board.",
-   "url": "https://github.com/SiteQ8/cyberstrategy-workbench",
-   "homepage": "https://siteq8.github.io/cyberstrategy-workbench/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-03-05T10:10:47Z",
-   "pushed": "2026-12-23T08:41:02Z",
-   "topics": [
-    "ciso",
-    "cybersecurity",
-    "governance",
-    "leaders",
-    "security-strategy",
-    "strategy"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "hardnix",
-   "description": "HardNix is a Bash script that reads the settings of a Linux host, holds them against 107 checks and gives the host a score out of 100. It changes nothing on the host.",
-   "url": "https://github.com/SiteQ8/hardnix",
-   "homepage": "https://siteq8.github.io/hardnix/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-04T14:11:03Z",
-   "pushed": "2026-12-23T08:41:01Z",
-   "topics": [
-    "audit",
-    "bash",
-    "cis-benchmark",
-    "hardening",
-    "linux",
-    "pentest"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "ctf-notes",
-   "description": "CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.",
-   "url": "https://github.com/SiteQ8/ctf-notes",
-   "homepage": "https://siteq8.github.io/ctf-notes/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-10-26T19:18:45Z",
-   "pushed": "2026-12-23T08:40:59Z",
-   "topics": [
-    "blueteam",
-    "blueteam-tools",
-    "blueteaming",
-    "ctf",
-    "ctf-tools",
-    "cyber"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "duaarepo",
-   "description": "Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one.",
-   "url": "https://github.com/SiteQ8/duaarepo",
-   "homepage": "https://siteq8.github.io/duaarepo/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-03-09T00:11:06Z",
-   "pushed": "2026-12-23T08:40:58Z",
-   "topics": [
-    "adhkar",
-    "arabic",
-    "bilingual",
-    "bukhari",
-    "dark-mode",
-    "dhikr"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cisdash",
-   "description": "A dashboard for an organisation with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework.",
-   "url": "https://github.com/SiteQ8/cisdash",
-   "homepage": "https://siteq8.github.io/cisdash/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-08T07:10:09Z",
-   "pushed": "2026-12-23T08:40:57Z",
-   "topics": [
-    "cis",
-    "cybersecurity",
-    "cybersecurity-tools",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "daily-ayah",
-   "description": "Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read.",
-   "url": "https://github.com/SiteQ8/daily-ayah",
-   "homepage": "https://siteq8.github.io/daily-ayah/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-11-03T08:12:29Z",
-   "pushed": "2026-12-23T08:40:55Z",
-   "topics": [
-    "arabic",
-    "ayah",
-    "bilingual",
-    "daily-ayah",
-    "dark-mode",
-    "gcc"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cis-controls-tool",
-   "description": "A browser tool for the leader of a security program. Mark how far each CIS Control has come, and what is left becomes a plan in phases with dates.",
-   "url": "https://github.com/SiteQ8/cis-controls-tool",
-   "homepage": "https://siteq8.github.io/cis-controls-tool/",
-   "stars": 1,
-   "forks": 0,
-   "language": null,
-   "created": "2025-11-17T04:51:17Z",
-   "pushed": "2026-12-23T08:40:52Z",
-   "topics": [
-    "cis-controls",
-    "cybersecurity",
-    "cybersecurity-tools",
-    "information-security",
-    "informationsecurity"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "ciso-executive-dashboard",
-   "description": "CISO Executive Dashboard is a list of 32 security measures for senior management, in eight sections, with how each one is worked out and where its figures come from.",
-   "url": "https://github.com/SiteQ8/ciso-executive-dashboard",
-   "homepage": "https://github.3li.info/ciso-executive-dashboard/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-10-17T16:49:33Z",
-   "pushed": "2026-12-23T08:40:49Z",
-   "topics": [
-    "ciso",
-    "cybersecurity",
-    "governance",
-    "kpi",
-    "security-metrics"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cbk-corf-toolkit",
-   "description": "Thirty questions, in Arabic and English, that give a bank or a finance company a first idea of where it stands on the central bank’s resilience framework before the full assessment begins.",
-   "url": "https://github.com/SiteQ8/cbk-corf-toolkit",
-   "homepage": "https://siteq8.github.io/cbk-corf-toolkit/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-03-03T03:56:15Z",
-   "pushed": "2026-12-23T08:40:48Z",
-   "topics": [
-    "cbk",
-    "corf",
-    "cybersecurity",
-    "information-security",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cis-edu-tool",
-   "description": "A page for students and for teams new to the CIS Controls. It gives the question each control answers, the group you belong to and where the controls meet NIST CSF and ISO/IEC 27001.",
-   "url": "https://github.com/SiteQ8/cis-edu-tool",
-   "homepage": "https://siteq8.github.io/cis-edu-tool/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-11-17T07:29:21Z",
-   "pushed": "2026-12-23T08:40:46Z",
-   "topics": [
-    "cis",
-    "cyber-security",
-    "cybersec",
-    "cybersecurity",
-    "cybersecurity-education",
-    "cybersecurity-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cis-controls-platform",
-   "description": "A reference in English and Arabic that says what each CIS Control asks for and sets free tools and practical advice beside it.",
-   "url": "https://github.com/SiteQ8/cis-controls-platform",
-   "homepage": "https://siteq8.github.io/cis-controls-platform/",
-   "stars": 0,
-   "forks": 1,
-   "language": null,
-   "created": "2026-03-03T16:03:14Z",
-   "pushed": "2026-12-23T08:40:44Z",
-   "topics": [
-    "cis",
-    "cis-controls",
-    "cybersecurity",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Zad",
-   "description": "Zad is an index of cybersecurity tools and places to learn, arranged by what you came to do, for people starting out and for those after one particular tool.",
-   "url": "https://github.com/SiteQ8/Zad",
-   "homepage": "https://siteq8.github.io/Zad/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-07T06:14:34Z",
-   "pushed": "2026-12-23T08:40:44Z",
-   "topics": [
-    "awesome-list",
-    "bilingual",
-    "blue-team",
-    "ctf",
-    "cybersecurity",
-    "grc"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Tayyar",
-   "description": "Tayyar runs on your own machine, reads the public Certificate Transparency logs and shows a security team each new domain that imitates its brands.",
-   "url": "https://github.com/SiteQ8/Tayyar",
-   "homepage": "https://tayyar.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-25T09:31:59Z",
-   "pushed": "2026-12-23T08:40:42Z",
-   "topics": [
-    "arabic",
-    "brand-protection",
-    "certificate-transparency",
-    "homoglyph",
-    "kuwait",
-    "nodejs"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "arabic-cis-controls-repo",
-   "description": "Arabic CIS Controls explains two of the controls and the three implementation groups in Arabic, with a glossary of 45 terms, for people who apply the controls in Arabic.",
-   "url": "https://github.com/SiteQ8/arabic-cis-controls-repo",
-   "homepage": "https://github.3li.info/arabic-cis-controls-repo/en/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2025-10-02T05:59:22Z",
-   "pushed": "2026-12-23T08:40:40Z",
-   "topics": [
-    "arabic",
-    "cis-controls",
-    "compliance",
-    "cybersecurity",
-    "glossary"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Shabakah",
-   "description": "Shabakah is a practice lab for students of network security. It runs on their own machine, they enter it over SSH, and a guide takes them through the lessons and checks their answers.",
-   "url": "https://github.com/SiteQ8/Shabakah",
-   "homepage": "https://shabakah.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-09-14T06:23:39Z",
-   "pushed": "2026-12-23T08:40:36Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "capture-the-flag",
-    "ctf",
-    "cybersecurity",
-    "docker"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SecureArch",
-   "description": "SecureArch is a drawing board in the browser for anyone planning a system. Place the components in their zones and connect them, and it lists the threats they face and writes a risk report.",
-   "url": "https://github.com/SiteQ8/SecureArch",
-   "homepage": "https://siteq8.github.io/SecureArch/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-03-06T00:56:50Z",
-   "pushed": "2026-12-23T08:40:33Z",
-   "topics": [
-    "architecture",
-    "architectures",
-    "security",
-    "security-architecture",
-    "stride",
-    "threat-modeling"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "ShadowPulse",
-   "description": "ShadowPulse is one Bash script for the first look at a Linux machine after an incident. It saves what disappears first, looks for traces of an intruder, and writes a report with a hash for every file it kept.",
-   "url": "https://github.com/SiteQ8/ShadowPulse",
-   "homepage": "https://siteq8.github.io/ShadowPulse/",
-   "stars": 1,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-09T13:40:39Z",
-   "pushed": "2026-12-23T08:40:32Z",
-   "topics": [
-    "bash",
-    "blue-team",
-    "chain-of-custody",
-    "cybersecurity",
-    "dfir",
-    "evidence-collection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Sadu",
-   "description": "Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.",
-   "url": "https://github.com/SiteQ8/Sadu",
-   "homepage": "https://sadu.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T19:42:54Z",
-   "pushed": "2026-12-23T08:40:30Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "cbk",
-    "compliance",
-    "corf",
-    "crosswalk"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Rawshan",
-   "description": "Rawshan is a working register for Saudi Arabia’s Essential Cybersecurity Controls. You assess each control and see what is left to do.",
-   "url": "https://github.com/SiteQ8/Rawshan",
-   "homepage": "https://rawshan.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T14:14:21Z",
-   "pushed": "2026-12-23T08:40:25Z",
-   "topics": [
-    "arabic",
-    "compliance",
-    "cybersecurity",
-    "ecc",
-    "essential-cybersecurity-controls",
-    "grc"
    ],
    "fork": false,
    "archived": false
@@ -1151,7 +1127,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2025-09-26T17:29:24Z",
-   "pushed": "2026-12-23T08:40:25Z",
+   "pushed": "2026-12-23T12:26:28Z",
    "topics": [
     "python",
     "reporting",
@@ -1163,43 +1139,43 @@
    "archived": false
   },
   {
-   "name": "SC-100",
-   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
-   "url": "https://github.com/SiteQ8/SC-100",
-   "homepage": "https://siteq8.github.io/SC-100/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-23T08:40:23Z",
+   "name": "sama-csf-assessment",
+   "description": "Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum.",
+   "url": "https://github.com/SiteQ8/sama-csf-assessment",
+   "homepage": "https://siteq8.github.io/sama-csf-assessment/",
+   "stars": 4,
+   "forks": 2,
+   "language": null,
+   "created": "2025-11-16T05:03:16Z",
+   "pushed": "2026-12-23T12:26:11Z",
    "topics": [
-    "azure-security",
-    "certification",
-    "cybersecurity-architect",
-    "defender",
-    "exam-prep",
-    "mct"
+    "arabic",
+    "assessment-tool",
+    "bilingual",
+    "cis-controls",
+    "compliance",
+    "cybersecurity"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "Raed",
-   "description": "Raed is an Arabic register of published vulnerabilities. Every hour it reads what the CVE Program has published and writes a summary in Arabic for the people who manage vulnerabilities.",
-   "url": "https://github.com/SiteQ8/Raed",
-   "homepage": "https://cve.3li.info/",
+   "name": "S7aba",
+   "description": "S7aba looks at a cloud account the way someone who broke into it would. It is for testing an account you own, or one you have written permission to test.",
+   "url": "https://github.com/SiteQ8/S7aba",
+   "homepage": "https://github.3li.info/s7aba/",
    "stars": 0,
    "forks": 0,
-   "language": "HTML",
-   "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-23T08:40:22Z",
+   "language": "Shell",
+   "created": "2026-03-08T19:55:02Z",
+   "pushed": "2026-12-23T12:25:59Z",
    "topics": [
-    "cve",
-    "cve-scanning",
-    "cve-search",
-    "secure",
-    "security",
-    "security-audit"
+    "aws-security",
+    "azure-security",
+    "bash",
+    "bug-bounty",
+    "cloud-native",
+    "cloud-pentesting"
    ],
    "fork": false,
    "archived": false
@@ -1213,7 +1189,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-08-31T05:45:14Z",
-   "pushed": "2026-12-23T08:40:20Z",
+   "pushed": "2026-12-23T12:25:51Z",
    "topics": [
     "aws",
     "azure",
@@ -1226,64 +1202,40 @@
    "archived": false
   },
   {
-   "name": "Qassas",
-   "description": "Qassas is a course in digital forensics for students, new analysts and IT teams in Kuwait and the Gulf, with labs, a practice case and a toolkit.",
-   "url": "https://github.com/SiteQ8/Qassas",
-   "homepage": "https://qassas.3li.info/",
+   "name": "pythonpentools",
+   "description": "Python Pentools is a small set of scripts for the first step of a test, finding out what a site shows to anyone who asks: its address, its subdomains and its response headers.",
+   "url": "https://github.com/SiteQ8/pythonpentools",
+   "homepage": "https://github.3li.info/pythonpentools/",
    "stars": 0,
    "forks": 0,
    "language": "Python",
-   "created": "2026-10-11T13:12:21Z",
-   "pushed": "2026-12-23T08:40:17Z",
+   "created": "2020-04-02T14:35:42Z",
+   "pushed": "2026-12-23T12:25:12Z",
    "topics": [
-    "arabic",
-    "dfir",
-    "digital-forensics",
-    "incident-response",
-    "kuwait",
-    "training"
+    "education",
+    "python",
+    "reconnaissance",
+    "security-tools"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "PublicEye",
-   "description": "PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organisation the way a stranger does.",
-   "url": "https://github.com/SiteQ8/PublicEye",
-   "homepage": "https://siteq8.github.io/PublicEye/",
-   "stars": 5,
-   "forks": 1,
+   "name": "python_network",
+   "description": "Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain.",
+   "url": "https://github.com/SiteQ8/python_network",
+   "homepage": "https://github.3li.info/python_network/",
+   "stars": 0,
+   "forks": 0,
    "language": "Python",
-   "created": "2026-03-09T11:43:05Z",
-   "pushed": "2026-12-23T08:40:14Z",
+   "created": "2020-10-25T14:29:38Z",
+   "pushed": "2026-12-23T12:25:08Z",
    "topics": [
-    "certstream",
-    "cryptocurrency",
-    "cybersecurity",
-    "dark-web",
     "dns",
-    "email-osint"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "OpenICS-Atlas",
-   "description": "An atlas of eight protocols that run water, power, factories and buildings. It shows the people who protect them what each protocol lacks and how to make up for it.",
-   "url": "https://github.com/SiteQ8/OpenICS-Atlas",
-   "homepage": "https://siteq8.github.io/OpenICS-Atlas/",
-   "stars": 2,
-   "forks": 1,
-   "language": "TypeScript",
-   "created": "2025-10-19T12:14:44Z",
-   "pushed": "2026-12-23T08:40:10Z",
-   "topics": [
-    "bacnet",
-    "chartjs",
-    "cybersecurity",
-    "dnp3",
-    "hardening",
-    "ics"
+    "education",
+    "networking",
+    "python",
+    "telnet"
    ],
    "fork": false,
    "archived": false
@@ -1297,7 +1249,7 @@
    "forks": 0,
    "language": "PowerShell",
    "created": "2026-03-09T09:15:18Z",
-   "pushed": "2026-12-23T08:40:09Z",
+   "pushed": "2026-12-23T12:25:01Z",
    "topics": [
     "active-directory",
     "audit",
@@ -1310,19 +1262,58 @@
    "archived": false
   },
   {
-   "name": "OSINT-Tools",
-   "description": "OSINT Tools is a list of twelve sites for people starting out in open source intelligence or entering its competitions, some to learn from and some to look things up in.",
-   "url": "https://github.com/SiteQ8/OSINT-Tools",
-   "homepage": "https://github.3li.info/osint-tools/",
+   "name": "PhishHunter",
+   "description": "PhishHunter is a Python program that looks at a suspicious link from six sides and gives each side a score with its reasons.",
+   "url": "https://github.com/SiteQ8/PhishHunter",
+   "homepage": "https://github.3li.info/phishhunter/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-09-26T18:42:50Z",
+   "pushed": "2026-12-23T12:24:46Z",
+   "topics": [
+    "phishing",
+    "phishing-detection",
+    "python",
+    "url-scanner"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "passwordcracking",
+   "description": "Password Cracking is a page of notes on Hydra, a program that tries passwords one after another on a login. It holds 13 commands for ten kinds of service.",
+   "url": "https://github.com/SiteQ8/passwordcracking",
+   "homepage": "https://github.3li.info/passwordcracking/",
    "stars": 0,
    "forks": 0,
    "language": null,
-   "created": "2020-08-22T13:47:47Z",
-   "pushed": "2026-12-23T08:40:07Z",
+   "created": "2021-04-11T13:52:34Z",
+   "pushed": "2026-12-23T12:24:40Z",
    "topics": [
-    "awesome-list",
-    "osint",
-    "osint-resources"
+    "hydra",
+    "john-the-ripper",
+    "lab",
+    "password-security"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "owasp-top10-scanner",
+   "description": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
+   "url": "https://github.com/SiteQ8/owasp-top10-scanner",
+   "homepage": "https://github.3li.info/owasp-top10-scanner/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-09-26T18:01:07Z",
+   "pushed": "2026-12-23T12:24:37Z",
+   "topics": [
+    "cybersecurity",
+    "open-source",
+    "owasp",
+    "owasp-top-10"
    ],
    "fork": false,
    "archived": false
@@ -1336,13 +1327,114 @@
    "forks": 0,
    "language": "Shell",
    "created": "2026-03-07T23:43:22Z",
-   "pushed": "2026-12-23T08:40:07Z",
+   "pushed": "2026-12-23T12:24:33Z",
    "topics": [
     "cybersecurity",
     "ics",
     "ics-security",
     "iot",
     "ot"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "OSINT-Tools",
+   "description": "OSINT Tools is a list of twelve sites for people starting out in open source intelligence or entering its competitions, some to learn from and some to look things up in.",
+   "url": "https://github.com/SiteQ8/OSINT-Tools",
+   "homepage": "https://github.3li.info/osint-tools/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2020-08-22T13:47:47Z",
+   "pushed": "2026-12-23T12:24:30Z",
+   "topics": [
+    "awesome-list",
+    "osint",
+    "osint-resources"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "osint",
+   "description": "OSINT is a practice console where you follow a suspicious name through its certificate, registration, address and mailbox, and see which public source gives each answer.",
+   "url": "https://github.com/SiteQ8/osint",
+   "homepage": "https://siteq8.github.io/osint/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2025-11-25T06:00:41Z",
+   "pushed": "2026-12-23T12:24:27Z",
+   "topics": [
+    "certificate-transparency",
+    "investigation",
+    "osint",
+    "phishing",
+    "training"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "openshift",
+   "description": "Manifests for an OpenShift cluster that takes card payments. They follow one payment from the browser to the card processor, open the connections it needs and keep the rest closed.",
+   "url": "https://github.com/SiteQ8/openshift",
+   "homepage": "https://github.3li.info/openshift/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-03-07T08:57:32Z",
+   "pushed": "2026-12-23T12:24:24Z",
+   "topics": [
+    "cis-benchmark",
+    "compliance",
+    "container-security",
+    "devsecops",
+    "falco",
+    "gitops"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "OpenICS-Atlas",
+   "description": "An atlas of eight protocols that run water, power, factories and buildings. It shows the people who protect them what each protocol lacks and how to make up for it.",
+   "url": "https://github.com/SiteQ8/OpenICS-Atlas",
+   "homepage": "https://siteq8.github.io/OpenICS-Atlas/",
+   "stars": 2,
+   "forks": 1,
+   "language": "TypeScript",
+   "created": "2025-10-19T12:14:44Z",
+   "pushed": "2026-12-23T12:24:21Z",
+   "topics": [
+    "bacnet",
+    "chartjs",
+    "cybersecurity",
+    "dnp3",
+    "hardening",
+    "ics"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Nokhatha",
+   "description": "Nokhatha reminds you to look after your home and car and to renew subscriptions and documents, on dates set by the seasons of the Arabian Gulf.",
+   "url": "https://github.com/SiteQ8/Nokhatha",
+   "homepage": "https://nokhatha.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Kotlin",
+   "created": "2026-09-25T14:42:52Z",
+   "pushed": "2026-12-23T12:24:17Z",
+   "topics": [
+    "arabic",
+    "bahrain",
+    "car-maintenance",
+    "gcc",
+    "gulf",
+    "home-maintenance"
    ],
    "fork": false,
    "archived": false
@@ -1356,33 +1448,12 @@
    "forks": 0,
    "language": null,
    "created": "2026-04-09T20:17:09Z",
-   "pushed": "2026-12-23T08:40:05Z",
+   "pushed": "2026-12-23T12:24:10Z",
    "topics": [
     "asset-management",
     "inventory",
     "it-asset-management",
     "network"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Naqsha",
-   "description": "Naqsha is for engineers who want a diagram that changes with the system. You write the parts and the arrows between them in a few lines, and it draws them as a diagram you can search and trace.",
-   "url": "https://github.com/SiteQ8/Naqsha",
-   "homepage": "https://siteq8.github.io/Naqsha/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-08-30T19:21:30Z",
-   "pushed": "2026-12-23T08:40:02Z",
-   "topics": [
-    "architecture",
-    "architecture-diagram",
-    "diagram",
-    "diagrams-as-code",
-    "mermaid-alternative",
-    "svg"
    ],
    "fork": false,
    "archived": false
@@ -1396,34 +1467,13 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-08-29T21:18:35Z",
-   "pushed": "2026-12-23T08:40:01Z",
+   "pushed": "2026-12-23T12:24:06Z",
    "topics": [
     "blue-team",
     "cli",
     "dfir",
     "forensics",
     "ids",
-    "incident-response"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Najjab",
-   "description": "Najjab is a guide to the first hours of a cyber incident in the Gulf. It tells you who to notify, by when, and what to do before and after.",
-   "url": "https://github.com/SiteQ8/Najjab",
-   "homepage": "https://najjab.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-10-02T15:28:13Z",
-   "pushed": "2026-12-23T08:39:58Z",
-   "topics": [
-    "arabic",
-    "bahrain",
-    "breach-notification",
-    "cybersecurity",
-    "gcc",
     "incident-response"
    ],
    "fork": false,
@@ -1438,7 +1488,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-07-02T11:14:06Z",
-   "pushed": "2026-12-23T08:39:58Z",
+   "pushed": "2026-12-23T12:24:01Z",
    "topics": [
     "arabic",
     "cis-controls",
@@ -1451,22 +1501,22 @@
    "archived": false
   },
   {
-   "name": "Miyar",
-   "description": "Miyar is a set of checklists in Arabic and English. With them a security architect assesses one application or one vendor against the controls of the Central Bank of Kuwait, and ends with a cover page for the people who sign it off.",
-   "url": "https://github.com/SiteQ8/Miyar",
-   "homepage": "https://miyar.3li.info/",
+   "name": "Naqsha",
+   "description": "Naqsha is for engineers who want a diagram that changes with the system. You write the parts and the arrows between them in a few lines, and it draws them as a diagram you can search and trace.",
+   "url": "https://github.com/SiteQ8/Naqsha",
+   "homepage": "https://siteq8.github.io/Naqsha/",
    "stars": 0,
    "forks": 0,
    "language": "JavaScript",
-   "created": "2026-09-28T07:06:08Z",
-   "pushed": "2026-12-23T08:39:56Z",
+   "created": "2026-08-30T19:21:30Z",
+   "pushed": "2026-12-23T12:23:56Z",
    "topics": [
-    "arabic",
-    "banking",
-    "checklist",
-    "compliance",
-    "corf",
-    "kuwait"
+    "architecture",
+    "architecture-diagram",
+    "diagram",
+    "diagrams-as-code",
+    "mermaid-alternative",
+    "svg"
    ],
    "fork": false,
    "archived": false
@@ -1480,7 +1530,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-09-27T10:36:49Z",
-   "pushed": "2026-12-23T08:39:55Z",
+   "pushed": "2026-12-23T12:23:38Z",
    "topics": [
     "cyber-range",
     "ics",
@@ -1488,27 +1538,6 @@
     "industrial-control-systems",
     "lng",
     "mcp"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Marsad",
-   "description": "Marsad is for the team that manages vulnerabilities in an organisation. It takes in scan results, ranks each finding by the asset it is on, gives it a date to be fixed by and shows what is late.",
-   "url": "https://github.com/SiteQ8/Marsad",
-   "homepage": "https://siteq8.github.io/Marsad/",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-07-08T12:42:28Z",
-   "pushed": "2026-12-23T08:39:53Z",
-   "topics": [
-    "arabic",
-    "cvss",
-    "cybersecurity",
-    "devsecops",
-    "docker",
-    "enterprise"
    ],
    "fork": false,
    "archived": false
@@ -1522,7 +1551,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-08-30T18:44:08Z",
-   "pushed": "2026-12-23T08:39:51Z",
+   "pushed": "2026-12-23T12:23:32Z",
    "topics": [
     "appsec",
     "architecture",
@@ -1535,64 +1564,22 @@
    "archived": false
   },
   {
-   "name": "Manara",
-   "description": "Manara is twelve short security lessons for people who are starting out. Each one explains an idea, gives you something to try in the browser and ends with the habit that protects you.",
-   "url": "https://github.com/SiteQ8/Manara",
-   "homepage": "https://siteq8.github.io/Manara/",
+   "name": "mgh-900-github-foundations",
+   "description": "The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.",
+   "url": "https://github.com/SiteQ8/mgh-900-github-foundations",
+   "homepage": "https://siteq8.github.io/mgh-900-github-foundations/",
    "stars": 0,
    "forks": 0,
-   "language": "Python",
-   "created": "2026-08-30T15:14:55Z",
-   "pushed": "2026-12-23T08:39:50Z",
+   "language": null,
+   "created": "2026-09-08T05:45:42Z",
+   "pushed": "2026-12-23T12:23:24Z",
    "topics": [
-    "appsec",
-    "cli",
-    "cybersecurity",
+    "course-materials",
     "education",
-    "hands-on",
-    "infosec"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Markaz",
-   "description": "Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.",
-   "url": "https://github.com/SiteQ8/Markaz",
-   "homepage": "https://siteq8.github.io/Markaz/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-04T09:53:46Z",
-   "pushed": "2026-12-23T08:39:48Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "compliance",
-    "cybersecurity",
-    "gcc",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Kuwait-NBCC",
-   "description": "A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.",
-   "url": "https://github.com/SiteQ8/Kuwait-NBCC",
-   "homepage": "https://knbcc.3li.info/",
-   "stars": 1,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-03T10:09:55Z",
-   "pushed": "2026-12-23T08:39:45Z",
-   "topics": [
-    "arabic",
-    "cis-controls",
-    "compliance",
-    "cybersecurity",
-    "grc",
-    "iso27001"
+    "git",
+    "github",
+    "github-foundations",
+    "version-control"
    ],
    "fork": false,
    "archived": false
@@ -1606,7 +1593,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-04-04T16:12:59Z",
-   "pushed": "2026-12-23T08:39:43Z",
+   "pushed": "2026-12-23T12:23:21Z",
    "topics": [
     "ai-agents",
     "ai-security",
@@ -1619,643 +1606,106 @@
    "archived": false
   },
   {
-   "name": "KWTWatch",
-   "description": "KWTWatch is a page that reads what ransomware groups claim, puts the Gulf first and keeps a directory of groups with what public reports say about each one.",
-   "url": "https://github.com/SiteQ8/KWTWatch",
-   "homepage": "https://siteq8.github.io/KWTWatch/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-04-11T19:24:02Z",
-   "pushed": "2026-12-23T08:39:42Z",
-   "topics": [
-    "gcc",
-    "kuwait",
-    "osint",
-    "ransomware",
-    "threat-intelligence"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "LLM-DFIR",
-   "description": "LLM-DFIR is for the digital investigator. It finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case.",
-   "url": "https://github.com/SiteQ8/LLM-DFIR",
-   "homepage": "https://siteq8.github.io/LLM-DFIR/",
-   "stars": 14,
-   "forks": 1,
-   "language": "Python",
-   "created": "2026-04-07T12:40:00Z",
-   "pushed": "2026-12-23T08:39:41Z",
-   "topics": [
-    "ai-security",
-    "dfir",
-    "forensics",
-    "incident-response",
-    "llm",
-    "mcp"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "KW-OS",
-   "description": "A directory of the projects that developers in Kuwait have published on GitHub, for anyone who wants to learn from them or see who works on what.",
-   "url": "https://github.com/SiteQ8/KW-OS",
-   "homepage": "https://siteq8.github.io/KW-OS/",
+   "name": "Marsad",
+   "description": "Marsad is for the team that manages vulnerabilities in an organisation. It takes in scan results, ranks each finding by the asset it is on, gives it a date to be fixed by and shows what is late.",
+   "url": "https://github.com/SiteQ8/Marsad",
+   "homepage": "https://siteq8.github.io/Marsad/",
    "stars": 1,
    "forks": 0,
-   "language": null,
-   "created": "2026-03-09T00:31:06Z",
-   "pushed": "2026-12-23T08:39:40Z",
+   "language": "Python",
+   "created": "2026-07-08T12:42:28Z",
+   "pushed": "2026-12-23T12:23:16Z",
    "topics": [
     "arabic",
-    "awesome-list",
-    "boursa",
-    "catalog",
-    "cis",
-    "ciso"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "KaliMCP",
-   "description": "KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.",
-   "url": "https://github.com/SiteQ8/KaliMCP",
-   "homepage": "https://siteq8.github.io/KaliMCP/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-04-04T21:05:22Z",
-   "pushed": "2026-12-23T08:39:38Z",
-   "topics": [
+    "cvss",
+    "cybersecurity",
+    "devsecops",
     "docker",
-    "kali-linux",
-    "mcp",
-    "mcp-server",
-    "penetration-testing",
-    "security-tools"
+    "enterprise"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "Hisn",
-   "description": "Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their boundaries and the data that moves between them, then lists every place that names no control.",
-   "url": "https://github.com/SiteQ8/Hisn",
-   "homepage": "https://siteq8.github.io/Hisn/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-08-30T21:00:53Z",
-   "pushed": "2026-12-23T08:39:37Z",
-   "topics": [
-    "architecture",
-    "blueprint",
-    "cis-controls",
-    "compliance",
-    "diagrams-as-code",
-    "gdpr"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "FalconOT",
-   "description": "A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.",
-   "url": "https://github.com/SiteQ8/FalconOT",
-   "homepage": "https://siteq8.github.io/FalconOT/",
+   "name": "Manara",
+   "description": "Manara is twelve short security lessons for people who are starting out. Each one explains an idea, gives you something to try in the browser and ends with the habit that protects you.",
+   "url": "https://github.com/SiteQ8/Manara",
+   "homepage": "https://siteq8.github.io/Manara/",
    "stars": 0,
    "forks": 0,
    "language": "Python",
-   "created": "2025-10-19T12:53:41Z",
-   "pushed": "2026-12-23T08:39:34Z",
+   "created": "2026-08-30T15:14:55Z",
+   "pushed": "2026-12-23T12:23:04Z",
    "topics": [
-    "asset-inventory",
-    "ics",
-    "ics-security",
-    "iot-security",
-    "ot",
-    "ot-security"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "InfraCode",
-   "description": "InfraCode reads a description of infrastructure from a file, checks it, shows what would change and finds the security mistakes in it. It creates nothing in a cloud, so it is a safe place to learn, to teach, or to try a design.",
-   "url": "https://github.com/SiteQ8/InfraCode",
-   "homepage": "https://github.3li.info/infracode/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-03-08T18:33:09Z",
-   "pushed": "2026-12-23T08:39:33Z",
-   "topics": [
-    "infra",
-    "infra-terraform",
-    "infrastructure",
-    "infrastructure-as-code"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Dir",
-   "description": "Dir' is a cyber range for a fictional desalination plant in Saudi Arabia, where people who protect industrial control systems practise stopping attacks without touching a real plant.",
-   "url": "https://github.com/SiteQ8/Dir",
-   "homepage": "https://dir.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T15:33:41Z",
-   "pushed": "2026-12-23T08:39:32Z",
-   "topics": [
-    "bilingual",
-    "cyber-range",
-    "desalination",
-    "ics-security",
-    "iec-62443",
-    "industrial-control-systems"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "HardHat",
-   "description": "HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.",
-   "url": "https://github.com/SiteQ8/HardHat",
-   "homepage": "https://siteq8.github.io/HardHat/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-09T08:49:01Z",
-   "pushed": "2026-12-23T08:39:30Z",
-   "topics": [
-    "audit",
-    "bash",
-    "centos",
-    "cis-benchmark",
-    "compliance",
-    "cybersecurity"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "ConduitShield",
-   "description": "ConduitShield is a model of a console that watches the security of an invented plant, built on the zones and conduits of IEC 62443. It is for those who study industrial security or write the requirements for such a console.",
-   "url": "https://github.com/SiteQ8/ConduitShield",
-   "homepage": "https://siteq8.github.io/ConduitShield/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-03-09T23:59:05Z",
-   "pushed": "2026-12-23T08:39:29Z",
-   "topics": [
-    "asset-discovery",
+    "appsec",
+    "cli",
     "cybersecurity",
-    "dnp3",
-    "ics-security",
-    "iec-62443",
-    "incident-response"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Diwan",
-   "description": "Diwan keeps the registers of a small security team in one page, from risks and assets to incidents, vendors and actions, with drafts of eight policies and a report for leadership.",
-   "url": "https://github.com/SiteQ8/Diwan",
-   "homepage": "https://siteq8.github.io/Diwan/",
-   "stars": 1,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-07-08T05:52:04Z",
-   "pushed": "2026-12-23T08:39:26Z",
-   "topics": [
-    "arabic",
-    "ciso",
-    "client-side",
-    "compliance",
-    "cybersecurity",
-    "governance"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CORF",
-   "description": "A workbook in which a bank assesses itself against the resilience framework of the Central Bank of Kuwait. It holds the text of each control and works out compliance and maturity from what you mark.",
-   "url": "https://github.com/SiteQ8/CORF",
-   "homepage": "https://siteq8.github.io/CORF/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-08-31T09:48:56Z",
-   "pushed": "2026-12-23T08:39:26Z",
-   "topics": [
-    "banking",
-    "cbk",
-    "central-bank-of-kuwait",
-    "compliance",
-    "corf",
-    "cyber-resilience"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CyberArsenal",
-   "description": "CyberArsenal is an index of security tools sorted by what they are for, with one line on what each tool does and links to its site and its code.",
-   "url": "https://github.com/SiteQ8/CyberArsenal",
-   "homepage": "https://siteq8.github.io/CyberArsenal/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-04T13:24:02Z",
-   "pushed": "2026-12-23T08:39:23Z",
-   "topics": [
-    "awesome-list",
-    "cybersecurity",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CIS-Kuwait-Assessment",
-   "description": "Short questions, in Arabic and English, that show a government entity in Kuwait where it stands on the 18 CIS Controls.",
-   "url": "https://github.com/SiteQ8/CIS-Kuwait-Assessment",
-   "homepage": "https://siteq8.github.io/CIS-Kuwait-Assessment/",
-   "stars": 1,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-24T15:41:32Z",
-   "pushed": "2026-12-23T08:39:22Z",
-   "topics": [
-    "cis",
-    "cybersecurity",
-    "information-security",
-    "informationsecurity",
-    "infosec",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CloudMCP-Arsenal",
-   "description": "CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open.",
-   "url": "https://github.com/SiteQ8/CloudMCP-Arsenal",
-   "homepage": "https://siteq8.github.io/CloudMCP-Arsenal/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-04-04T16:42:09Z",
-   "pushed": "2026-12-23T08:39:20Z",
-   "topics": [
-    "ai-security",
-    "cloud-security",
-    "mcp",
-    "mcp-server",
-    "python"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CIS-Audit-Tool",
-   "description": "A browser checklist that takes an auditor through the 153 safeguards of the CIS Controls, one by one, and writes the result to a file.",
-   "url": "https://github.com/SiteQ8/CIS-Audit-Tool",
-   "homepage": "https://siteq8.github.io/CIS-Audit-Tool/",
-   "stars": 10,
-   "forks": 4,
-   "language": null,
-   "created": "2025-11-10T05:26:29Z",
-   "pushed": "2026-12-23T08:39:18Z",
-   "topics": [
-    "cis-controls",
-    "cybersecurity",
-    "cybersecurity-education",
-    "cybersecurity-tools",
-    "information-security",
+    "education",
+    "hands-on",
     "infosec"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "CISO-Dashboard",
-   "description": "CISO Dashboard is a first dashboard for the person who answers for security, with the risks, incidents, vulnerabilities and vendors on one page and a small API that feeds it your own figures.",
-   "url": "https://github.com/SiteQ8/CISO-Dashboard",
-   "homepage": "https://github.3li.info/ciso-dashboard/",
-   "stars": 4,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-17T17:57:00Z",
-   "pushed": "2026-12-23T08:39:17Z",
-   "topics": [
-    "ciso",
-    "ciso-dashboard",
-    "ciso-tools",
-    "cybersecurity",
-    "cybersecurity-tools",
-    "dashboard"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CIS-Benchmark-Compliance-Checker",
-   "description": "A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark and writes a report.",
-   "url": "https://github.com/SiteQ8/CIS-Benchmark-Compliance-Checker",
-   "homepage": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
-   "stars": 6,
-   "forks": 1,
-   "language": "Python",
-   "created": "2025-10-23T18:30:22Z",
-   "pushed": "2026-12-23T08:39:14Z",
-   "topics": [
-    "audit",
-    "cis-benchmark",
-    "ciso",
-    "information-security",
-    "it",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CBK-Compliance-Toolkit",
-   "description": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
-   "url": "https://github.com/SiteQ8/CBK-Compliance-Toolkit",
-   "homepage": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-10-24T15:30:37Z",
-   "pushed": "2026-12-23T08:39:11Z",
-   "topics": [
-    "banking",
-    "cbk",
-    "kuw",
-    "kuwait",
-    "kuwait-codes",
-    "q8"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Asli",
-   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
-   "url": "https://github.com/SiteQ8/Asli",
-   "homepage": "https://asli.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-23T08:39:10Z",
-   "topics": [
-    "anti-fraud",
-    "arabic",
-    "bilingual",
-    "certificate-transparency",
-    "kuwait",
-    "open-data"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Athar",
-   "description": "Athar is a workbench for network forensics. It writes the command for tshark, Zeek or nfdump, builds the capture filter and shows which connections repeat as regularly as a machine would, all in the browser and without the internet.",
-   "url": "https://github.com/SiteQ8/Athar",
-   "homepage": "https://siteq8.github.io/Athar/",
+   "name": "MAI",
+   "description": "A prototype, in Arabic and English, of an app that brings the water delivery companies of Kuwait together. You choose a company and a product, then check out.",
+   "url": "https://github.com/SiteQ8/MAI",
+   "homepage": "https://siteq8.github.io/MAI/",
    "stars": 1,
    "forks": 0,
-   "language": "HTML",
-   "created": "2026-07-09T20:22:14Z",
-   "pushed": "2026-12-23T08:39:08Z",
+   "language": "JavaScript",
+   "created": "2026-03-24T17:07:51Z",
+   "pushed": "2026-12-23T12:23:01Z",
    "topics": [
-    "beacon-detection",
-    "bpf",
-    "dfir",
-    "dga-detection",
-    "incident-response",
-    "netflow"
+    "arabic",
+    "bilingual",
+    "delivery",
+    "ecommerce",
+    "kuwait",
+    "mobile-app"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "AZ-900-Azure-Fundamentals",
-   "description": "A study site for the AZ-900 exam in English and Arabic, with notes on its three domains, seven labs and a practice quiz of 60 questions, for anyone starting with the cloud.",
-   "url": "https://github.com/SiteQ8/AZ-900-Azure-Fundamentals",
-   "homepage": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
-   "stars": 3,
+   "name": "m365-pci-pan-hunt",
+   "description": "Queries in KQL that look for card numbers in the logs of Microsoft Defender: in a subject line, a file name, a link or a command line. A number passes through these places and nobody counts them as card data.",
+   "url": "https://github.com/SiteQ8/m365-pci-pan-hunt",
+   "homepage": "https://github.3li.info/m365-pci-pan-hunt/",
+   "stars": 0,
    "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-01T15:22:45Z",
-   "pushed": "2026-12-23T08:39:07Z",
+   "language": null,
+   "created": "2025-09-28T11:55:21Z",
+   "pushed": "2026-12-23T12:22:57Z",
    "topics": [
-    "az-900",
     "azure",
-    "azure-fundamentals",
-    "certification",
-    "cloud",
-    "exam-prep"
+    "defender",
+    "kql-threathunting",
+    "m365",
+    "microsoft",
+    "pci"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "ArabWatch",
-   "description": "A page for anyone who follows more than one Arabic channel at a time. It shows up to nine of them together from YouTube, with the latest news, the weather in Kuwait and exchange rates.",
-   "url": "https://github.com/SiteQ8/ArabWatch",
-   "homepage": "https://siteq8.github.io/ArabWatch/",
-   "stars": 1,
-   "forks": 0,
-   "language": null,
-   "created": "2026-03-24T10:02:17Z",
-   "pushed": "2026-12-23T08:39:06Z",
-   "topics": [
-    "arabic",
-    "arabic-tv",
-    "bahrain",
-    "dashboard",
-    "gulf",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "APIShield",
-   "description": "APIShield is a single Python file that tests an API against the ten categories OWASP published in 2023. It is for those who build APIs and those who review them.",
-   "url": "https://github.com/SiteQ8/APIShield",
-   "homepage": "https://siteq8.github.io/APIShield/",
+   "name": "M365-PCI-Kuwait-Scanner",
+   "description": "A detector in Python that searches the text of files for card numbers, the magnetic stripe, the code on the back and the Kuwaiti IBAN, and hides the digits in its results. The connection to Microsoft 365 is left to whoever uses it.",
+   "url": "https://github.com/SiteQ8/M365-PCI-Kuwait-Scanner",
+   "homepage": "https://github.3li.info/m365-pci-kuwait-scanner/",
    "stars": 0,
    "forks": 0,
    "language": "Python",
-   "created": "2026-03-09T12:30:08Z",
-   "pushed": "2026-12-23T08:39:04Z",
+   "created": "2025-09-28T07:35:44Z",
+   "pushed": "2026-12-23T12:22:52Z",
    "topics": [
-    "api-security",
-    "appsec",
-    "authentication",
-    "authorization",
-    "bola",
-    "cors"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "0xPlant",
-   "description": "A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems.",
-   "url": "https://github.com/SiteQ8/0xPlant",
-   "homepage": "https://0xplant.3li.info/",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-03-11T17:48:22Z",
-   "pushed": "2026-12-23T08:39:04Z",
-   "topics": [
-    "asset-management",
-    "change-tracking",
-    "dashboard",
-    "dnp3",
-    "hmi",
-    "ics"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "sp",
-   "description": "A page in Arabic and English about Spread the Passion, a Kuwaiti not-for-profit, with its programs, the institutions it has worked with and a direct way to volunteer.",
-   "url": "https://github.com/SiteQ8/sp",
-   "homepage": "https://siteq8.github.io/sp/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-06-03T11:19:20Z",
-   "pushed": "2026-12-23T08:38:27Z",
-   "topics": [
-    "bilingual",
-    "kuwait",
-    "nonprofit",
-    "volunteering"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "digital-inventory",
-   "description": "A tool for a family to list its accounts and devices, who receives each one and where the way in is kept. It prints a sheet to keep with the will and a guide for the first days.",
-   "url": "https://github.com/SiteQ8/digital-inventory",
-   "homepage": "https://siteq8.github.io/digital-inventory/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-11-12T16:18:17Z",
-   "pushed": "2026-12-23T08:38:23Z",
-   "topics": [
-    "arabic",
-    "digital-legacy",
-    "family",
-    "kuwait",
-    "offline-first",
-    "privacy"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Ghirbal",
-   "description": "Ghirbal is for analysts. Paste a log, a report or a suspicious email and it picks out the indicators of compromise, sorted by type and written so that nobody can click them.",
-   "url": "https://github.com/SiteQ8/Ghirbal",
-   "homepage": "https://siteq8.github.io/Ghirbal/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-07-08T05:26:33Z",
-   "pushed": "2026-12-23T08:38:19Z",
-   "topics": [
-    "arabic",
-    "blue-team",
-    "client-side",
-    "cti",
-    "cybersecurity",
-    "defang"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Kashif",
-   "description": "Kashif is a page where you paste code, a log or a chat before you send it. It points to every key, password and card number it recognises and says what to do about each, and the scan stays in your browser.",
-   "url": "https://github.com/SiteQ8/Kashif",
-   "homepage": "https://siteq8.github.io/Kashif/",
-   "stars": 1,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-07-09T20:11:16Z",
-   "pushed": "2026-12-23T08:38:16Z",
-   "topics": [
-    "ai",
-    "appsec",
-    "client-side",
-    "credential-scanning",
-    "devsecops",
-    "dfir"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Wa3i",
-   "description": "An awareness site in Arabic for people who do not work in technology. It has short guides that protect accounts, money and family, a quiz on scam messages, and materials for October.",
-   "url": "https://github.com/SiteQ8/Wa3i",
-   "homepage": "https://siteq8.github.io/Wa3i/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-01T13:43:22Z",
-   "pushed": "2026-12-23T08:38:12Z",
-   "topics": [
-    "arabic",
-    "awareness",
-    "cybersecurity",
-    "cybersecurity-awareness-month",
-    "documentation",
-    "gulf"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "kuwait-financial-frameworks",
-   "description": "A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published.",
-   "url": "https://github.com/SiteQ8/kuwait-financial-frameworks",
-   "homepage": "https://github.3li.info/kuwait-financial-frameworks/",
-   "stars": 0,
-   "forks": 1,
-   "language": null,
-   "created": "2025-09-29T17:28:04Z",
-   "pushed": "2026-12-23T08:38:09Z",
-   "topics": [
-    "banking",
     "cbk",
-    "compliance",
-    "fintech",
+    "cybersecurity",
     "kuwait",
-    "pci-dss"
+    "pci",
+    "pci-dss",
+    "pci-scoped"
    ],
    "fork": false,
    "archived": false
@@ -2269,7 +1719,7 @@
    "forks": 0,
    "language": null,
    "created": "2025-09-28T09:11:37Z",
-   "pushed": "2026-12-23T08:07:28Z",
+   "pushed": "2026-12-23T12:22:49Z",
    "topics": [
     "fraud-detection",
     "kql",
@@ -2290,7 +1740,7 @@
    "forks": 0,
    "language": null,
    "created": "2025-09-28T05:21:59Z",
-   "pushed": "2026-12-23T08:07:25Z",
+   "pushed": "2026-12-23T12:22:47Z",
    "topics": [
     "banking",
     "cybersecurity",
@@ -2298,285 +1748,6 @@
     "hunting",
     "kql",
     "mena"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "pythonpentools",
-   "description": "Python Pentools is a small set of scripts for the first step of a test, finding out what a site shows to anyone who asks: its address, its subdomains and its response headers.",
-   "url": "https://github.com/SiteQ8/pythonpentools",
-   "homepage": "https://github.3li.info/pythonpentools/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2020-04-02T14:35:42Z",
-   "pushed": "2026-12-23T08:04:23Z",
-   "topics": [
-    "education",
-    "python",
-    "reconnaissance",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "alenezi-tool",
-   "description": "AlEnezi Tool is one Bash menu for capture the flag competitions. It asks for a file, a text or a target, writes the command, runs it and keeps a log.",
-   "url": "https://github.com/SiteQ8/alenezi-tool",
-   "homepage": "https://github.3li.info/alenezi-tool/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-04T13:42:41Z",
-   "pushed": "2026-12-23T08:04:12Z",
-   "topics": [
-    "bash",
-    "ctf",
-    "ctf-tools",
-    "cybersecurity",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SiteQ8-CyberToolkit",
-   "description": "SiteQ8 CyberToolkit is eleven command-line checks for a domain, a server or a log, each a Bash script of its own behind one menu.",
-   "url": "https://github.com/SiteQ8/SiteQ8-CyberToolkit",
-   "homepage": "https://github.3li.info/siteq8-cybertoolkit/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-04T06:34:08Z",
-   "pushed": "2026-12-23T08:04:08Z",
-   "topics": [
-    "bash",
-    "linux",
-    "log-analysis",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "TLSGuard",
-   "description": "TLSGuard connects to a server, looks at how its TLS is set, and grades it from A+ to F with the reasons and what to change.",
-   "url": "https://github.com/SiteQ8/TLSGuard",
-   "homepage": "https://github.3li.info/tlsguard/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-08-29T20:25:46Z",
-   "pushed": "2026-12-23T08:02:02Z",
-   "topics": [
-    "appsec",
-    "certificate",
-    "cli",
-    "devsecops",
-    "hardening",
-    "monitoring"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "secure-api-service",
-   "description": "A small API whose security can be read from top to bottom, with signing in, tokens, roles and limits, and a test that attacks each control.",
-   "url": "https://github.com/SiteQ8/secure-api-service",
-   "homepage": "https://github.3li.info/secure-api-service/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-10-03T21:17:25Z",
-   "pushed": "2026-12-23T08:01:47Z",
-   "topics": [
-    "api-security",
-    "authentication",
-    "education",
-    "rate-limiting",
-    "secure-coding"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "S7aba",
-   "description": "S7aba looks at a cloud account the way someone who broke into it would. It is for testing an account you own, or one you have written permission to test.",
-   "url": "https://github.com/SiteQ8/S7aba",
-   "homepage": "https://github.3li.info/s7aba/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-08T19:55:02Z",
-   "pushed": "2026-12-23T08:01:43Z",
-   "topics": [
-    "aws-security",
-    "azure-security",
-    "bash",
-    "bug-bounty",
-    "cloud-native",
-    "cloud-pentesting"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "owasp-top10-scanner",
-   "description": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
-   "url": "https://github.com/SiteQ8/owasp-top10-scanner",
-   "homepage": "https://github.3li.info/owasp-top10-scanner/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-09-26T18:01:07Z",
-   "pushed": "2026-12-23T08:01:40Z",
-   "topics": [
-    "cybersecurity",
-    "open-source",
-    "owasp",
-    "owasp-top-10"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "passwordcracking",
-   "description": "Password Cracking is a page of notes on Hydra, a program that tries passwords one after another on a login. It holds 13 commands for ten kinds of service.",
-   "url": "https://github.com/SiteQ8/passwordcracking",
-   "homepage": "https://github.3li.info/passwordcracking/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2021-04-11T13:52:34Z",
-   "pushed": "2026-12-23T07:55:22Z",
-   "topics": [
-    "hydra",
-    "john-the-ripper",
-    "lab",
-    "password-security"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "python_network",
-   "description": "Python Network is a small set of scripts for lessons on networks. One sets up a router over Telnet and the other looks for the names under a domain.",
-   "url": "https://github.com/SiteQ8/python_network",
-   "homepage": "https://github.3li.info/python_network/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2020-10-25T14:29:38Z",
-   "pushed": "2026-12-23T07:55:19Z",
-   "topics": [
-    "dns",
-    "education",
-    "networking",
-    "python",
-    "telnet"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "PhishBOT",
-   "description": "PhishBOT checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot.",
-   "url": "https://github.com/SiteQ8/PhishBOT",
-   "homepage": "https://github.3li.info/phishbot/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-08T19:31:43Z",
-   "pushed": "2026-12-23T07:55:04Z",
-   "topics": [
-    "bot",
-    "phishing",
-    "phishing-detection",
-    "rest-api",
-    "telegram-bot"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "corf-compliance-tool",
-   "description": "A tool for assessing several banks or finance companies against the resilience framework of the Central Bank of Kuwait. It keeps each assessment on its own, from the risk profile to the plan for its gaps, and prints the report.",
-   "url": "https://github.com/SiteQ8/corf-compliance-tool",
-   "homepage": "https://github.3li.info/corf-compliance-tool/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-04T08:32:02Z",
-   "pushed": "2026-12-23T07:52:15Z",
-   "topics": [
-    "assessment-tool",
-    "banking",
-    "central-bank",
-    "compliance",
-    "corf",
-    "cyber-resilience"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "M365-PCI-Kuwait-Scanner",
-   "description": "A detector in Python that searches the text of files for card numbers, the magnetic stripe, the code on the back and the Kuwaiti IBAN, and hides the digits in its results. The connection to Microsoft 365 is left to whoever uses it.",
-   "url": "https://github.com/SiteQ8/M365-PCI-Kuwait-Scanner",
-   "homepage": "https://github.3li.info/m365-pci-kuwait-scanner/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-09-28T07:35:44Z",
-   "pushed": "2026-12-23T07:48:33Z",
-   "topics": [
-    "cbk",
-    "cybersecurity",
-    "kuwait",
-    "pci",
-    "pci-dss",
-    "pci-scoped"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "ThreatMapper",
-   "description": "ThreatMapper Pro is a Python tool that runs nmap on your network, puts the hosts in order of risk, and says where the points of each host came from.",
-   "url": "https://github.com/SiteQ8/ThreatMapper",
-   "homepage": "https://github.3li.info/threatmapper/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-09-26T10:58:50Z",
-   "pushed": "2026-12-23T07:48:26Z",
-   "topics": [
-    "network-security",
-    "nmap",
-    "python",
-    "risk-assessment",
-    "vulnerability-management"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "cybersec-toolkit",
-   "description": "CyberSec Toolkit is a guide to twenty security tools for people who are starting out, with what each one is for, what to try first and how to start it safely.",
-   "url": "https://github.com/SiteQ8/cybersec-toolkit",
-   "homepage": "https://github.3li.info/cybersec-toolkit/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-07T09:58:17Z",
-   "pushed": "2026-12-23T07:45:34Z",
-   "topics": [
-    "beginners",
-    "cybersecurity",
-    "learning",
-    "security-tools"
    ],
    "fork": false,
    "archived": false
@@ -2590,7 +1761,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-08-29T20:06:34Z",
-   "pushed": "2026-12-23T07:42:31Z",
+   "pushed": "2026-12-23T12:22:39Z",
    "topics": [
     "appsec",
     "cli",
@@ -2603,22 +1774,186 @@
    "archived": false
   },
   {
-   "name": "Quran_Sunna",
-   "description": "Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit.",
-   "url": "https://github.com/SiteQ8/Quran_Sunna",
-   "homepage": "https://sunnati.3li.info/",
+   "name": "KWTWatch",
+   "description": "KWTWatch is a page that reads what ransomware groups claim, puts the Gulf first and keeps a directory of groups with what public reports say about each one.",
+   "url": "https://github.com/SiteQ8/KWTWatch",
+   "homepage": "https://siteq8.github.io/KWTWatch/",
    "stars": 0,
    "forks": 0,
    "language": "JavaScript",
-   "created": "2026-03-09T12:03:14Z",
-   "pushed": "2026-12-23T07:32:54Z",
+   "created": "2026-04-11T19:24:02Z",
+   "pushed": "2026-12-23T12:22:36Z",
+   "topics": [
+    "gcc",
+    "kuwait",
+    "osint",
+    "ransomware",
+    "threat-intelligence"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "kuwait-financial-frameworks",
+   "description": "A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published.",
+   "url": "https://github.com/SiteQ8/kuwait-financial-frameworks",
+   "homepage": "https://github.3li.info/kuwait-financial-frameworks/",
+   "stars": 0,
+   "forks": 1,
+   "language": null,
+   "created": "2025-09-29T17:28:04Z",
+   "pushed": "2026-12-23T12:22:16Z",
+   "topics": [
+    "banking",
+    "cbk",
+    "compliance",
+    "fintech",
+    "kuwait",
+    "pci-dss"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Kashif",
+   "description": "Kashif is a page where you paste code, a log or a chat before you send it. It points to every key, password and card number it recognises and says what to do about each, and the scan stays in your browser.",
+   "url": "https://github.com/SiteQ8/Kashif",
+   "homepage": "https://siteq8.github.io/Kashif/",
+   "stars": 1,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-07-09T20:11:16Z",
+   "pushed": "2026-12-23T12:22:12Z",
+   "topics": [
+    "ai",
+    "appsec",
+    "client-side",
+    "credential-scanning",
+    "devsecops",
+    "dfir"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KaliMCP",
+   "description": "KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.",
+   "url": "https://github.com/SiteQ8/KaliMCP",
+   "homepage": "https://siteq8.github.io/KaliMCP/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-04-04T21:05:22Z",
+   "pushed": "2026-12-23T12:22:08Z",
+   "topics": [
+    "docker",
+    "kali-linux",
+    "mcp",
+    "mcp-server",
+    "penetration-testing",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "InfraCode",
+   "description": "InfraCode reads a description of infrastructure from a file, checks it, shows what would change and finds the security mistakes in it. It creates nothing in a cloud, so it is a safe place to learn, to teach, or to try a design.",
+   "url": "https://github.com/SiteQ8/InfraCode",
+   "homepage": "https://github.3li.info/infracode/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-03-08T18:33:09Z",
+   "pushed": "2026-12-23T12:22:05Z",
+   "topics": [
+    "infra",
+    "infra-terraform",
+    "infrastructure",
+    "infrastructure-as-code"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ics-iot-ot-hardening",
+   "description": "A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.",
+   "url": "https://github.com/SiteQ8/ics-iot-ot-hardening",
+   "homepage": "https://siteq8.github.io/ics-iot-ot-hardening/gui/",
+   "stars": 17,
+   "forks": 3,
+   "language": "Python",
+   "created": "2025-10-01T04:59:23Z",
+   "pushed": "2026-12-23T12:22:01Z",
+   "topics": [
+    "ics",
+    "ics-security",
+    "iot",
+    "iot-security",
+    "ot",
+    "ot-security"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ics-iot-ot-framework",
+   "description": "Twenty controls, a checklist of 64 lines and a step-by-step guide for a SCADA server, written so that the people who secure a plant can copy them into its own standard. Two small Python tools help to fill the checklist.",
+   "url": "https://github.com/SiteQ8/ics-iot-ot-framework",
+   "homepage": "https://github.3li.info/ics-iot-ot-framework/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-03-04T07:07:20Z",
+   "pushed": "2026-12-23T12:21:56Z",
+   "topics": [
+    "checklist",
+    "hardening",
+    "ics",
+    "ics-security",
+    "iot",
+    "ot"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Hisn",
+   "description": "Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their boundaries and the data that moves between them, then lists every place that names no control.",
+   "url": "https://github.com/SiteQ8/Hisn",
+   "homepage": "https://siteq8.github.io/Hisn/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-08-30T21:00:53Z",
+   "pushed": "2026-12-23T12:21:52Z",
+   "topics": [
+    "architecture",
+    "blueprint",
+    "cis-controls",
+    "compliance",
+    "diagrams-as-code",
+    "gdpr"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "help-eworldq8",
+   "description": "A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause.",
+   "url": "https://github.com/SiteQ8/help-eworldq8",
+   "homepage": "https://help.eworldq8.com/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-18T07:25:48Z",
+   "pushed": "2026-12-23T12:21:48Z",
    "topics": [
     "arabic",
-    "asma-ul-husna",
-    "azkar",
-    "dhikr",
-    "dua",
-    "hadith"
+    "bilingual",
+    "guides",
+    "help",
+    "troubleshooting"
    ],
    "fork": false,
    "archived": false
@@ -2632,7 +1967,7 @@
    "forks": 0,
    "language": null,
    "created": "2026-03-09T11:53:45Z",
-   "pushed": "2026-12-23T07:15:16Z",
+   "pushed": "2026-12-23T12:21:40Z",
    "topics": [
     "adhkar",
     "arabic",
@@ -2645,83 +1980,43 @@
    "archived": false
   },
   {
-   "name": "openshift",
-   "description": "Manifests for an OpenShift cluster that takes card payments. They follow one payment from the browser to the card processor, open the connections it needs and keep the rest closed.",
-   "url": "https://github.com/SiteQ8/openshift",
-   "homepage": "https://github.3li.info/openshift/",
+   "name": "hardnix",
+   "description": "HardNix is a Bash script that reads the settings of a Linux host, holds them against 107 checks and gives the host a score out of 100. It changes nothing on the host.",
+   "url": "https://github.com/SiteQ8/hardnix",
+   "homepage": "https://siteq8.github.io/hardnix/",
    "stars": 0,
    "forks": 0,
-   "language": "Python",
-   "created": "2026-03-07T08:57:32Z",
-   "pushed": "2026-12-23T07:14:14Z",
+   "language": "Shell",
+   "created": "2026-03-04T14:11:03Z",
+   "pushed": "2026-12-23T12:21:37Z",
    "topics": [
+    "audit",
+    "bash",
     "cis-benchmark",
-    "compliance",
-    "container-security",
-    "devsecops",
-    "falco",
-    "gitops"
+    "hardening",
+    "linux",
+    "pentest"
    ],
    "fork": false,
    "archived": false
   },
   {
-   "name": "PhishHunter",
-   "description": "PhishHunter is a Python program that looks at a suspicious link from six sides and gives each side a score with its reasons.",
-   "url": "https://github.com/SiteQ8/PhishHunter",
-   "homepage": "https://github.3li.info/phishhunter/",
+   "name": "Ghirbal",
+   "description": "Ghirbal is for analysts. Paste a log, a report or a suspicious email and it picks out the indicators of compromise, sorted by type and written so that nobody can click them.",
+   "url": "https://github.com/SiteQ8/Ghirbal",
+   "homepage": "https://siteq8.github.io/Ghirbal/",
    "stars": 0,
    "forks": 0,
-   "language": "Python",
-   "created": "2025-09-26T18:42:50Z",
-   "pushed": "2026-12-23T07:14:11Z",
-   "topics": [
-    "phishing",
-    "phishing-detection",
-    "python",
-    "url-scanner"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Cybersecurity-in-the-Gulf",
-   "description": "Companion to the book Cybersecurity in the Gulf: Foundations, Regulation, and Practice for the GCC States. Course map, exercise templates, errata and tool links. The book is sold on Amazon; all rights reserved.",
-   "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
-   "homepage": "https://cyberingulf.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-10-03T16:42:52Z",
-   "pushed": "2026-12-23T02:57:53Z",
-   "topics": [
-    "bahrain",
-    "course-materials",
-    "critical-infrastructure",
-    "cybersecurity",
-    "gcc",
-    "gulf"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "GulfCyber",
-   "description": "الموقع والتدريبات والأدوات المرافقة لكتاب المرجع الخليجي الشامل في الأمن السيبراني",
-   "url": "https://github.com/SiteQ8/GulfCyber",
-   "homepage": "https://gulfcyber.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-10-03T15:22:16Z",
-   "pushed": "2026-12-23T02:57:50Z",
+   "language": "HTML",
+   "created": "2026-07-08T05:26:33Z",
+   "pushed": "2026-12-23T12:21:26Z",
    "topics": [
     "arabic",
-    "book",
+    "blue-team",
+    "client-side",
+    "cti",
     "cybersecurity",
-    "cybersecurity-education",
-    "gcc",
-    "kuwait"
+    "defang"
    ],
    "fork": false,
    "archived": false
@@ -2735,7 +2030,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-10-15T23:34:21Z",
-   "pushed": "2026-12-22T20:58:52Z",
+   "pushed": "2026-12-23T12:21:22Z",
    "topics": [
     "arabic",
     "dmarc",
@@ -2743,6 +2038,746 @@
     "email-security",
     "gcc",
     "hsts"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "field-manual",
+   "description": "Field Manual is a command reference for blue and red teams, in the browser and in the terminal, and it works without a connection.",
+   "url": "https://github.com/SiteQ8/field-manual",
+   "homepage": "https://siteq8.github.io/field-manual/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-05T22:47:20Z",
+   "pushed": "2026-12-23T12:21:07Z",
+   "topics": [
+    "blueteam",
+    "blueteaming",
+    "blueteamingtools",
+    "cybersecurity",
+    "pentesting",
+    "redteam"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "FalconOT",
+   "description": "A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.",
+   "url": "https://github.com/SiteQ8/FalconOT",
+   "homepage": "https://siteq8.github.io/FalconOT/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-10-19T12:53:41Z",
+   "pushed": "2026-12-23T12:21:03Z",
+   "topics": [
+    "asset-inventory",
+    "ics",
+    "ics-security",
+    "iot-security",
+    "ot",
+    "ot-security"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "duaarepo",
+   "description": "Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one.",
+   "url": "https://github.com/SiteQ8/duaarepo",
+   "homepage": "https://siteq8.github.io/duaarepo/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-09T00:11:06Z",
+   "pushed": "2026-12-23T12:20:58Z",
+   "topics": [
+    "adhkar",
+    "arabic",
+    "bilingual",
+    "bukhari",
+    "dark-mode",
+    "dhikr"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "domain-squatting",
+   "description": "Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how.",
+   "url": "https://github.com/SiteQ8/domain-squatting",
+   "homepage": "https://siteq8.github.io/domain-squatting/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-11-25T06:18:30Z",
+   "pushed": "2026-12-23T12:20:54Z",
+   "topics": [
+    "brand-protection",
+    "cybersecurity",
+    "domain-squatting",
+    "phishing-detection",
+    "typosquatting"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Diwan",
+   "description": "Diwan keeps the registers of a small security team in one page, from risks and assets to incidents, vendors and actions, with drafts of eight policies and a report for leadership.",
+   "url": "https://github.com/SiteQ8/Diwan",
+   "homepage": "https://siteq8.github.io/Diwan/",
+   "stars": 1,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-07-08T05:52:04Z",
+   "pushed": "2026-12-23T12:20:50Z",
+   "topics": [
+    "arabic",
+    "ciso",
+    "client-side",
+    "compliance",
+    "cybersecurity",
+    "governance"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Dir",
+   "description": "Dir' is a cyber range for a fictional desalination plant in Saudi Arabia, where people who protect industrial control systems practise stopping attacks without touching a real plant.",
+   "url": "https://github.com/SiteQ8/Dir",
+   "homepage": "https://dir.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-27T15:33:41Z",
+   "pushed": "2026-12-23T12:20:44Z",
+   "topics": [
+    "bilingual",
+    "cyber-range",
+    "desalination",
+    "ics-security",
+    "iec-62443",
+    "industrial-control-systems"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "daily-ayah",
+   "description": "Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read.",
+   "url": "https://github.com/SiteQ8/daily-ayah",
+   "homepage": "https://siteq8.github.io/daily-ayah/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2025-11-03T08:12:29Z",
+   "pushed": "2026-12-23T12:20:34Z",
+   "topics": [
+    "arabic",
+    "ayah",
+    "bilingual",
+    "daily-ayah",
+    "dark-mode",
+    "gcc"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cyberstrategy-workbench",
+   "description": "Five worksheets for the person who leads security in an organisation, from the first 90 days to the brief that goes to the board.",
+   "url": "https://github.com/SiteQ8/cyberstrategy-workbench",
+   "homepage": "https://siteq8.github.io/cyberstrategy-workbench/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-05T10:10:47Z",
+   "pushed": "2026-12-23T12:20:30Z",
+   "topics": [
+    "ciso",
+    "cybersecurity",
+    "governance",
+    "leaders",
+    "security-strategy",
+    "strategy"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Cybersecurity-in-the-Gulf",
+   "description": "Companion to the book Cybersecurity in the Gulf: Foundations, Regulation, and Practice for the GCC States. Course map, exercise templates, errata and tool links. The book is sold on Amazon; all rights reserved.",
+   "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
+   "homepage": "https://cyberingulf.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-10-03T16:42:52Z",
+   "pushed": "2026-12-23T12:20:25Z",
+   "topics": [
+    "bahrain",
+    "course-materials",
+    "critical-infrastructure",
+    "cybersecurity",
+    "gcc",
+    "gulf"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cybersec-toolkit",
+   "description": "CyberSec Toolkit is a guide to twenty security tools for people who are starting out, with what each one is for, what to try first and how to start it safely.",
+   "url": "https://github.com/SiteQ8/cybersec-toolkit",
+   "homepage": "https://github.3li.info/cybersec-toolkit/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-07T09:58:17Z",
+   "pushed": "2026-12-23T12:20:23Z",
+   "topics": [
+    "beginners",
+    "cybersecurity",
+    "learning",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CyberPolicy-KW",
+   "description": "A library of 30 information security documents in Arabic and English, for the people who write policy in Kuwaiti organisations.",
+   "url": "https://github.com/SiteQ8/CyberPolicy-KW",
+   "homepage": "https://siteq8.github.io/CyberPolicy-KW/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-09T16:56:11Z",
+   "pushed": "2026-12-23T12:20:19Z",
+   "topics": [
+    "access-control",
+    "arabic",
+    "bilingual",
+    "cis-controls",
+    "citra",
+    "compliance"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CyberArsenal",
+   "description": "CyberArsenal is an index of security tools sorted by what they are for, with one line on what each tool does and links to its site and its code.",
+   "url": "https://github.com/SiteQ8/CyberArsenal",
+   "homepage": "https://siteq8.github.io/CyberArsenal/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-03-04T13:24:02Z",
+   "pushed": "2026-12-23T12:20:15Z",
+   "topics": [
+    "awesome-list",
+    "cybersecurity",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ctf-notes",
+   "description": "CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.",
+   "url": "https://github.com/SiteQ8/ctf-notes",
+   "homepage": "https://siteq8.github.io/ctf-notes/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2025-10-26T19:18:45Z",
+   "pushed": "2026-12-23T12:20:08Z",
+   "topics": [
+    "blueteam",
+    "blueteam-tools",
+    "blueteaming",
+    "ctf",
+    "ctf-tools",
+    "cyber"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "corf-compliance-tool",
+   "description": "A tool for assessing several banks or finance companies against the resilience framework of the Central Bank of Kuwait. It keeps each assessment on its own, from the risk profile to the plan for its gaps, and prints the report.",
+   "url": "https://github.com/SiteQ8/corf-compliance-tool",
+   "homepage": "https://github.3li.info/corf-compliance-tool/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-03-04T08:32:02Z",
+   "pushed": "2026-12-23T12:20:04Z",
+   "topics": [
+    "assessment-tool",
+    "banking",
+    "central-bank",
+    "compliance",
+    "corf",
+    "cyber-resilience"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CORF",
+   "description": "A workbook in which a bank assesses itself against the resilience framework of the Central Bank of Kuwait. It holds the text of each control and works out compliance and maturity from what you mark.",
+   "url": "https://github.com/SiteQ8/CORF",
+   "homepage": "https://siteq8.github.io/CORF/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-08-31T09:48:56Z",
+   "pushed": "2026-12-23T12:20:01Z",
+   "topics": [
+    "banking",
+    "cbk",
+    "central-bank-of-kuwait",
+    "compliance",
+    "corf",
+    "cyber-resilience"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ConduitShield",
+   "description": "ConduitShield is a model of a console that watches the security of an invented plant, built on the zones and conduits of IEC 62443. It is for those who study industrial security or write the requirements for such a console.",
+   "url": "https://github.com/SiteQ8/ConduitShield",
+   "homepage": "https://siteq8.github.io/ConduitShield/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-09T23:59:05Z",
+   "pushed": "2026-12-23T12:19:56Z",
+   "topics": [
+    "asset-discovery",
+    "cybersecurity",
+    "dnp3",
+    "ics-security",
+    "iec-62443",
+    "incident-response"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CloudMCP-Arsenal",
+   "description": "CloudMCP Arsenal is two small servers with twelve tools. One shows what an outsider sees of a cloud account, and the other answers with the steps to close what was left open.",
+   "url": "https://github.com/SiteQ8/CloudMCP-Arsenal",
+   "homepage": "https://siteq8.github.io/CloudMCP-Arsenal/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-04-04T16:42:09Z",
+   "pushed": "2026-12-23T12:19:51Z",
+   "topics": [
+    "ai-security",
+    "cloud-security",
+    "mcp",
+    "mcp-server",
+    "python"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ciso-executive-dashboard",
+   "description": "CISO Executive Dashboard is a list of 32 security measures for senior management, in eight sections, with how each one is worked out and where its figures come from.",
+   "url": "https://github.com/SiteQ8/ciso-executive-dashboard",
+   "homepage": "https://github.3li.info/ciso-executive-dashboard/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2025-10-17T16:49:33Z",
+   "pushed": "2026-12-23T12:19:47Z",
+   "topics": [
+    "ciso",
+    "cybersecurity",
+    "governance",
+    "kpi",
+    "security-metrics"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CISO-Dashboard",
+   "description": "CISO Dashboard is a first dashboard for the person who answers for security, with the risks, incidents, vulnerabilities and vendors on one page and a small API that feeds it your own figures.",
+   "url": "https://github.com/SiteQ8/CISO-Dashboard",
+   "homepage": "https://github.3li.info/ciso-dashboard/",
+   "stars": 4,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-17T17:57:00Z",
+   "pushed": "2026-12-23T12:19:41Z",
+   "topics": [
+    "ciso",
+    "ciso-dashboard",
+    "ciso-tools",
+    "cybersecurity",
+    "cybersecurity-tools",
+    "dashboard"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cisdash",
+   "description": "A dashboard for an organisation with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework.",
+   "url": "https://github.com/SiteQ8/cisdash",
+   "homepage": "https://siteq8.github.io/cisdash/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-03-08T07:10:09Z",
+   "pushed": "2026-12-23T12:19:36Z",
+   "topics": [
+    "cis",
+    "cybersecurity",
+    "cybersecurity-tools",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CIS-Kuwait-Assessment",
+   "description": "Short questions, in Arabic and English, that show a government entity in Kuwait where it stands on the 18 CIS Controls.",
+   "url": "https://github.com/SiteQ8/CIS-Kuwait-Assessment",
+   "homepage": "https://siteq8.github.io/CIS-Kuwait-Assessment/",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-24T15:41:32Z",
+   "pushed": "2026-12-23T12:19:28Z",
+   "topics": [
+    "cis",
+    "cybersecurity",
+    "information-security",
+    "informationsecurity",
+    "infosec",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cis-edu-tool",
+   "description": "A page for students and for teams new to the CIS Controls. It gives the question each control answers, the group you belong to and where the controls meet NIST CSF and ISO/IEC 27001.",
+   "url": "https://github.com/SiteQ8/cis-edu-tool",
+   "homepage": "https://siteq8.github.io/cis-edu-tool/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2025-11-17T07:29:21Z",
+   "pushed": "2026-12-23T12:19:21Z",
+   "topics": [
+    "cis",
+    "cyber-security",
+    "cybersec",
+    "cybersecurity",
+    "cybersecurity-education",
+    "cybersecurity-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cis-controls-tool",
+   "description": "A browser tool for the leader of a security program. Mark how far each CIS Control has come, and what is left becomes a plan in phases with dates.",
+   "url": "https://github.com/SiteQ8/cis-controls-tool",
+   "homepage": "https://siteq8.github.io/cis-controls-tool/",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "created": "2025-11-17T04:51:17Z",
+   "pushed": "2026-12-23T12:19:15Z",
+   "topics": [
+    "cis-controls",
+    "cybersecurity",
+    "cybersecurity-tools",
+    "information-security",
+    "informationsecurity"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cis-controls-platform",
+   "description": "A reference in English and Arabic that says what each CIS Control asks for and sets free tools and practical advice beside it.",
+   "url": "https://github.com/SiteQ8/cis-controls-platform",
+   "homepage": "https://siteq8.github.io/cis-controls-platform/",
+   "stars": 0,
+   "forks": 1,
+   "language": null,
+   "created": "2026-03-03T16:03:14Z",
+   "pushed": "2026-12-23T12:19:08Z",
+   "topics": [
+    "cis",
+    "cis-controls",
+    "cybersecurity",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CIS-Benchmark-Compliance-Checker",
+   "description": "A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark and writes a report.",
+   "url": "https://github.com/SiteQ8/CIS-Benchmark-Compliance-Checker",
+   "homepage": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
+   "stars": 6,
+   "forks": 1,
+   "language": "Python",
+   "created": "2025-10-23T18:30:22Z",
+   "pushed": "2026-12-23T12:19:02Z",
+   "topics": [
+    "audit",
+    "cis-benchmark",
+    "ciso",
+    "information-security",
+    "it",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CIS-Audit-Tool",
+   "description": "A browser checklist that takes an auditor through the 153 safeguards of the CIS Controls, one by one, and writes the result to a file.",
+   "url": "https://github.com/SiteQ8/CIS-Audit-Tool",
+   "homepage": "https://siteq8.github.io/CIS-Audit-Tool/",
+   "stars": 10,
+   "forks": 4,
+   "language": null,
+   "created": "2025-11-10T05:26:29Z",
+   "pushed": "2026-12-23T12:18:58Z",
+   "topics": [
+    "cis-controls",
+    "cybersecurity",
+    "cybersecurity-education",
+    "cybersecurity-tools",
+    "information-security",
+    "infosec"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cbk-corf-toolkit",
+   "description": "Thirty questions, in Arabic and English, that give a bank or a finance company a first idea of where it stands on the central bank’s resilience framework before the full assessment begins.",
+   "url": "https://github.com/SiteQ8/cbk-corf-toolkit",
+   "homepage": "https://siteq8.github.io/cbk-corf-toolkit/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-03-03T03:56:15Z",
+   "pushed": "2026-12-23T12:18:52Z",
+   "topics": [
+    "cbk",
+    "corf",
+    "cybersecurity",
+    "information-security",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CBK-Compliance-Toolkit",
+   "description": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
+   "url": "https://github.com/SiteQ8/CBK-Compliance-Toolkit",
+   "homepage": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-10-24T15:30:37Z",
+   "pushed": "2026-12-23T12:18:46Z",
+   "topics": [
+    "banking",
+    "cbk",
+    "kuw",
+    "kuwait",
+    "kuwait-codes",
+    "q8"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Bunyan",
+   "description": "Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture, for people who design systems, review them or are learning to.",
+   "url": "https://github.com/SiteQ8/Bunyan",
+   "homepage": "https://bunyan.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-24T08:20:07Z",
+   "pushed": "2026-12-23T12:18:41Z",
+   "topics": [
+    "arabic",
+    "cis-controls",
+    "cybersecurity",
+    "design-patterns",
+    "iso27001",
+    "nist"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "AZ-900-Azure-Fundamentals",
+   "description": "A study site for the AZ-900 exam in English and Arabic, with notes on its three domains, seven labs and a practice quiz of 60 questions, for anyone starting with the cloud.",
+   "url": "https://github.com/SiteQ8/AZ-900-Azure-Fundamentals",
+   "homepage": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
+   "stars": 3,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-01T15:22:45Z",
+   "pushed": "2026-12-23T12:18:30Z",
+   "topics": [
+    "az-900",
+    "azure",
+    "azure-fundamentals",
+    "certification",
+    "cloud",
+    "exam-prep"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Athar",
+   "description": "Athar is a workbench for network forensics. It writes the command for tshark, Zeek or nfdump, builds the capture filter and shows which connections repeat as regularly as a machine would, all in the browser and without the internet.",
+   "url": "https://github.com/SiteQ8/Athar",
+   "homepage": "https://siteq8.github.io/Athar/",
+   "stars": 1,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-07-09T20:22:14Z",
+   "pushed": "2026-12-23T12:18:24Z",
+   "topics": [
+    "beacon-detection",
+    "bpf",
+    "dfir",
+    "dga-detection",
+    "incident-response",
+    "netflow"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "arabic-infosec-policies",
+   "description": "Four complete information security policies in Arabic, with templates, guides and examples of how a bank, a hospital and a government body would adapt them.",
+   "url": "https://github.com/SiteQ8/arabic-infosec-policies",
+   "homepage": "https://siteq8.github.io/arabic-infosec-policies/",
+   "stars": 3,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2025-10-11T16:29:02Z",
+   "pushed": "2026-12-23T12:18:12Z",
+   "topics": [
+    "cis",
+    "cybersecurity",
+    "infosec",
+    "iso27001",
+    "nist",
+    "policies"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "arabic-cis-controls-repo",
+   "description": "Arabic CIS Controls explains two of the controls and the three implementation groups in Arabic, with a glossary of 45 terms, for people who apply the controls in Arabic.",
+   "url": "https://github.com/SiteQ8/arabic-cis-controls-repo",
+   "homepage": "https://github.3li.info/arabic-cis-controls-repo/en/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2025-10-02T05:59:22Z",
+   "pushed": "2026-12-23T12:18:08Z",
+   "topics": [
+    "arabic",
+    "cis-controls",
+    "compliance",
+    "cybersecurity",
+    "glossary"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "APIShield",
+   "description": "APIShield is a single Python file that tests an API against the ten categories OWASP published in 2023. It is for those who build APIs and those who review them.",
+   "url": "https://github.com/SiteQ8/APIShield",
+   "homepage": "https://siteq8.github.io/APIShield/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-03-09T12:30:08Z",
+   "pushed": "2026-12-23T12:18:03Z",
+   "topics": [
+    "api-security",
+    "appsec",
+    "authentication",
+    "authorization",
+    "bola",
+    "cors"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "alenezi-tool",
+   "description": "AlEnezi Tool is one Bash menu for capture the flag competitions. It asks for a file, a text or a target, writes the command, runs it and keeps a log.",
+   "url": "https://github.com/SiteQ8/alenezi-tool",
+   "homepage": "https://github.3li.info/alenezi-tool/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-04T13:42:41Z",
+   "pushed": "2026-12-23T12:17:58Z",
+   "topics": [
+    "bash",
+    "ctf",
+    "ctf-tools",
+    "cybersecurity",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "0xPlant",
+   "description": "A simulated water works with its controllers and its operator screen, guarded by a tool that divides its network and watches its values. It is for people who defend industrial systems.",
+   "url": "https://github.com/SiteQ8/0xPlant",
+   "homepage": "https://0xplant.3li.info/",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-03-11T17:48:22Z",
+   "pushed": "2026-12-23T12:17:54Z",
+   "topics": [
+    "asset-management",
+    "change-tracking",
+    "dashboard",
+    "dnp3",
+    "hmi",
+    "ics"
    ],
    "fork": false,
    "archived": false
@@ -2773,41 +2808,6 @@
    "pushed": "2026-04-05T23:09:20Z",
    "topics": [],
    "fork": true,
-   "archived": false
-  },
-  {
-   "name": "barq",
-   "description": "barq: The AWS Cloud Post Exploitation framework!",
-   "url": "https://github.com/SiteQ8/barq",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2019-09-02T19:50:08Z",
-   "pushed": "2026-03-08T17:56:01Z",
-   "topics": [],
-   "fork": true,
-   "archived": false
-  },
-  {
-   "name": "LANEye",
-   "description": "LANEye watches one subnet. It lists the hosts that answer, keeps what it has seen in a local database, and sends a message when a new one appears or a known one stops answering.",
-   "url": "https://github.com/SiteQ8/LANEye",
-   "homepage": "https://siteq8.github.io/LANEye/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-10-18T12:32:52Z",
-   "pushed": "2026-03-07T14:31:56Z",
-   "topics": [
-    "lan",
-    "network",
-    "network-security",
-    "scan",
-    "scanner",
-    "self-hosted"
-   ],
-   "fork": false,
    "archived": false
   },
   {
@@ -3219,493 +3219,498 @@
  ],
  "events": [
   {
-   "repo": "SiteQ8/corf-compliance-tool",
-   "at": "2026-12-22T17:46:07Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cisdash",
-   "at": "2026-12-22T17:46:02Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/alenezi-tool",
-   "at": "2026-12-22T17:45:44Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/TLSGuard",
-   "at": "2026-12-22T17:45:36Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Raqib",
-   "at": "2026-12-22T17:44:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-Defender-Kuwait-Hunting",
-   "at": "2026-12-22T17:43:53Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CyberArsenal",
-   "at": "2026-12-22T17:43:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CBK-Compliance-Toolkit",
-   "at": "2026-12-22T17:42:43Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/duaarepo",
-   "at": "2026-12-22T17:58:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PublicEye",
-   "at": "2026-12-22T17:38:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/sp",
-   "at": "2026-12-22T17:58:07Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SecAudit",
-   "at": "2026-12-22T17:34:49Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/phishing",
-   "at": "2026-12-22T17:34:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/sama-csf-assessment",
-   "at": "2026-12-22T17:34:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CyberPolicy-KW",
-   "at": "2026-12-22T17:33:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Mirqab",
-   "at": "2026-12-22T17:33:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/FalconOT",
-   "at": "2026-12-22T17:33:02Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cis-controls-tool",
-   "at": "2026-12-22T17:32:44Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/m365-pci-pan-hunt",
-   "at": "2026-12-22T17:46:36Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/arabic-cis-controls-repo",
-   "at": "2026-12-22T17:45:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ThreatMapper",
-   "at": "2026-12-22T17:45:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SC-100",
-   "at": "2026-12-22T17:45:23Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Miyar",
-   "at": "2026-12-22T15:53:06Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishHunter",
-   "at": "2026-12-22T17:44:40Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/OpenICS-Atlas",
-   "at": "2026-12-22T17:44:34Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ShadowPulse",
-   "at": "2026-12-22T15:51:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CyberPolicy-KW",
-   "at": "2026-12-22T17:43:07Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/sentinel-studio",
-   "at": "2026-12-22T15:50:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ctf-notes",
-   "at": "2026-12-22T17:35:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CloudMCP-Arsenal",
-   "at": "2026-12-22T17:35:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ThreatMapper",
-   "at": "2026-12-22T17:34:51Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/pythonpentools",
-   "at": "2026-12-22T17:34:31Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/python_network",
-   "at": "2026-12-22T17:34:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-23T03:02:44Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Kashif",
-   "at": "2026-12-22T15:42:37Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PublicEye",
-   "at": "2026-12-22T15:42:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/security-leadership-panel",
-   "at": "2026-12-22T15:42:06Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cisdash",
-   "at": "2026-12-22T17:32:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-Defender-Kuwait-Hunting",
-   "at": "2026-12-22T17:32:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-22T15:39:54Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/osint",
-   "at": "2026-12-22T15:36:22Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Raqib",
-   "at": "2026-12-22T15:36:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KaliMCP",
-   "at": "2026-12-22T15:36:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-22T20:42:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-23T02:11:27Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/python_network",
-   "at": "2026-12-22T15:54:10Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/owasp-top10-scanner",
-   "at": "2026-12-22T15:53:34Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/help-eworldq8",
-   "at": "2026-12-22T15:52:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CyberArsenal",
-   "at": "2026-12-22T15:49:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-PCI-Kuwait-Scanner",
-   "at": "2026-12-22T15:53:49Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Wain",
-   "at": "2026-12-22T15:39:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/duaarepo",
-   "at": "2026-12-22T15:39:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Najjab",
-   "at": "2026-12-22T15:39:07Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ics-iot-ot-framework",
-   "at": "2026-12-22T15:51:50Z",
-   "n": 1
-  },
-  {
    "repo": "SiteQ8/cybersec-toolkit",
-   "at": "2026-12-22T15:50:23Z",
+   "at": "2026-12-23T12:20:23Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/cvedb-api-dashboard",
-   "at": "2026-12-22T15:50:20Z",
+   "repo": "SiteQ8/corf-compliance-tool",
+   "at": "2026-12-23T12:20:05Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/SecureArch",
-   "at": "2026-12-22T15:50:15Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CloudMCP-Arsenal",
-   "at": "2026-12-22T15:35:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/phishing",
-   "at": "2026-12-22T15:35:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Tawash",
-   "at": "2026-12-22T15:39:10Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Markaz",
-   "at": "2026-12-22T15:35:13Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CIS-Audit-Tool",
-   "at": "2026-12-22T15:35:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Qassas",
-   "at": "2026-12-22T18:45:48Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Asli",
-   "at": "2026-12-22T18:45:31Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cvedb-api-dashboard",
-   "at": "2026-12-22T13:20:21Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/vulnscan-framework",
-   "at": "2026-12-22T18:26:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-22T18:24:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishHunter",
-   "at": "2026-12-22T13:12:53Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Tayyar",
-   "at": "2026-12-22T18:45:51Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Zad",
-   "at": "2026-12-22T18:02:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-22T18:33:45Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Hawqala",
-   "at": "2026-12-22T17:58:43Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/tls-cert-expiry-radar",
-   "at": "2026-12-22T17:57:20Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/HardHat",
-   "at": "2026-12-22T17:56:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/vulnscan-framework",
-   "at": "2026-12-22T18:01:23Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/python_network",
-   "at": "2026-12-22T17:47:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SecureArch",
-   "at": "2026-12-22T17:45:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/S7aba",
-   "at": "2026-12-22T17:44:59Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/NetHawk",
-   "at": "2026-12-22T17:44:24Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/NCA-ECC-Crosswalk",
-   "at": "2026-12-22T17:44:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/AZ-900-Azure-Fundamentals",
-   "at": "2026-12-22T17:42:37Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/secure-api-service",
-   "at": "2026-12-22T17:38:41Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishHunter",
-   "at": "2026-12-22T17:38:19Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/secureops-compass",
-   "at": "2026-12-22T17:47:42Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/security-architecture-motion-lab",
-   "at": "2026-12-22T17:35:14Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/miftah",
-   "at": "2026-12-22T17:35:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/mgh-900-github-foundations",
-   "at": "2026-12-22T17:46:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/kuwait-financial-frameworks",
-   "at": "2026-12-22T17:46:34Z",
+   "repo": "SiteQ8/arabic-infosec-policies",
+   "at": "2026-12-23T09:25:59Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/cbk-corf-toolkit",
-   "at": "2026-12-22T17:33:56Z",
+   "at": "2026-12-23T12:18:53Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-22T17:44:43Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Marsad",
-   "at": "2026-12-22T17:44:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/FalconOT",
-   "at": "2026-12-22T17:43:15Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Diwan",
-   "at": "2026-12-22T17:43:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CORF",
-   "at": "2026-12-22T17:42:57Z",
+   "repo": "SiteQ8/CBK-Compliance-Toolkit",
+   "at": "2026-12-23T12:18:47Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/Athar",
-   "at": "2026-12-22T17:42:40Z",
+   "at": "2026-12-23T12:18:25Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/LeakHound",
-   "at": "2026-12-22T17:42:29Z",
+   "repo": "SiteQ8/PhishWatch",
+   "at": "2026-12-23T13:15:00Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Rawshan",
+   "at": "2026-12-23T08:40:25Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Mirqab",
+   "at": "2026-12-23T08:39:56Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTWatch",
+   "at": "2026-12-23T08:39:42Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SC-100",
+   "at": "2026-12-23T08:40:23Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Raed",
+   "at": "2026-12-23T08:40:23Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/OSINT-Tools",
+   "at": "2026-12-23T08:40:08Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Naqsha",
+   "at": "2026-12-23T08:40:02Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/MAI",
+   "at": "2026-12-23T08:39:48Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KW-OS",
+   "at": "2026-12-23T08:39:40Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTCyberWatch",
+   "at": "2026-12-23T08:39:37Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/InfraCode",
+   "at": "2026-12-23T08:39:34Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CIS-Audit-Tool",
+   "at": "2026-12-23T08:39:19Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SecureArch",
+   "at": "2026-12-23T12:26:45Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/scam-game",
+   "at": "2026-12-23T12:26:26Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/pythonpentools",
+   "at": "2026-12-23T12:25:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/OpenICS-Atlas",
+   "at": "2026-12-23T12:24:21Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Nokhatha",
+   "at": "2026-12-23T12:24:17Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Mimar",
+   "at": "2026-12-23T12:23:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/M365-Defender-Kuwait-Hunting",
+   "at": "2026-12-23T12:22:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Hisn",
+   "at": "2026-12-23T12:21:53Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PowerShield",
+   "at": "2026-12-23T08:02:00Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/HardHat",
+   "at": "2026-12-23T12:21:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/GulfCyber",
+   "at": "2026-12-23T12:21:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PublicEye",
+   "at": "2026-12-23T08:00:39Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ConduitShield",
+   "at": "2026-12-23T12:19:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CBK-Compliance-Toolkit",
+   "at": "2026-12-23T07:59:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/APIShield",
+   "at": "2026-12-23T12:18:04Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/osint",
+   "at": "2026-12-23T07:52:08Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/M365-PCI-Kuwait-Scanner",
+   "at": "2026-12-23T07:48:34Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/MAI",
+   "at": "2026-12-23T08:06:46Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/0xPlant",
+   "at": "2026-12-23T08:06:13Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Mimar",
+   "at": "2026-12-23T07:33:29Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-23T07:32:55Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ShadowPulse",
+   "at": "2026-12-23T08:04:05Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ArabWatch",
+   "at": "2026-12-23T13:38:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/APIShield",
+   "at": "2026-12-23T07:55:01Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTCyberWatch",
+   "at": "2026-12-23T07:16:19Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KW-OS",
+   "at": "2026-12-23T07:46:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/openshift",
+   "at": "2026-12-23T07:14:15Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/security-architecture-motion-lab",
+   "at": "2026-12-23T07:41:22Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishWatch",
+   "at": "2026-12-23T13:18:41Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Naqsha",
+   "at": "2026-12-23T07:30:51Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishWatch",
+   "at": "2026-12-23T07:22:02Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/owasp-top10-scanner",
+   "at": "2026-12-23T07:14:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishHunter",
+   "at": "2026-12-23T07:14:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWT5h13ld",
+   "at": "2026-12-23T12:50:15Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-23T08:44:38Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/m365-pci-pan-hunt",
+   "at": "2026-12-23T08:41:18Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/security-architecture-motion-lab",
+   "at": "2026-12-23T08:41:17Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Wain",
+   "at": "2026-12-23T08:40:38Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Shabakah",
+   "at": "2026-12-23T08:40:37Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Raqib",
+   "at": "2026-12-23T08:40:21Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/QACyberWatch",
-   "at": "2026-12-22T17:38:36Z",
+   "at": "2026-12-23T08:40:13Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/hardnix",
-   "at": "2026-12-22T17:38:22Z",
+   "repo": "SiteQ8/secureops-compass",
+   "at": "2026-12-23T12:50:28Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/QACyberWatch",
+   "at": "2026-12-23T12:41:00Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Wa3i",
+   "at": "2026-12-23T12:28:42Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/sama-csf-assessment",
+   "at": "2026-12-23T12:26:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Rawshan",
+   "at": "2026-12-23T12:25:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/LLM-DFIR",
+   "at": "2026-12-23T12:22:44Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/domain-squatting",
+   "at": "2026-12-23T12:20:55Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/0xPlant",
+   "at": "2026-12-23T12:17:55Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Wain",
+   "at": "2026-12-23T12:28:46Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/tls-cert-expiry-radar",
+   "at": "2026-12-23T12:28:29Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ThreatMapper",
+   "at": "2026-12-23T12:28:25Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/soc-tools",
+   "at": "2026-12-23T12:28:03Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ShadowPulse",
+   "at": "2026-12-23T12:27:14Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Senyar",
+   "at": "2026-12-23T12:27:03Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/python_network",
+   "at": "2026-12-23T12:25:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishHunter",
+   "at": "2026-12-23T12:24:47Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishWatch",
+   "at": "2026-12-23T09:16:01Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishBOT",
+   "at": "2026-12-23T12:24:44Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Markaz",
+   "at": "2026-12-23T12:23:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTWatch",
+   "at": "2026-12-23T12:22:37Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/digital-inventory",
+   "at": "2026-12-23T12:20:39Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ctf-notes",
+   "at": "2026-12-23T12:20:08Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CloudMCP-Arsenal",
+   "at": "2026-12-23T07:55:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/secure-api-service",
+   "at": "2026-12-23T07:55:26Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWT5h13ld",
+   "at": "2026-12-23T08:56:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-23T08:54:49Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Bunyan",
+   "at": "2026-12-23T08:54:47Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CORF",
+   "at": "2026-12-23T07:45:05Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/secopsdash",
+   "at": "2026-12-23T08:41:14Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/cvedb-api-dashboard",
+   "at": "2026-12-23T08:40:52Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/cis-edu-tool",
+   "at": "2026-12-23T08:40:47Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Tawash",
+   "at": "2026-12-23T08:40:35Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Nokhatha",
+   "at": "2026-12-23T08:40:05Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Miyar",
+   "at": "2026-12-23T08:39:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/HardHat",
+   "at": "2026-12-23T08:39:31Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CIS-Benchmark-Compliance-Checker",
+   "at": "2026-12-23T08:39:15Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Senyar",
+   "at": "2026-12-23T09:34:45Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Tawash",
+   "at": "2026-12-23T09:30:24Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Wain",
+   "at": "2026-12-23T09:26:06Z",
    "n": 1
   }
  ]
