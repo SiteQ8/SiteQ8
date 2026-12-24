@@ -28,7 +28,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Laws and frameworks</b></summary>
 
-- **[Sadu](https://sadu.3li.info/)**: Assess your bank against the Central Bank of Kuwait’s resilience framework, control by control, through to the report. [How it works](https://sadu.3li.info/about/en/).
+- **[Sadu](https://sadu.3li.info/)**: Assess your institution against the Central Bank of Kuwait’s resilience framework, control by control, and leave with the file your independent assessor will ask for. [How it works](https://sadu.3li.info/about/en/).
 - **[Najjab](https://najjab.3li.info/)**: There has been a breach. Who to notify in the six Gulf states, and how long you have left. [How it works](https://najjab.3li.info/about/en/).
 - **[Kuwait NBCC](https://knbcc.3li.info/)**: See which of Kuwait’s National Basic Cybersecurity Controls you still lack, and plan the work before 5 October 2027. [How it works](https://knbcc.3li.info/about/en/).
 - **[Rawshan](https://rawshan.3li.info/)**: Assess Saudi Arabia’s Essential Cybersecurity Controls and see what is left. [How it works](https://rawshan.3li.info/about/en/).
