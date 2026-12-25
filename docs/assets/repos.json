@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T11:24:46.342Z",
+ "at": "2026-12-25T13:36:20.959Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
@@ -11,27 +11,6 @@
  },
  "repos": [
   {
-   "name": "KWTCyberWatch",
-   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
-   "url": "https://github.com/SiteQ8/KWTCyberWatch",
-   "homepage": "https://kwtcyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-24T10:58:57Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "kuwait",
-    "phishing",
-    "phishing-detection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Quran_Sunna",
    "description": "Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit.",
    "url": "https://github.com/SiteQ8/Quran_Sunna",
@@ -40,7 +19,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-03-09T12:03:14Z",
-   "pushed": "2026-12-24T10:50:10Z",
+   "pushed": "2026-12-25T13:29:12Z",
    "topics": [
     "arabic",
     "asma-ul-husna",
@@ -61,7 +40,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-24T10:29:10Z",
+   "pushed": "2026-12-25T13:28:07Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -69,6 +48,27 @@
     "secure",
     "security",
     "security-audit"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SC-100",
+   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
+   "url": "https://github.com/SiteQ8/SC-100",
+   "homepage": "https://siteq8.github.io/SC-100/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-08T06:16:42Z",
+   "pushed": "2026-12-25T13:16:35Z",
+   "topics": [
+    "azure-security",
+    "certification",
+    "cybersecurity-architect",
+    "defender",
+    "exam-prep",
+    "mct"
    ],
    "fork": false,
    "archived": false
@@ -82,13 +82,137 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-24T10:17:11Z",
+   "pushed": "2026-12-25T10:19:36Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
     "cybersecurity",
     "domain-monitoring",
     "javascript",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWTCyberWatch",
+   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
+   "url": "https://github.com/SiteQ8/KWTCyberWatch",
+   "homepage": "https://kwtcyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2024-11-06T12:50:11Z",
+   "pushed": "2026-12-25T08:50:19Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "kuwait",
+    "phishing",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Asli",
+   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
+   "url": "https://github.com/SiteQ8/Asli",
+   "homepage": "https://asli.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-23T13:30:26Z",
+   "pushed": "2026-12-25T06:00:02Z",
+   "topics": [
+    "anti-fraud",
+    "arabic",
+    "bilingual",
+    "certificate-transparency",
+    "kuwait",
+    "open-data"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SiteQ8",
+   "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
+   "url": "https://github.com/SiteQ8/SiteQ8",
+   "homepage": "https://github.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-09T05:31:07Z",
+   "pushed": "2026-12-24T15:47:40Z",
+   "topics": [
+    "arabic",
+    "cybersecurity",
+    "gcc",
+    "kuwait",
+    "portfolio",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Kuwait-NBCC",
+   "description": "A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.",
+   "url": "https://github.com/SiteQ8/Kuwait-NBCC",
+   "homepage": "https://knbcc.3li.info/",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-03T10:09:55Z",
+   "pushed": "2026-12-24T15:46:51Z",
+   "topics": [
+    "arabic",
+    "cis-controls",
+    "compliance",
+    "cybersecurity",
+    "grc",
+    "iso27001"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "PublicEye",
+   "description": "PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organisation the way a stranger does.",
+   "url": "https://github.com/SiteQ8/PublicEye",
+   "homepage": "https://siteq8.github.io/PublicEye/",
+   "stars": 5,
+   "forks": 1,
+   "language": "Python",
+   "created": "2026-03-09T11:43:05Z",
+   "pushed": "2026-12-24T15:04:59Z",
+   "topics": [
+    "certstream",
+    "cryptocurrency",
+    "cybersecurity",
+    "dark-web",
+    "dns",
+    "email-osint"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "phishing",
+   "description": "Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
+   "url": "https://github.com/SiteQ8/phishing",
+   "homepage": "https://siteq8.github.io/phishing/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-11-25T09:37:53Z",
+   "pushed": "2026-12-24T15:04:56Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "newly-registered-domains",
     "phishing-detection"
    ],
    "fork": false,
@@ -158,27 +282,6 @@
    "archived": false
   },
   {
-   "name": "SiteQ8",
-   "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
-   "url": "https://github.com/SiteQ8/SiteQ8",
-   "homepage": "https://github.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-24T09:42:56Z",
-   "topics": [
-    "arabic",
-    "cybersecurity",
-    "gcc",
-    "kuwait",
-    "portfolio",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "miftah",
    "description": "Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.",
    "url": "https://github.com/SiteQ8/miftah",
@@ -195,27 +298,6 @@
     "inventory",
     "ml-dsa",
     "ml-kem"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Kuwait-NBCC",
-   "description": "A tool in Arabic and English for entities in Kuwait. It measures how ready they are for the National Basic Cybersecurity Controls and puts the remaining work in order before 5 October 2027.",
-   "url": "https://github.com/SiteQ8/Kuwait-NBCC",
-   "homepage": "https://knbcc.3li.info/",
-   "stars": 1,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-03T10:09:55Z",
-   "pushed": "2026-12-24T08:22:12Z",
-   "topics": [
-    "arabic",
-    "cis-controls",
-    "compliance",
-    "cybersecurity",
-    "grc",
-    "iso27001"
    ],
    "fork": false,
    "archived": false
@@ -368,27 +450,6 @@
    "archived": false
   },
   {
-   "name": "Asli",
-   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
-   "url": "https://github.com/SiteQ8/Asli",
-   "homepage": "https://asli.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-24T06:05:32Z",
-   "topics": [
-    "anti-fraud",
-    "arabic",
-    "bilingual",
-    "certificate-transparency",
-    "kuwait",
-    "open-data"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "LLM-DFIR",
    "description": "LLM-DFIR is for the digital investigator. It finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case.",
    "url": "https://github.com/SiteQ8/LLM-DFIR",
@@ -421,46 +482,6 @@
    "pushed": "2026-12-23T17:39:00Z",
    "topics": [],
    "fork": true,
-   "archived": false
-  },
-  {
-   "name": "PublicEye",
-   "description": "PublicEye is a page and a Python command that ask public services about a domain, an address or a name. The answers come together in one place, so you see your organisation the way a stranger does.",
-   "url": "https://github.com/SiteQ8/PublicEye",
-   "homepage": "https://siteq8.github.io/PublicEye/",
-   "stars": 5,
-   "forks": 1,
-   "language": "Python",
-   "created": "2026-03-09T11:43:05Z",
-   "pushed": "2026-12-23T17:01:56Z",
-   "topics": [
-    "certstream",
-    "cryptocurrency",
-    "cybersecurity",
-    "dark-web",
-    "dns",
-    "email-osint"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "phishing",
-   "description": "Phishing Monitor is a page that watches new certificates and newly registered names, and shows the ones that carry a word of yours, such as the name of your company.",
-   "url": "https://github.com/SiteQ8/phishing",
-   "homepage": "https://siteq8.github.io/phishing/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-11-25T09:37:53Z",
-   "pushed": "2026-12-23T17:01:53Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "newly-registered-domains",
-    "phishing-detection"
-   ],
-   "fork": false,
    "archived": false
   },
   {
@@ -541,27 +562,6 @@
     "python",
     "risk-assessment",
     "vulnerability-management"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SC-100",
-   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
-   "url": "https://github.com/SiteQ8/SC-100",
-   "homepage": "https://siteq8.github.io/SC-100/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-23T13:18:16Z",
-   "topics": [
-    "azure-security",
-    "certification",
-    "cybersecurity-architect",
-    "defender",
-    "exam-prep",
-    "mct"
    ],
    "fork": false,
    "archived": false
@@ -2172,7 +2172,7 @@
    "description": "Daily Ayah is a page that shows one verse a day in the Uthmani script with its English translation, and opens any of the 114 surahs to read.",
    "url": "https://github.com/SiteQ8/daily-ayah",
    "homepage": "https://siteq8.github.io/daily-ayah/",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "language": null,
    "created": "2025-11-03T08:12:29Z",
@@ -3219,498 +3219,488 @@
  ],
  "events": [
   {
-   "repo": "SiteQ8/cybersec-toolkit",
-   "at": "2026-12-23T12:20:23Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/corf-compliance-tool",
-   "at": "2026-12-23T12:20:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/arabic-infosec-policies",
-   "at": "2026-12-23T09:25:59Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cbk-corf-toolkit",
-   "at": "2026-12-23T12:18:53Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CBK-Compliance-Toolkit",
-   "at": "2026-12-23T12:18:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Athar",
-   "at": "2026-12-23T12:18:25Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-23T13:15:00Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Rawshan",
-   "at": "2026-12-23T08:40:25Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Mirqab",
-   "at": "2026-12-23T08:39:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTWatch",
-   "at": "2026-12-23T08:39:42Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SC-100",
-   "at": "2026-12-23T08:40:23Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Raed",
-   "at": "2026-12-23T08:40:23Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/OSINT-Tools",
-   "at": "2026-12-23T08:40:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Naqsha",
-   "at": "2026-12-23T08:40:02Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/MAI",
-   "at": "2026-12-23T08:39:48Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KW-OS",
-   "at": "2026-12-23T08:39:40Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-23T08:39:37Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/InfraCode",
-   "at": "2026-12-23T08:39:34Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CIS-Audit-Tool",
-   "at": "2026-12-23T08:39:19Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SecureArch",
-   "at": "2026-12-23T12:26:45Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/scam-game",
-   "at": "2026-12-23T12:26:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/pythonpentools",
-   "at": "2026-12-23T12:25:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/OpenICS-Atlas",
-   "at": "2026-12-23T12:24:21Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Nokhatha",
-   "at": "2026-12-23T12:24:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Mimar",
-   "at": "2026-12-23T12:23:33Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-Defender-Kuwait-Hunting",
-   "at": "2026-12-23T12:22:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Hisn",
-   "at": "2026-12-23T12:21:53Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PowerShield",
-   "at": "2026-12-23T08:02:00Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/HardHat",
-   "at": "2026-12-23T12:21:33Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/GulfCyber",
-   "at": "2026-12-23T12:21:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PublicEye",
-   "at": "2026-12-23T08:00:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ConduitShield",
-   "at": "2026-12-23T12:19:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CBK-Compliance-Toolkit",
-   "at": "2026-12-23T07:59:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/APIShield",
-   "at": "2026-12-23T12:18:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/osint",
-   "at": "2026-12-23T07:52:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-PCI-Kuwait-Scanner",
-   "at": "2026-12-23T07:48:34Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/MAI",
-   "at": "2026-12-23T08:06:46Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/0xPlant",
-   "at": "2026-12-23T08:06:13Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Mimar",
-   "at": "2026-12-23T07:33:29Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T23:11:57Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-23T07:32:55Z",
+   "at": "2026-12-25T08:30:39Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/ShadowPulse",
-   "at": "2026-12-23T08:04:05Z",
+   "repo": "SiteQ8/phishing",
+   "at": "2026-12-24T15:04:56Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/ArabWatch",
-   "at": "2026-12-23T13:38:11Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T22:13:50Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/APIShield",
-   "at": "2026-12-23T07:55:01Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T22:09:29Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T04:32:38Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-23T07:16:19Z",
+   "at": "2026-12-24T10:58:58Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/KW-OS",
-   "at": "2026-12-23T07:46:11Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T20:51:17Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/openshift",
-   "at": "2026-12-23T07:14:15Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T20:26:40Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/security-architecture-motion-lab",
-   "at": "2026-12-23T07:41:22Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T05:32:57Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-23T13:18:41Z",
+   "repo": "SiteQ8/Sadu",
+   "at": "2026-12-24T09:41:22Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Naqsha",
-   "at": "2026-12-23T07:30:51Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T19:37:05Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-23T07:22:02Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T21:02:50Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/owasp-top10-scanner",
-   "at": "2026-12-23T07:14:30Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T00:45:47Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/PhishHunter",
-   "at": "2026-12-23T07:14:12Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T22:42:53Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/KWT5h13ld",
-   "at": "2026-12-23T12:50:15Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T23:33:52Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-23T08:44:38Z",
+   "repo": "SiteQ8/KWTCyberWatch",
+   "at": "2026-12-23T17:03:49Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/m365-pci-pan-hunt",
-   "at": "2026-12-23T08:41:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/security-architecture-motion-lab",
-   "at": "2026-12-23T08:41:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Wain",
-   "at": "2026-12-23T08:40:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Shabakah",
-   "at": "2026-12-23T08:40:37Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Raqib",
-   "at": "2026-12-23T08:40:21Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/QACyberWatch",
-   "at": "2026-12-23T08:40:13Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/secureops-compass",
-   "at": "2026-12-23T12:50:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/QACyberWatch",
-   "at": "2026-12-23T12:41:00Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Wa3i",
-   "at": "2026-12-23T12:28:42Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/sama-csf-assessment",
-   "at": "2026-12-23T12:26:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Rawshan",
-   "at": "2026-12-23T12:25:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/LLM-DFIR",
-   "at": "2026-12-23T12:22:44Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/domain-squatting",
-   "at": "2026-12-23T12:20:55Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/0xPlant",
-   "at": "2026-12-23T12:17:55Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Wain",
-   "at": "2026-12-23T12:28:46Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/tls-cert-expiry-radar",
-   "at": "2026-12-23T12:28:29Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ThreatMapper",
-   "at": "2026-12-23T12:28:25Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/soc-tools",
-   "at": "2026-12-23T12:28:03Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ShadowPulse",
-   "at": "2026-12-23T12:27:14Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Senyar",
-   "at": "2026-12-23T12:27:03Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/python_network",
-   "at": "2026-12-23T12:25:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishHunter",
-   "at": "2026-12-23T12:24:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishWatch",
-   "at": "2026-12-23T09:16:01Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishBOT",
-   "at": "2026-12-23T12:24:44Z",
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T10:40:31Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/Markaz",
-   "at": "2026-12-23T12:23:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTWatch",
-   "at": "2026-12-23T12:22:37Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/digital-inventory",
-   "at": "2026-12-23T12:20:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ctf-notes",
-   "at": "2026-12-23T12:20:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CloudMCP-Arsenal",
-   "at": "2026-12-23T07:55:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/secure-api-service",
-   "at": "2026-12-23T07:55:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWT5h13ld",
-   "at": "2026-12-23T08:56:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-23T08:54:49Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Bunyan",
-   "at": "2026-12-23T08:54:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CORF",
-   "at": "2026-12-23T07:45:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/secopsdash",
-   "at": "2026-12-23T08:41:14Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cvedb-api-dashboard",
-   "at": "2026-12-23T08:40:52Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cis-edu-tool",
-   "at": "2026-12-23T08:40:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Tawash",
-   "at": "2026-12-23T08:40:35Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Nokhatha",
-   "at": "2026-12-23T08:40:05Z",
+   "at": "2026-12-24T07:32:17Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/Miyar",
-   "at": "2026-12-23T08:39:57Z",
+   "at": "2026-12-24T07:30:26Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/HardHat",
-   "at": "2026-12-23T08:39:31Z",
+   "repo": "SiteQ8/phishing",
+   "at": "2026-12-23T16:16:58Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PublicEye",
+   "at": "2026-12-23T16:11:45Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T22:09:43Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T21:50:13Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTCyberWatch",
+   "at": "2026-12-23T17:10:36Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/secureops-compass",
+   "at": "2026-12-23T13:09:14Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Zad",
+   "at": "2026-12-23T12:28:51Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/security-architecture-motion-lab",
+   "at": "2026-12-23T12:26:49Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/owasp-top10-scanner",
+   "at": "2026-12-23T12:24:38Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/QACyberWatch",
+   "at": "2026-12-23T16:59:20Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/m365-pci-pan-hunt",
+   "at": "2026-12-23T12:22:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTCyberWatch",
+   "at": "2026-12-23T12:22:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/InfraCode",
+   "at": "2026-12-23T12:22:06Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/FalconOT",
+   "at": "2026-12-23T12:21:04Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CISO-Dashboard",
+   "at": "2026-12-23T12:19:42Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ArabWatch",
+   "at": "2026-12-23T12:18:16Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/arabic-cis-controls-repo",
+   "at": "2026-12-23T12:18:08Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/scam-game",
+   "at": "2026-12-23T12:40:58Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-24T07:13:32Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Najjab",
+   "at": "2026-12-24T07:12:14Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/security-leadership-panel",
+   "at": "2026-12-23T12:26:53Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-23T16:17:51Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SecAudit",
+   "at": "2026-12-23T12:26:29Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/QACyberWatch",
+   "at": "2026-12-23T12:25:18Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PublicEye",
+   "at": "2026-12-23T12:25:06Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/phishing",
+   "at": "2026-12-23T12:24:51Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/NetMap",
+   "at": "2026-12-23T12:24:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/miftah",
+   "at": "2026-12-23T12:23:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/M365-PCI-Kuwait-Scanner",
+   "at": "2026-12-23T12:22:53Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/LeakHound",
+   "at": "2026-12-23T12:22:39Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ics-iot-ot-hardening",
+   "at": "2026-12-23T12:22:02Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/duaarepo",
+   "at": "2026-12-23T12:20:59Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Diwan",
+   "at": "2026-12-23T12:20:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CORF",
+   "at": "2026-12-23T12:20:01Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/cis-controls-tool",
+   "at": "2026-12-23T12:19:16Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/cis-controls-platform",
+   "at": "2026-12-23T12:19:08Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Bunyan",
+   "at": "2026-12-23T12:18:41Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Soor",
+   "at": "2026-12-23T08:54:44Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/field-manual",
+   "at": "2026-12-23T08:41:10Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ics-iot-ot-hardening",
+   "at": "2026-12-23T08:41:04Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/NCA-ECC-Crosswalk",
+   "at": "2026-12-23T08:00:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ShadowPulse",
+   "at": "2026-12-23T08:40:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Sadu",
+   "at": "2026-12-23T08:40:31Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Marsad",
+   "at": "2026-12-23T08:39:53Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ConduitShield",
+   "at": "2026-12-23T08:39:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/secopsdash",
+   "at": "2026-12-23T07:59:17Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Asli",
+   "at": "2026-12-23T08:39:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/sp",
+   "at": "2026-12-23T08:38:27Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/python_network",
+   "at": "2026-12-23T07:55:20Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Soor",
+   "at": "2026-12-23T12:28:08Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-23T12:27:55Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/S7aba",
+   "at": "2026-12-23T12:26:00Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ics-iot-ot-framework",
+   "at": "2026-12-23T07:48:18Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Zad",
+   "at": "2026-12-23T07:46:54Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/cbk-corf-toolkit",
+   "at": "2026-12-23T07:46:20Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Ghirbal",
+   "at": "2026-12-23T12:21:27Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SC-100",
+   "at": "2026-12-23T07:45:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CIS-Kuwait-Assessment",
+   "at": "2026-12-23T12:19:28Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/CIS-Benchmark-Compliance-Checker",
-   "at": "2026-12-23T08:39:15Z",
+   "at": "2026-12-23T12:19:02Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Senyar",
-   "at": "2026-12-23T09:34:45Z",
+   "repo": "SiteQ8/m365-pci-pan-hunt",
+   "at": "2026-12-23T07:42:05Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Tawash",
-   "at": "2026-12-23T09:30:24Z",
+   "repo": "SiteQ8/duaarepo",
+   "at": "2026-12-23T07:32:38Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Mirqab",
+   "at": "2026-12-23T07:30:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/M365-Defender-Kuwait-Hunting",
+   "at": "2026-12-23T08:07:29Z",
    "n": 1
   },
   {
    "repo": "SiteQ8/Wain",
-   "at": "2026-12-23T09:26:06Z",
+   "at": "2026-12-23T08:06:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/alenezi-tool",
+   "at": "2026-12-23T08:04:13Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/TLSGuard",
+   "at": "2026-12-23T08:02:03Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/owasp-top10-scanner",
+   "at": "2026-12-23T08:01:41Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SecAudit",
+   "at": "2026-12-23T07:55:58Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Athar",
+   "at": "2026-12-23T07:53:43Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/AZ-900-Azure-Fundamentals",
+   "at": "2026-12-23T07:14:38Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/phishing",
+   "at": "2026-12-23T07:53:39Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CISO-Dashboard",
+   "at": "2026-12-23T07:14:22Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/soc-tools",
+   "at": "2026-12-23T07:46:07Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/PhishBOT",
+   "at": "2026-12-23T13:09:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/LeakHound",
+   "at": "2026-12-23T07:42:31Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Soor",
+   "at": "2026-12-23T07:30:43Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/CyberPolicy-KW",
+   "at": "2026-12-23T09:25:57Z",
    "n": 1
   }
  ]
