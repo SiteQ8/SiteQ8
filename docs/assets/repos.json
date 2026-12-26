@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:36:20.959Z",
+ "at": "2026-12-26T18:01:36.160Z",
  "source": "snapshot",
  "user": {
   "public_repos": 170,
@@ -19,7 +19,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-03-09T12:03:14Z",
-   "pushed": "2026-12-25T13:29:12Z",
+   "pushed": "2026-12-26T17:59:03Z",
    "topics": [
     "arabic",
     "asma-ul-husna",
@@ -40,7 +40,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-25T13:28:07Z",
+   "pushed": "2026-12-26T16:28:12Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -48,27 +48,6 @@
     "secure",
     "security",
     "security-audit"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SC-100",
-   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
-   "url": "https://github.com/SiteQ8/SC-100",
-   "homepage": "https://siteq8.github.io/SC-100/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-25T13:16:35Z",
-   "topics": [
-    "azure-security",
-    "certification",
-    "cybersecurity-architect",
-    "defender",
-    "exam-prep",
-    "mct"
    ],
    "fork": false,
    "archived": false
@@ -82,7 +61,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-25T10:19:36Z",
+   "pushed": "2026-12-26T16:02:24Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -103,7 +82,7 @@
    "forks": 1,
    "language": "Python",
    "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-25T08:50:19Z",
+   "pushed": "2026-12-26T14:16:18Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -124,7 +103,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-25T06:00:02Z",
+   "pushed": "2026-12-26T12:55:02Z",
    "topics": [
     "anti-fraud",
     "arabic",
@@ -132,6 +111,27 @@
     "certificate-transparency",
     "kuwait",
     "open-data"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SC-100",
+   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
+   "url": "https://github.com/SiteQ8/SC-100",
+   "homepage": "https://siteq8.github.io/SC-100/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-08T06:16:42Z",
+   "pushed": "2026-12-26T12:37:27Z",
+   "topics": [
+    "azure-security",
+    "certification",
+    "cybersecurity-architect",
+    "defender",
+    "exam-prep",
+    "mct"
    ],
    "fork": false,
    "archived": false
@@ -145,7 +145,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-24T15:47:40Z",
+   "pushed": "2026-12-25T13:36:22Z",
    "topics": [
     "arabic",
     "cybersecurity",
@@ -3220,6 +3220,161 @@
  "events": [
   {
    "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T14:08:02Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:29:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T16:26:37Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T12:55:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T23:55:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T15:04:26Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T23:03:09Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T23:01:25Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:18:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T16:28:50Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T23:35:24Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:18:33Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:17:04Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:43:04Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:16:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T12:20:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T05:54:38Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T16:27:34Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T07:51:20Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T16:25:45Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T14:07:05Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Kuwait-NBCC",
+   "at": "2026-12-24T08:22:12Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T12:51:21Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Rawshan",
+   "at": "2026-12-24T07:32:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-24T18:46:44Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T13:14:16Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-24T14:20:47Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T01:04:05Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/QACyberWatch",
+   "at": "2026-12-24T14:09:22Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T07:21:57Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-25T00:20:30Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-12-24T23:11:57Z",
    "n": 1
   },
@@ -3546,161 +3701,6 @@
   {
    "repo": "SiteQ8/secopsdash",
    "at": "2026-12-23T07:59:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Asli",
-   "at": "2026-12-23T08:39:11Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/sp",
-   "at": "2026-12-23T08:38:27Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/python_network",
-   "at": "2026-12-23T07:55:20Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Soor",
-   "at": "2026-12-23T12:28:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-23T12:27:55Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/S7aba",
-   "at": "2026-12-23T12:26:00Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/ics-iot-ot-framework",
-   "at": "2026-12-23T07:48:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Zad",
-   "at": "2026-12-23T07:46:54Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/cbk-corf-toolkit",
-   "at": "2026-12-23T07:46:20Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Ghirbal",
-   "at": "2026-12-23T12:21:27Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SC-100",
-   "at": "2026-12-23T07:45:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CIS-Kuwait-Assessment",
-   "at": "2026-12-23T12:19:28Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CIS-Benchmark-Compliance-Checker",
-   "at": "2026-12-23T12:19:02Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/m365-pci-pan-hunt",
-   "at": "2026-12-23T07:42:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/duaarepo",
-   "at": "2026-12-23T07:32:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Mirqab",
-   "at": "2026-12-23T07:30:33Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/M365-Defender-Kuwait-Hunting",
-   "at": "2026-12-23T08:07:29Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Wain",
-   "at": "2026-12-23T08:06:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/alenezi-tool",
-   "at": "2026-12-23T08:04:13Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/TLSGuard",
-   "at": "2026-12-23T08:02:03Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/owasp-top10-scanner",
-   "at": "2026-12-23T08:01:41Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SecAudit",
-   "at": "2026-12-23T07:55:58Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Athar",
-   "at": "2026-12-23T07:53:43Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/AZ-900-Azure-Fundamentals",
-   "at": "2026-12-23T07:14:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/phishing",
-   "at": "2026-12-23T07:53:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CISO-Dashboard",
-   "at": "2026-12-23T07:14:22Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/soc-tools",
-   "at": "2026-12-23T07:46:07Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PhishBOT",
-   "at": "2026-12-23T13:09:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/LeakHound",
-   "at": "2026-12-23T07:42:31Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Soor",
-   "at": "2026-12-23T07:30:43Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/CyberPolicy-KW",
-   "at": "2026-12-23T09:25:57Z",
    "n": 1
   }
  ]
