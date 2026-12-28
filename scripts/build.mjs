@@ -186,7 +186,7 @@ ${groups.map((g) => `<details>\n<summary><b>${e(g.en)}</b></summary>\n\n${list(g
 
 ## My books
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/assets/books-en.webp" width="320" align="right" alt="${e(w.booksAlt)}"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/assets/books-en.webp" width="38%" align="right" alt="${e(w.booksAlt)}"></a>
 
 **[Cybersecurity in the Gulf](https://cyberingulf.3li.info/)** is my English textbook for university courses.
 

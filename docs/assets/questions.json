@@ -95,12 +95,12 @@
   "ar": "متى يقرأ الحاسوب الكمي بياناتنا؟",
   "en": "When could a quantum computer read our data?",
   "file": {
-   "ar": "miftah",
-   "en": "miftah"
+   "ar": "miftah-ar",
+   "en": "miftah-en"
   },
   "size": [
    1600,
-   1168
+   1056
   ]
  },
  {

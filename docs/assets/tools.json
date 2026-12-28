@@ -236,11 +236,11 @@
     "en": "Miftah"
    },
    "what": {
-    "ar": "أي تشفير عندك يكسره الحاسوب الكمي، وبماذا تستبدله.",
-    "en": "Which of your encryption a quantum computer would break, and what to replace it with."
+    "ar": "أي تشفير عندك يكسره الحاسوب الكمي، وبماذا تستبدله، وما الذي تحقق من أهدافك.",
+    "en": "Which of your encryption a quantum computer would break, what replaces it, and how far each goal has come."
    },
-   "more": "«مفتاح» أداة لمن يدير أمن الأنظمة، تجرد التشفير المستخدم في الشيفرة والشهادات والخوادم، وتبين ما يكسره الحاسوب الكمي منه وما يحل محله. Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.",
-   "about": "Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, and shows what a quantum computer would break and what replaces it.",
+   "more": "«مفتاح» أداة لمن يدير أمن الأنظمة، تجرد التشفير المستخدم في الشيفرة والشهادات والخوادم، وتبين ما يكسره الحاسوب الكمي منه وما يحل محله، وتقيس في كل فحص ما تحقق من أهداف الانتقال. Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, shows what a quantum computer would break and what replaces it, and measures the goals of the move at every scan. Post quantum cryptography (PQC), CBOM.",
+   "about": "Miftah is for people who look after the security of systems. It lists the cryptography in their code, certificates and servers, shows what a quantum computer would break and what replaces it, and measures the goals of the move at every scan.",
    "site": "https://siteq8.github.io/miftah/",
    "open": {
     "en": "https://siteq8.github.io/miftah/",

@@ -170,7 +170,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 <details>
 <summary><b>Encryption and certificates</b></summary>
 
-- **[Miftah](https://siteq8.github.io/miftah/)**: Which of your encryption a quantum computer would break, and what to replace it with.
+- **[Miftah](https://siteq8.github.io/miftah/)**: Which of your encryption a quantum computer would break, what replaces it, and how far each goal has come.
 - **[Tayyar](https://tayyar.3li.info/)**: Reads certificates as they are issued and tells you which ones imitate your name. [How it works](https://tayyar.3li.info/about/en/).
 - **[TLS Cert Expiry Radar](https://siteq8.github.io/tls-cert-expiry-radar/)**: Which of your certificates expires first, and how long it has. [How it works](https://siteq8.github.io/tls-cert-expiry-radar/about/).
 - **[TLSGuard](https://github.3li.info/tlsguard/)**: A grade for your server’s TLS, and what would raise it.
@@ -238,7 +238,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 
 ## My books
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/assets/books-en.webp" width="320" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/assets/books-en.webp" width="38%" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
 **[Cybersecurity in the Gulf](https://cyberingulf.3li.info/)** is my English textbook for university courses.
 
