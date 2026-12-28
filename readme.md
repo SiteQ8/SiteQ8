@@ -242,7 +242,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 
 **[Cybersecurity in the Gulf](https://cyberingulf.3li.info/)** is my English textbook for university courses.
 
-**[المرجع الخليجي الشامل في الأمن السيبراني](https://gulfcyber.3li.info/)**&lrm; is my Arabic reference for universities and government bodies.
+My Arabic reference for universities and government bodies is **[المرجع الخليجي الشامل في الأمن السيبراني](https://gulfcyber.3li.info/)**&lrm;.
 
 What these tools gather every week, the notification deadlines, the laws and the look-alike domains, goes into the next editions of both. [Which tool serves which chapter](https://cyberingulf.3li.info/tools/).
 

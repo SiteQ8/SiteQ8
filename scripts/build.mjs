@@ -190,7 +190,7 @@ ${groups.map((g) => `<details>\n<summary><b>${e(g.en)}</b></summary>\n\n${list(g
 
 **[Cybersecurity in the Gulf](https://cyberingulf.3li.info/)** is my English textbook for university courses.
 
-**[المرجع الخليجي الشامل في الأمن السيبراني](https://gulfcyber.3li.info/)**&lrm; is my Arabic reference for universities and government bodies.
+My Arabic reference for universities and government bodies is **[المرجع الخليجي الشامل في الأمن السيبراني](https://gulfcyber.3li.info/)**&lrm;.
 
 ${w.books[1]} [Which tool serves which chapter](https://cyberingulf.3li.info/tools/).
 
