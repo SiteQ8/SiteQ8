@@ -923,11 +923,11 @@
     "en": "CBK Compliance Toolkit"
    },
    "what": {
-    "ar": "مثال على عرض نتيجة الالتزام بإطار بنك الكويت المركزي لعام 2020 على الإدارة.",
-    "en": "An example of how to show management a bank’s result against the 2020 CBK framework."
+    "ar": "مثال على عرض نتيجة الالتزام بإطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي على الإدارة.",
+    "en": "An example of how to show management a bank’s result against the resilience framework of the Central Bank of Kuwait."
    },
-   "more": "لوحة تبين كيف تعرض على إدارة البنك نتيجة التزامه بإطار الأمن السيبراني الذي أصدره بنك الكويت المركزي عام 2020، وفيها مجالات الإطار الفرعية كلها، وعددها 36 في أربعة مجالات رئيسية. A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
-   "about": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
+   "more": "لوحة تبين كيف تعرض على إدارة البنك نتيجة التزامه بإطار المرونة السيبرانية والتشغيلية الذي أصدره بنك الكويت المركزي في ديسمبر 2025، وفيها مجالات الإطار الفرعية كلها، وعددها 93 في ثلاث مجموعات. A dashboard that shows how a bank’s result against the Cyber and Operational Resilience Framework (CORF) of the Central Bank of Kuwait can be put in front of its management, with all 93 subdomains of the framework in its three baselines.",
+   "about": "A dashboard that shows how a bank’s result against the Cyber and Operational Resilience Framework (CORF) of the Central Bank of Kuwait can be put in front of its management, with all 93 subdomains of the framework in its three baselines.",
    "site": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
    "open": {
     "en": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
