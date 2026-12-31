@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T09:03:27.083Z",
+ "at": "2026-12-31T15:55:00.365Z",
  "source": "snapshot",
  "user": {
-  "public_repos": 177,
+  "public_repos": 179,
   "followers": 29,
   "following": 13,
   "avatar": "https://avatars.githubusercontent.com/u/311682?v=4",
@@ -10,6 +10,352 @@
   "bio": "Kuwaiti, Passionate about Computers, Information Security, Networks, IoT, Toastmasters, Volunteering, Aviation & Education."
  },
  "repos": [
+  {
+   "name": "SiteQ8",
+   "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
+   "url": "https://github.com/SiteQ8/SiteQ8",
+   "homepage": "https://github.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-09T05:31:07Z",
+   "pushed": "2026-12-31T15:54:47Z",
+   "topics": [
+    "arabic",
+    "cybersecurity",
+    "gcc",
+    "kuwait",
+    "portfolio",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Kuwait-Counter-Fraud-Framework",
+   "description": null,
+   "url": "https://github.com/SiteQ8/Kuwait-Counter-Fraud-Framework",
+   "homepage": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T15:46:34Z",
+   "pushed": "2026-12-31T15:50:43Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Raed",
+   "description": "Raed is an Arabic register of published vulnerabilities. Every hour it reads what the CVE Program has published and writes a summary in Arabic for the people who manage vulnerabilities.",
+   "url": "https://github.com/SiteQ8/Raed",
+   "homepage": "https://cve.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-10-25T04:54:26Z",
+   "pushed": "2026-12-31T15:28:10Z",
+   "topics": [
+    "cve",
+    "cve-scanning",
+    "cve-search",
+    "secure",
+    "security",
+    "security-audit"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Asli",
+   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
+   "url": "https://github.com/SiteQ8/Asli",
+   "homepage": "https://asli.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-23T13:30:26Z",
+   "pushed": "2026-12-31T14:31:36Z",
+   "topics": [
+    "anti-fraud",
+    "arabic",
+    "bilingual",
+    "certificate-transparency",
+    "kuwait",
+    "open-data"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "SC-100",
+   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
+   "url": "https://github.com/SiteQ8/SC-100",
+   "homepage": "https://siteq8.github.io/SC-100/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-08T06:16:42Z",
+   "pushed": "2026-12-31T14:01:21Z",
+   "topics": [
+    "azure-security",
+    "certification",
+    "cybersecurity-architect",
+    "defender",
+    "exam-prep",
+    "mct"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "cisdash",
+   "description": "A dashboard for an organisation with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework.",
+   "url": "https://github.com/SiteQ8/cisdash",
+   "homepage": "https://siteq8.github.io/cisdash/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-03-08T07:10:09Z",
+   "pushed": "2026-12-31T09:53:44Z",
+   "topics": [
+    "cis",
+    "cybersecurity",
+    "cybersecurity-tools",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Sadu",
+   "description": "Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.",
+   "url": "https://github.com/SiteQ8/Sadu",
+   "homepage": "https://sadu.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-27T19:42:54Z",
+   "pushed": "2026-12-31T09:53:40Z",
+   "topics": [
+    "arabic",
+    "bilingual",
+    "cbk",
+    "compliance",
+    "corf",
+    "crosswalk"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Markaz",
+   "description": "Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.",
+   "url": "https://github.com/SiteQ8/Markaz",
+   "homepage": "https://siteq8.github.io/Markaz/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-04T09:53:46Z",
+   "pushed": "2026-12-31T09:40:04Z",
+   "topics": [
+    "arabic",
+    "bilingual",
+    "compliance",
+    "cybersecurity",
+    "gcc",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "ics-iot-ot-hardening",
+   "description": "A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.",
+   "url": "https://github.com/SiteQ8/ics-iot-ot-hardening",
+   "homepage": "https://siteq8.github.io/ics-iot-ot-hardening/gui/",
+   "stars": 17,
+   "forks": 3,
+   "language": "Python",
+   "created": "2025-10-01T04:59:23Z",
+   "pushed": "2026-12-31T09:39:50Z",
+   "topics": [
+    "ics",
+    "ics-security",
+    "iot",
+    "iot-security",
+    "ot",
+    "ot-security"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "kuwait-financial-frameworks",
+   "description": "A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published.",
+   "url": "https://github.com/SiteQ8/kuwait-financial-frameworks",
+   "homepage": "https://github.3li.info/kuwait-financial-frameworks/",
+   "stars": 0,
+   "forks": 1,
+   "language": null,
+   "created": "2025-09-29T17:28:04Z",
+   "pushed": "2026-12-31T09:39:43Z",
+   "topics": [
+    "banking",
+    "cbk",
+    "compliance",
+    "fintech",
+    "kuwait",
+    "pci-dss"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "owasp-top10-scanner",
+   "description": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
+   "url": "https://github.com/SiteQ8/owasp-top10-scanner",
+   "homepage": "https://github.3li.info/owasp-top10-scanner/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-09-26T18:01:07Z",
+   "pushed": "2026-12-31T09:39:39Z",
+   "topics": [
+    "cybersecurity",
+    "open-source",
+    "owasp",
+    "owasp-top-10"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "sama-csf-assessment",
+   "description": "Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum.",
+   "url": "https://github.com/SiteQ8/sama-csf-assessment",
+   "homepage": "https://siteq8.github.io/sama-csf-assessment/",
+   "stars": 4,
+   "forks": 2,
+   "language": null,
+   "created": "2025-11-16T05:03:16Z",
+   "pushed": "2026-12-31T09:28:32Z",
+   "topics": [
+    "arabic",
+    "assessment-tool",
+    "bilingual",
+    "cis-controls",
+    "compliance",
+    "cybersecurity"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Hisn",
+   "description": "Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their boundaries and the data that moves between them, then lists every place that names no control.",
+   "url": "https://github.com/SiteQ8/Hisn",
+   "homepage": "https://siteq8.github.io/Hisn/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-08-30T21:00:53Z",
+   "pushed": "2026-12-31T09:28:30Z",
+   "topics": [
+    "architecture",
+    "blueprint",
+    "cis-controls",
+    "compliance",
+    "diagrams-as-code",
+    "gdpr"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Bahrain-Baseline-Controls",
+   "description": "Bahrain Baseline Cybersecurity Controls, bilingual toolkit",
+   "url": "https://github.com/SiteQ8/Bahrain-Baseline-Controls",
+   "homepage": "https://siteq8.github.io/Bahrain-Baseline-Controls/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T08:19:48Z",
+   "pushed": "2026-12-31T09:25:01Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CBK-Compliance-Toolkit",
+   "description": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
+   "url": "https://github.com/SiteQ8/CBK-Compliance-Toolkit",
+   "homepage": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-10-24T15:30:37Z",
+   "pushed": "2026-12-31T09:17:51Z",
+   "topics": [
+    "banking",
+    "cbk",
+    "kuw",
+    "kuwait",
+    "kuwait-codes",
+    "q8"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWTCyberWatch",
+   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
+   "url": "https://github.com/SiteQ8/KWTCyberWatch",
+   "homepage": "https://kwtcyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2024-11-06T12:50:11Z",
+   "pushed": "2026-12-31T09:07:29Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "kuwait",
+    "phishing",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Saudi-Cloud-Controls",
+   "description": "Readiness toolkit for the Saudi Cloud Cybersecurity Controls CCC-2:2024, for cloud providers and their customers, in Arabic and English",
+   "url": "https://github.com/SiteQ8/Saudi-Cloud-Controls",
+   "homepage": "https://siteq8.github.io/Saudi-Cloud-Controls/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T07:23:01Z",
+   "pushed": "2026-12-31T09:04:41Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Saudi-Data-Controls",
+   "description": "Saudi Data Cybersecurity Controls DCC-1:2022, by class of data and stage of its life, in Arabic and English",
+   "url": "https://github.com/SiteQ8/Saudi-Data-Controls",
+   "homepage": "https://siteq8.github.io/Saudi-Data-Controls/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T07:40:08Z",
+   "pushed": "2026-12-31T09:04:39Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
   {
    "name": "QACyberWatch",
    "description": "QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services.",
@@ -46,41 +392,6 @@
    "archived": false
   },
   {
-   "name": "Raed",
-   "description": "Raed is an Arabic register of published vulnerabilities. Every hour it reads what the CVE Program has published and writes a summary in Arabic for the people who manage vulnerabilities.",
-   "url": "https://github.com/SiteQ8/Raed",
-   "homepage": "https://cve.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-31T08:28:05Z",
-   "topics": [
-    "cve",
-    "cve-scanning",
-    "cve-search",
-    "secure",
-    "security",
-    "security-audit"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Bahrain-Baseline-Controls",
-   "description": "Bahrain Baseline Cybersecurity Controls, bilingual toolkit",
-   "url": "https://github.com/SiteQ8/Bahrain-Baseline-Controls",
-   "homepage": "https://siteq8.github.io/Bahrain-Baseline-Controls/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-12-31T08:19:48Z",
-   "pushed": "2026-12-31T08:20:21Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Kuwait-Data-Privacy-Regulation",
    "description": "Readiness toolkit for the Kuwait Data Privacy Protection Regulation, CITRA Decision 26 of 2024, in Arabic and English",
    "url": "https://github.com/SiteQ8/Kuwait-Data-Privacy-Regulation",
@@ -90,20 +401,6 @@
    "language": "JavaScript",
    "created": "2026-12-31T08:01:10Z",
    "pushed": "2026-12-31T08:01:20Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Saudi-Data-Controls",
-   "description": "Saudi Data Cybersecurity Controls DCC-1:2022, by class of data and stage of its life, in Arabic and English",
-   "url": "https://github.com/SiteQ8/Saudi-Data-Controls",
-   "homepage": "https://siteq8.github.io/Saudi-Data-Controls/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-12-31T07:40:08Z",
-   "pushed": "2026-12-31T07:54:45Z",
    "topics": [],
    "fork": false,
    "archived": false
@@ -123,20 +420,6 @@
    "archived": false
   },
   {
-   "name": "Saudi-Cloud-Controls",
-   "description": "Readiness toolkit for the Saudi Cloud Cybersecurity Controls CCC-2:2024, for cloud providers and their customers, in Arabic and English",
-   "url": "https://github.com/SiteQ8/Saudi-Cloud-Controls",
-   "homepage": "https://siteq8.github.io/Saudi-Cloud-Controls/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-12-31T07:23:01Z",
-   "pushed": "2026-12-31T07:39:42Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "CSCC-2-2026",
    "description": "Saudi Arabia's Critical Systems Cybersecurity Controls (CSCC-2:2026), system by system in Arabic and English, with every deadline on a calendar and an MCP server | ضوابط الأنظمة الحساسة",
    "url": "https://github.com/SiteQ8/CSCC-2-2026",
@@ -147,48 +430,6 @@
    "created": "2026-12-31T06:36:34Z",
    "pushed": "2026-12-31T06:36:53Z",
    "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Asli",
-   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
-   "url": "https://github.com/SiteQ8/Asli",
-   "homepage": "https://asli.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-31T06:16:05Z",
-   "topics": [
-    "anti-fraud",
-    "arabic",
-    "bilingual",
-    "certificate-transparency",
-    "kuwait",
-    "open-data"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "KWTCyberWatch",
-   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
-   "url": "https://github.com/SiteQ8/KWTCyberWatch",
-   "homepage": "https://kwtcyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-31T02:15:52Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "kuwait",
-    "phishing",
-    "phishing-detection"
-   ],
    "fork": false,
    "archived": false
   },
@@ -230,48 +471,6 @@
     "phishing",
     "scam-detection",
     "security-awareness"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SC-100",
-   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
-   "url": "https://github.com/SiteQ8/SC-100",
-   "homepage": "https://siteq8.github.io/SC-100/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-30T13:49:43Z",
-   "topics": [
-    "azure-security",
-    "certification",
-    "cybersecurity-architect",
-    "defender",
-    "exam-prep",
-    "mct"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SiteQ8",
-   "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
-   "url": "https://github.com/SiteQ8/SiteQ8",
-   "homepage": "https://github.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-30T07:51:38Z",
-   "topics": [
-    "arabic",
-    "cybersecurity",
-    "gcc",
-    "kuwait",
-    "portfolio",
-    "security-tools"
    ],
    "fork": false,
    "archived": false
@@ -402,27 +601,6 @@
    "archived": false
   },
   {
-   "name": "Markaz",
-   "description": "Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.",
-   "url": "https://github.com/SiteQ8/Markaz",
-   "homepage": "https://siteq8.github.io/Markaz/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-04T09:53:46Z",
-   "pushed": "2026-12-27T11:00:36Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "compliance",
-    "cybersecurity",
-    "gcc",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "gbaseline",
    "description": "A weekly measurement of the security settings of domains in the Arabian Gulf states.",
    "url": "https://github.com/SiteQ8/gbaseline",
@@ -542,27 +720,6 @@
     "compliance",
     "corf",
     "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Sadu",
-   "description": "Sadu is a working register, in Arabic and English, for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait.",
-   "url": "https://github.com/SiteQ8/Sadu",
-   "homepage": "https://sadu.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-27T19:42:54Z",
-   "pushed": "2026-12-24T09:43:28Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "cbk",
-    "compliance",
-    "corf",
-    "crosswalk"
    ],
    "fork": false,
    "archived": false
@@ -1279,27 +1436,6 @@
    "archived": false
   },
   {
-   "name": "sama-csf-assessment",
-   "description": "Fifty-eight questions, in Arabic and English, with which a financial institution measures its cybersecurity maturity against the Saudi Central Bank’s framework and sees where it falls below the minimum.",
-   "url": "https://github.com/SiteQ8/sama-csf-assessment",
-   "homepage": "https://siteq8.github.io/sama-csf-assessment/",
-   "stars": 4,
-   "forks": 2,
-   "language": null,
-   "created": "2025-11-16T05:03:16Z",
-   "pushed": "2026-12-23T12:26:11Z",
-   "topics": [
-    "arabic",
-    "assessment-tool",
-    "bilingual",
-    "cis-controls",
-    "compliance",
-    "cybersecurity"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "S7aba",
    "description": "S7aba looks at a cloud account the way someone who broke into it would. It is for testing an account you own, or one you have written permission to test.",
    "url": "https://github.com/SiteQ8/S7aba",
@@ -1435,25 +1571,6 @@
     "john-the-ripper",
     "lab",
     "password-security"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "owasp-top10-scanner",
-   "description": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
-   "url": "https://github.com/SiteQ8/owasp-top10-scanner",
-   "homepage": "https://github.3li.info/owasp-top10-scanner/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-09-26T18:01:07Z",
-   "pushed": "2026-12-23T12:24:37Z",
-   "topics": [
-    "cybersecurity",
-    "open-source",
-    "owasp",
-    "owasp-top-10"
    ],
    "fork": false,
    "archived": false
@@ -1934,27 +2051,6 @@
    "archived": false
   },
   {
-   "name": "kuwait-financial-frameworks",
-   "description": "A list of the frameworks, laws and standards on cybersecurity that banks and payment companies in Kuwait answer to. It is arranged by the body that issued them, with the date of each and where it is published.",
-   "url": "https://github.com/SiteQ8/kuwait-financial-frameworks",
-   "homepage": "https://github.3li.info/kuwait-financial-frameworks/",
-   "stars": 0,
-   "forks": 1,
-   "language": null,
-   "created": "2025-09-29T17:28:04Z",
-   "pushed": "2026-12-23T12:22:16Z",
-   "topics": [
-    "banking",
-    "cbk",
-    "compliance",
-    "fintech",
-    "kuwait",
-    "pci-dss"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Kashif",
    "description": "Kashif is a page where you paste code, a log or a chat before you send it. It points to every key, password and card number it recognises and says what to do about each, and the scan stays in your browser.",
    "url": "https://github.com/SiteQ8/Kashif",
@@ -2016,27 +2112,6 @@
    "archived": false
   },
   {
-   "name": "ics-iot-ot-hardening",
-   "description": "A set of tools for people who secure industrial control systems. It scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.",
-   "url": "https://github.com/SiteQ8/ics-iot-ot-hardening",
-   "homepage": "https://siteq8.github.io/ics-iot-ot-hardening/gui/",
-   "stars": 17,
-   "forks": 3,
-   "language": "Python",
-   "created": "2025-10-01T04:59:23Z",
-   "pushed": "2026-12-23T12:22:01Z",
-   "topics": [
-    "ics",
-    "ics-security",
-    "iot",
-    "iot-security",
-    "ot",
-    "ot-security"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "ics-iot-ot-framework",
    "description": "Twenty controls, a checklist of 64 lines and a step-by-step guide for a SCADA server, written so that the people who secure a plant can copy them into its own standard. Two small Python tools help to fill the checklist.",
    "url": "https://github.com/SiteQ8/ics-iot-ot-framework",
@@ -2053,27 +2128,6 @@
     "ics-security",
     "iot",
     "ot"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Hisn",
-   "description": "Hisn is a tool for security architects. From a few lines of text it draws the zones of a system, their boundaries and the data that moves between them, then lists every place that names no control.",
-   "url": "https://github.com/SiteQ8/Hisn",
-   "homepage": "https://siteq8.github.io/Hisn/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-08-30T21:00:53Z",
-   "pushed": "2026-12-23T12:21:52Z",
-   "topics": [
-    "architecture",
-    "blueprint",
-    "cis-controls",
-    "compliance",
-    "diagrams-as-code",
-    "gdpr"
    ],
    "fork": false,
    "archived": false
@@ -2166,8 +2220,8 @@
    "description": "Field Manual is a command reference for blue and red teams, in the browser and in the terminal, and it works without a connection.",
    "url": "https://github.com/SiteQ8/field-manual",
    "homepage": "https://siteq8.github.io/field-manual/",
-   "stars": 0,
-   "forks": 1,
+   "stars": 1,
+   "forks": 2,
    "language": "Shell",
    "created": "2026-03-05T22:47:20Z",
    "pushed": "2026-12-23T12:21:07Z",
@@ -2532,25 +2586,6 @@
    "archived": false
   },
   {
-   "name": "cisdash",
-   "description": "A dashboard for an organisation with more than one framework to answer to. Tick 59 short checks on the CIS Controls to see how far they take you in PCI DSS, ISO/IEC 27001, SWIFT and the CBK framework.",
-   "url": "https://github.com/SiteQ8/cisdash",
-   "homepage": "https://siteq8.github.io/cisdash/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-08T07:10:09Z",
-   "pushed": "2026-12-23T12:19:36Z",
-   "topics": [
-    "cis",
-    "cybersecurity",
-    "cybersecurity-tools",
-    "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "CIS-Kuwait-Assessment",
    "description": "Short questions, in Arabic and English, that show a government entity in Kuwait where it stands on the 18 CIS Controls.",
    "url": "https://github.com/SiteQ8/CIS-Kuwait-Assessment",
@@ -2689,27 +2724,6 @@
     "cybersecurity",
     "information-security",
     "kuwait"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CBK-Compliance-Toolkit",
-   "description": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
-   "url": "https://github.com/SiteQ8/CBK-Compliance-Toolkit",
-   "homepage": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-10-24T15:30:37Z",
-   "pushed": "2026-12-23T12:18:46Z",
-   "topics": [
-    "banking",
-    "cbk",
-    "kuw",
-    "kuwait",
-    "kuwait-codes",
-    "q8"
    ],
    "fork": false,
    "archived": false
@@ -3318,6 +3332,11 @@
  "events": [
   {
    "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-30T21:30:49Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-12-30T08:04:16Z",
    "n": 1
   },
@@ -3754,21 +3773,6 @@
   {
    "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-12-24T21:50:13Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-23T17:10:36Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/secureops-compass",
-   "at": "2026-12-23T13:09:14Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Zad",
-   "at": "2026-12-23T12:28:51Z",
    "n": 1
   }
  ]
