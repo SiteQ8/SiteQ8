@@ -3090,6 +3090,33 @@
    "first": null
   },
   {
+   "repo": "Kuwait-Counter-Fraud-Framework",
+   "name": {
+    "ar": "إطار مكافحة الاحتيال في الكويت",
+    "en": "Kuwait Counter Fraud Framework"
+   },
+   "what": {
+    "ar": "قيم البنك بإطار مكافحة الاحتيال الصادر عن بنك الكويت المركزي، واعرف مواعيده وخطوات كل حالة احتيال بترتيبها.",
+    "en": "Assess a bank against the Central Bank of Kuwait’s Counter Fraud Framework, with its dates and the steps of a fraud case in order."
+   },
+   "more": "إطار مكافحة الاحتيال الصادر عن بنك الكويت المركزي في ديسمبر 2026، بالعربية والإنجليزية. Counter Fraud Framework of the Central Bank of Kuwait, CBK CFF, bilingual toolkit.",
+   "about": "Readiness toolkit for the Counter Fraud Framework of the Central Bank of Kuwait, in Arabic and English",
+   "site": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/",
+   "open": {
+    "ar": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/",
+    "en": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/about/",
+    "en": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
    "repo": "Bahrain-Baseline-Controls",
    "name": {
     "ar": "الضوابط الأساسية في البحرين",

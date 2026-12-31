@@ -75,6 +75,7 @@ const ADD = {
   'Saudi-Cloud-Controls': 'saudi-arabia nca cloud-security compliance arabic mcp-server',
   'Saudi-Data-Controls': 'saudi-arabia nca data-security compliance arabic mcp-server',
   'Kuwait-Data-Privacy-Regulation': 'kuwait citra data-privacy compliance arabic mcp-server',
+  'Kuwait-Counter-Fraud-Framework': 'kuwait cbk fraud-prevention banking compliance arabic mcp-server',
   'Bahrain-Baseline-Controls': 'bahrain ncsc compliance cybersecurity arabic mcp-server',
   'Saudi-Personal-Data-Protection-Law': 'saudi-arabia pdpl sdaia data-privacy compliance arabic mcp-server',
 };
