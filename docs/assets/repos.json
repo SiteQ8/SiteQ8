@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T15:55:00.365Z",
+ "at": "2026-12-31T18:39:36.617Z",
  "source": "snapshot",
  "user": {
-  "public_repos": 179,
+  "public_repos": 178,
   "followers": 29,
   "following": 13,
   "avatar": "https://avatars.githubusercontent.com/u/311682?v=4",
@@ -10,6 +10,69 @@
   "bio": "Kuwaiti, Passionate about Computers, Information Security, Networks, IoT, Toastmasters, Volunteering, Aviation & Education."
  },
  "repos": [
+  {
+   "name": "Raed",
+   "description": "Raed is an Arabic register of published vulnerabilities. Every hour it reads what the CVE Program has published and writes a summary in Arabic for the people who manage vulnerabilities.",
+   "url": "https://github.com/SiteQ8/Raed",
+   "homepage": "https://cve.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-10-25T04:54:26Z",
+   "pushed": "2026-12-31T18:28:09Z",
+   "topics": [
+    "cve",
+    "cve-scanning",
+    "cve-search",
+    "secure",
+    "security",
+    "security-audit"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWTCyberWatch",
+   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
+   "url": "https://github.com/SiteQ8/KWTCyberWatch",
+   "homepage": "https://kwtcyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2024-11-06T12:50:11Z",
+   "pushed": "2026-12-31T17:16:04Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "kuwait",
+    "phishing",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "QACyberWatch",
+   "description": "QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services.",
+   "url": "https://github.com/SiteQ8/QACyberWatch",
+   "homepage": "https://qacyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-10-03T12:18:56Z",
+   "pushed": "2026-12-31T17:03:29Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "domain-monitoring",
+    "javascript",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
   {
    "name": "SiteQ8",
    "description": "Ali AlEnezi, senior security architect in Kuwait. Cybersecurity tools for the Arabian Gulf, in Arabic and English, each with a page that shows it at work.",
@@ -19,7 +82,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-31T15:54:47Z",
+   "pushed": "2026-12-31T15:55:01Z",
    "topics": [
     "arabic",
     "cybersecurity",
@@ -33,7 +96,7 @@
   },
   {
    "name": "Kuwait-Counter-Fraud-Framework",
-   "description": null,
+   "description": "Readiness toolkit for the Counter Fraud Framework of the Central Bank of Kuwait, in Arabic and English.",
    "url": "https://github.com/SiteQ8/Kuwait-Counter-Fraud-Framework",
    "homepage": "https://siteq8.github.io/Kuwait-Counter-Fraud-Framework/",
    "stars": 0,
@@ -42,27 +105,6 @@
    "created": "2026-12-31T15:46:34Z",
    "pushed": "2026-12-31T15:50:43Z",
    "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Raed",
-   "description": "Raed is an Arabic register of published vulnerabilities. Every hour it reads what the CVE Program has published and writes a summary in Arabic for the people who manage vulnerabilities.",
-   "url": "https://github.com/SiteQ8/Raed",
-   "homepage": "https://cve.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-31T15:28:10Z",
-   "topics": [
-    "cve",
-    "cve-scanning",
-    "cve-search",
-    "secure",
-    "security",
-    "security-audit"
-   ],
    "fork": false,
    "archived": false
   },
@@ -308,27 +350,6 @@
    "archived": false
   },
   {
-   "name": "KWTCyberWatch",
-   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
-   "url": "https://github.com/SiteQ8/KWTCyberWatch",
-   "homepage": "https://kwtcyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-31T09:07:29Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "kuwait",
-    "phishing",
-    "phishing-detection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Saudi-Cloud-Controls",
    "description": "Readiness toolkit for the Saudi Cloud Cybersecurity Controls CCC-2:2024, for cloud providers and their customers, in Arabic and English",
    "url": "https://github.com/SiteQ8/Saudi-Cloud-Controls",
@@ -353,27 +374,6 @@
    "created": "2026-12-31T07:40:08Z",
    "pushed": "2026-12-31T09:04:39Z",
    "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "QACyberWatch",
-   "description": "QACyberWatch shows security teams in Qatar the domains in the public certificate logs that imitate the country’s banks and government services.",
-   "url": "https://github.com/SiteQ8/QACyberWatch",
-   "homepage": "https://qacyberwatch.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-31T08:45:17Z",
-   "topics": [
-    "brand-protection",
-    "certificate-transparency",
-    "cybersecurity",
-    "domain-monitoring",
-    "javascript",
-    "phishing-detection"
-   ],
    "fork": false,
    "archived": false
   },
@@ -3332,6 +3332,11 @@
  "events": [
   {
    "repo": "SiteQ8/Quran_Sunna",
+   "at": "2026-12-30T07:22:11Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-12-30T21:30:49Z",
    "n": 1
   },
@@ -3773,6 +3778,11 @@
   {
    "repo": "SiteQ8/Quran_Sunna",
    "at": "2026-12-24T21:50:13Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/KWTCyberWatch",
+   "at": "2026-12-23T17:10:36Z",
    "n": 1
   }
  ]
