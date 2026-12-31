@@ -70,6 +70,13 @@ const ADD = {
   'CIS-Audit-Tool': 'cis-controls',
   'cis-controls-tool': 'cis-controls',
   'CIS-Benchmark-Compliance-Checker': 'cis-benchmark ubuntu linux',
+  'CSCC-2-2026': 'saudi-arabia nca cscc compliance cybersecurity arabic mcp-server',
+  'Saudi-Private-Sector-Controls': 'saudi-arabia nca compliance cybersecurity arabic mcp-server',
+  'Saudi-Cloud-Controls': 'saudi-arabia nca cloud-security compliance arabic mcp-server',
+  'Saudi-Data-Controls': 'saudi-arabia nca data-security compliance arabic mcp-server',
+  'Kuwait-Data-Privacy-Regulation': 'kuwait citra data-privacy compliance arabic mcp-server',
+  'Bahrain-Baseline-Controls': 'bahrain ncsc compliance cybersecurity arabic mcp-server',
+  'Saudi-Personal-Data-Protection-Law': 'saudi-arabia pdpl sdaia data-privacy compliance arabic mcp-server',
 };
 // Topics that were misspelt, or that belong to another field.
 const DROP = { PhishBOT: 'phising', PhishWatch: 'phising-awareness phisingdetect', 'CIS-Audit-Tool': 'ics', 'cis-controls-tool': 'ics ics-security', 'CIS-Benchmark-Compliance-Checker': 'ics' };

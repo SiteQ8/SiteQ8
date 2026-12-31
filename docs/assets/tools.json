@@ -2955,6 +2955,195 @@
    "first": null
   },
   {
+   "repo": "CSCC-2-2026",
+   "name": {
+    "ar": "أداة ضوابط الأنظمة الحساسة",
+    "en": "CSCC-2:2026 Toolkit"
+   },
+   "what": {
+    "ar": "سجل أنظمتك الحساسة في السعودية، وقيم كل نظام على CSCC-2:2026، وضع مواعيده في تقويمك.",
+    "en": "List your critical systems in Saudi Arabia, assess each one against CSCC-2:2026 and put its deadlines in your calendar."
+   },
+   "more": "ضوابط الأمن السيبراني للأنظمة الحساسة في السعودية CSCC-2:2026، تقيم بها كل نظام على حدة وتأخذ مواعيده في ملف تقويم. Saudi Arabia's Critical Systems Cybersecurity Controls (CSCC-2:2026), system by system in Arabic and English, with every deadline on a calendar and an MCP server.",
+   "about": "Saudi Arabia's Critical Systems Cybersecurity Controls (CSCC-2:2026), system by system in Arabic and English, with every deadline on a calendar and an MCP server | ضوابط الأنظمة الحساسة",
+   "site": "https://siteq8.github.io/CSCC-2-2026/",
+   "open": {
+    "ar": "https://siteq8.github.io/CSCC-2-2026/",
+    "en": "https://siteq8.github.io/CSCC-2-2026/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/CSCC-2-2026/about/",
+    "en": "https://siteq8.github.io/CSCC-2-2026/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
+   "repo": "Saudi-Private-Sector-Controls",
+   "name": {
+    "ar": "ضوابط القطاع الخاص في السعودية",
+    "en": "Saudi Private Sector Controls"
+   },
+   "what": {
+    "ar": "اعرف فئة منشأتك في ضوابط القطاع الخاص السعودية NCNICC-1:2025، وما يلزمها منها وما بقي عليها.",
+    "en": "Find your company’s category under Saudi Arabia’s private sector controls, NCNICC-1:2025, what binds it and what is left."
+   },
+   "more": "ضوابط الأمن السيبراني لمنشآت القطاع الخاص في السعودية NCNICC-1:2025، تحدد بها فئة المنشأة وتقيم ما يلزمها. Saudi private sector cybersecurity controls, NCNICC-1:2025, in Arabic and English.",
+   "about": "Saudi private sector cybersecurity controls, NCNICC-1:2025, in Arabic and English",
+   "site": "https://siteq8.github.io/Saudi-Private-Sector-Controls/",
+   "open": {
+    "ar": "https://siteq8.github.io/Saudi-Private-Sector-Controls/",
+    "en": "https://siteq8.github.io/Saudi-Private-Sector-Controls/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Saudi-Private-Sector-Controls/about/",
+    "en": "https://siteq8.github.io/Saudi-Private-Sector-Controls/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
+   "repo": "Saudi-Cloud-Controls",
+   "name": {
+    "ar": "ضوابط الحوسبة السحابية في السعودية",
+    "en": "Saudi Cloud Controls"
+   },
+   "what": {
+    "ar": "ضوابط الحوسبة السحابية السعودية CCC-2:2024، ما يلزم مقدم الخدمة منها وما يلزم المشترك.",
+    "en": "Saudi Arabia’s cloud controls, CCC-2:2024: what the provider has to do, and what the customer has to do."
+   },
+   "more": "ضوابط الأمن السيبراني للحوسبة السحابية في السعودية CCC-2:2024، بتقييم لمقدم الخدمة وآخر للمشترك. Readiness toolkit for the Saudi Cloud Cybersecurity Controls CCC-2:2024, for cloud providers and their customers, in Arabic and English.",
+   "about": "Readiness toolkit for the Saudi Cloud Cybersecurity Controls CCC-2:2024, for cloud providers and their customers, in Arabic and English",
+   "site": "https://siteq8.github.io/Saudi-Cloud-Controls/",
+   "open": {
+    "ar": "https://siteq8.github.io/Saudi-Cloud-Controls/",
+    "en": "https://siteq8.github.io/Saudi-Cloud-Controls/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Saudi-Cloud-Controls/about/",
+    "en": "https://siteq8.github.io/Saudi-Cloud-Controls/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
+   "repo": "Saudi-Data-Controls",
+   "name": {
+    "ar": "ضوابط البيانات في السعودية",
+    "en": "Saudi Data Controls"
+   },
+   "what": {
+    "ar": "اختر تصنيف بياناتك واعرف ما تطلبه ضوابط البيانات السعودية DCC-1:2022 في كل مرحلة من عمرها.",
+    "en": "Pick the class of your data and see what Saudi Arabia’s data controls, DCC-1:2022, ask for at each stage of its life."
+   },
+   "more": "ضوابط الأمن السيبراني للبيانات في السعودية DCC-1:2022، مرتبة حسب تصنيف البيانات ومراحلها. Saudi Data Cybersecurity Controls DCC-1:2022, by class of data and stage of its life, in Arabic and English.",
+   "about": "Saudi Data Cybersecurity Controls DCC-1:2022, by class of data and stage of its life, in Arabic and English",
+   "site": "https://siteq8.github.io/Saudi-Data-Controls/",
+   "open": {
+    "ar": "https://siteq8.github.io/Saudi-Data-Controls/",
+    "en": "https://siteq8.github.io/Saudi-Data-Controls/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Saudi-Data-Controls/about/",
+    "en": "https://siteq8.github.io/Saudi-Data-Controls/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
+   "repo": "Kuwait-Data-Privacy-Regulation",
+   "name": {
+    "ar": "لائحة حماية خصوصية البيانات في الكويت",
+    "en": "Kuwait Data Privacy Regulation"
+   },
+   "what": {
+    "ar": "ما تلزم به لائحة خصوصية البيانات في الكويت المرخص لهم من هيئة الاتصالات، وما بقي عليك منها.",
+    "en": "What Kuwait’s data privacy regulation asks of companies licensed by CITRA, and what you still have to do."
+   },
+   "more": "لائحة حماية خصوصية البيانات في الكويت، قرار هيئة الاتصالات رقم 26 لسنة 2024، بندا بندا. Readiness toolkit for the Kuwait Data Privacy Protection Regulation, CITRA Decision 26 of 2024, in Arabic and English.",
+   "about": "Readiness toolkit for the Kuwait Data Privacy Protection Regulation, CITRA Decision 26 of 2024, in Arabic and English",
+   "site": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/",
+   "open": {
+    "ar": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/",
+    "en": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/about/",
+    "en": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
+   "repo": "Bahrain-Baseline-Controls",
+   "name": {
+    "ar": "الضوابط الأساسية في البحرين",
+    "en": "Bahrain Baseline Controls"
+   },
+   "what": {
+    "ar": "ضوابط الأمن السيبراني الأساسية في البحرين بالعربية والإنجليزية، تقيم جهتك عليها وترى ما ينقصها.",
+    "en": "Bahrain’s baseline cybersecurity controls in Arabic and English: assess your organisation and see what is missing."
+   },
+   "more": "ضوابط الأمن السيبراني الأساسية التي أصدرها المركز الوطني للأمن السيبراني في البحرين، بالعربية والإنجليزية. Bahrain Baseline Cybersecurity Controls, bilingual toolkit.",
+   "about": "Bahrain Baseline Cybersecurity Controls, bilingual toolkit",
+   "site": "https://siteq8.github.io/Bahrain-Baseline-Controls/",
+   "open": {
+    "ar": "https://siteq8.github.io/Bahrain-Baseline-Controls/",
+    "en": "https://siteq8.github.io/Bahrain-Baseline-Controls/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Bahrain-Baseline-Controls/about/",
+    "en": "https://siteq8.github.io/Bahrain-Baseline-Controls/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
+   "repo": "Saudi-Personal-Data-Protection-Law",
+   "name": {
+    "ar": "نظام حماية البيانات الشخصية السعودي",
+    "en": "Saudi Personal Data Protection Law"
+   },
+   "what": {
+    "ar": "ما يلزم جهتك من نظام حماية البيانات الشخصية السعودي ولوائحه، وأين وصلت فيه.",
+    "en": "What the Saudi Personal Data Protection Law and its regulations ask of your organisation, and how far you have come."
+   },
+   "more": "نظام حماية البيانات الشخصية السعودي ولائحته التنفيذية ولائحة النقل، التزاما التزاما. Readiness toolkit for the Saudi Personal Data Protection Law and its regulations, in Arabic and English.",
+   "about": "Readiness toolkit for the Saudi Personal Data Protection Law and its regulations, in Arabic and English",
+   "site": "https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/",
+   "open": {
+    "ar": "https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/",
+    "en": "https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/"
+   },
+   "how": {
+    "ar": "https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/about/",
+    "en": "https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/about/en/"
+   },
+   "lang": "ar",
+   "topic": "law",
+   "mark": true,
+   "book": null,
+   "first": null
+  },
+  {
    "repo": "scam-game",
    "name": {
     "ar": "محقق الاحتيال",

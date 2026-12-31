@@ -52,6 +52,13 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[Kuwait Financial & Fintech Frameworks](https://github.3li.info/kuwait-financial-frameworks/)**: Which laws and standards bind banks and payment firms in Kuwait, who issued each and where to find it.
 - **[NCA ECC Crosswalk](https://siteq8.github.io/NCA-ECC-Crosswalk/)**: Saudi Arabia’s ECC beside the matching clauses of five international standards. [How it works](https://siteq8.github.io/NCA-ECC-Crosswalk/about/).
 - **[SAMA CSF Assessment](https://siteq8.github.io/sama-csf-assessment/)**: Measure your maturity against the Saudi Central Bank’s framework and see where you fall short. [How it works](https://siteq8.github.io/sama-csf-assessment/about/en/).
+- **[CSCC-2:2026 Toolkit](https://siteq8.github.io/CSCC-2-2026/)**: List your critical systems in Saudi Arabia, assess each one against CSCC-2:2026 and put its deadlines in your calendar. [How it works](https://siteq8.github.io/CSCC-2-2026/about/en/).
+- **[Saudi Private Sector Controls](https://siteq8.github.io/Saudi-Private-Sector-Controls/)**: Find your company’s category under Saudi Arabia’s private sector controls, NCNICC-1:2025, what binds it and what is left. [How it works](https://siteq8.github.io/Saudi-Private-Sector-Controls/about/en/).
+- **[Saudi Cloud Controls](https://siteq8.github.io/Saudi-Cloud-Controls/)**: Saudi Arabia’s cloud controls, CCC-2:2024: what the provider has to do, and what the customer has to do. [How it works](https://siteq8.github.io/Saudi-Cloud-Controls/about/en/).
+- **[Saudi Data Controls](https://siteq8.github.io/Saudi-Data-Controls/)**: Pick the class of your data and see what Saudi Arabia’s data controls, DCC-1:2022, ask for at each stage of its life. [How it works](https://siteq8.github.io/Saudi-Data-Controls/about/en/).
+- **[Kuwait Data Privacy Regulation](https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/)**: What Kuwait’s data privacy regulation asks of companies licensed by CITRA, and what you still have to do. [How it works](https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/about/en/).
+- **[Bahrain Baseline Controls](https://siteq8.github.io/Bahrain-Baseline-Controls/)**: Bahrain’s baseline cybersecurity controls in Arabic and English: assess your organisation and see what is missing. [How it works](https://siteq8.github.io/Bahrain-Baseline-Controls/about/en/).
+- **[Saudi Personal Data Protection Law](https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/)**: What the Saudi Personal Data Protection Law and its regulations ask of your organisation, and how far you have come. [How it works](https://siteq8.github.io/Saudi-Personal-Data-Protection-Law/about/en/).
 
 </details>
 
