@@ -4,7 +4,7 @@
 |---|---|
 | **Severity** | Critical / High / Medium |
 | **MITRE ATT&CK** | TXXXX (Technique Name) |
-| **NIST Phase** | SP 800-61 Rev 2 |
+| **NIST Phase** | SP 800-61 Rev 3 |
 | **Last Updated** | Month YYYY |
 | **Author** | Name (@handle) |
 

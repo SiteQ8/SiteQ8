@@ -2623,11 +2623,11 @@
     "en": "OWASP Top 10 Scanner"
    },
    "what": {
-    "ar": "نظرة سريعة على أشهر ثغرات الويب في موقعك، يختبر ستا من عشر في قائمة OWASP ويسمي لك الأربع التي تحتاج إليك.",
-    "en": "A quick look for the best-known web flaws: it tests six of the ten on the OWASP list and names the four that need you."
+    "ar": "نظرة سريعة على أشهر ثغرات الويب في موقعك، يختبر خمسا من عشر في قائمة OWASP ويسمي لك الخمس التي تحتاج إليك.",
+    "en": "A quick look for the best-known web flaws: it tests five of the ten on the OWASP list and names the five that need you."
    },
-   "more": "برنامج بلغة بايثون يبدأ بمنافذ خادم الويب ثم يبحث فيه عن ثغرات ست فئات من العشر التي نشرتها OWASP عام 2021، ويحفظ ما وجده في ملف. OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
-   "about": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against six of the ten categories OWASP published in 2021. It saves what it finds to a file.",
+   "more": "برنامج بلغة بايثون يبدأ بمنافذ خادم الويب ثم يبحث فيه عن ثغرات خمس فئات من العشر التي نشرتها OWASP عام 2025، ويحفظ ما وجده في ملف. OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against five of the ten categories OWASP published in 2025. It saves what it finds to a file.",
+   "about": "OWASP Top 10 Scanner is a Python script that finds the open ports of a web server and tests it against five of the ten categories OWASP published in 2025. It saves what it finds to a file.",
    "site": null,
    "open": null,
    "how": {

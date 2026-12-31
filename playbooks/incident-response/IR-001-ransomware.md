@@ -4,7 +4,7 @@
 |---|---|
 | **Severity** | Critical |
 | **MITRE ATT&CK** | T1486 (Data Encrypted for Impact), T1490 (Inhibit System Recovery), T1027 (Obfuscated Files) |
-| **NIST Phase** | SP 800-61 Rev 2, Full Lifecycle |
+| **NIST Phase** | SP 800-61 Rev 3, Full Lifecycle |
 | **Last Updated** | March 2026 |
 | **Author** | Ali AlEnezi (@SiteQ8) |
 
@@ -179,7 +179,7 @@ index=endpoint sourcetype=sysmon EventCode=11
 ## References
 
 - [MITRE ATT&CK, T1486](https://attack.mitre.org/techniques/T1486/)
-- [NIST SP 800-61 Rev 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final)
+- [NIST SP 800-61 Rev 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 - [CISA Ransomware Guide](https://www.cisa.gov/stopransomware)
 - [No More Ransom Project](https://www.nomoreransom.org/)
 

@@ -4,7 +4,7 @@
 |---|---|
 | **Severity** | Critical |
 | **MITRE ATT&CK** | T1566.001 (Spearphishing Attachment), T1534 (Internal Spearphishing), T1114 (Email Collection) |
-| **NIST Phase** | SP 800-61 Rev 2, Full Lifecycle |
+| **NIST Phase** | SP 800-61 Rev 3, Full Lifecycle |
 | **Last Updated** | March 2026 |
 | **Author** | Ali AlEnezi (@SiteQ8) |
 

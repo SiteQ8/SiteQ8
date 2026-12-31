@@ -166,7 +166,7 @@ I build cybersecurity tools for the Arabian Gulf. Each one answers a question, a
 - **[Kashif](https://siteq8.github.io/Kashif/)**: Check a text before you send it. There may be a key or a card number in it. [How it works](https://siteq8.github.io/Kashif/about/).
 - **[LeakHound](https://github.3li.info/leakhound/)**: You deleted the key from the file. This finds it in the git history.
 - **[OpenShift Secure Architecture](https://github.3li.info/openshift/)**: An OpenShift setup for card payments that opens only the connections a payment needs.
-- **[OWASP Top 10 Scanner](https://github.3li.info/owasp-top10-scanner/)**: A quick look for the best-known web flaws: it tests six of the ten on the OWASP list and names the four that need you.
+- **[OWASP Top 10 Scanner](https://github.3li.info/owasp-top10-scanner/)**: A quick look for the best-known web flaws: it tests five of the ten on the OWASP list and names the five that need you.
 - **[Raqib](https://siteq8.github.io/Raqib/)**: If one account in your cloud is stolen, how far does the thief get? [How it works](https://siteq8.github.io/Raqib/about/).
 - **[S7aba](https://github.3li.info/s7aba/)**: See your cloud account the way an intruder would.
 - **[SecAudit](https://github.3li.info/secaudit/)**: A report on your site in two pages, one for the manager who decides and one for the engineer who fixes.
