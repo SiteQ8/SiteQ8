@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T18:39:36.617Z",
+ "at": "2027-01-01T16:40:44.510Z",
  "source": "snapshot",
  "user": {
-  "public_repos": 178,
+  "public_repos": 177,
   "followers": 29,
   "following": 13,
   "avatar": "https://avatars.githubusercontent.com/u/311682?v=4",
@@ -19,7 +19,7 @@
    "forks": 0,
    "language": "HTML",
    "created": "2026-10-25T04:54:26Z",
-   "pushed": "2026-12-31T18:28:09Z",
+   "pushed": "2027-01-01T16:28:08Z",
    "topics": [
     "cve",
     "cve-scanning",
@@ -32,22 +32,251 @@
    "archived": false
   },
   {
-   "name": "KWTCyberWatch",
-   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
-   "url": "https://github.com/SiteQ8/KWTCyberWatch",
-   "homepage": "https://kwtcyberwatch.3li.info/",
+   "name": "SC-100",
+   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
+   "url": "https://github.com/SiteQ8/SC-100",
+   "homepage": "https://siteq8.github.io/SC-100/",
    "stars": 0,
-   "forks": 1,
-   "language": "Python",
-   "created": "2024-11-06T12:50:11Z",
-   "pushed": "2026-12-31T17:16:04Z",
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-08T06:16:42Z",
+   "pushed": "2027-01-01T14:40:39Z",
+   "topics": [
+    "azure-security",
+    "certification",
+    "cybersecurity-architect",
+    "defender",
+    "exam-prep",
+    "mct"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "help-eworldq8",
+   "description": "A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause.",
+   "url": "https://github.com/SiteQ8/help-eworldq8",
+   "homepage": "https://help.eworldq8.com/",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "created": "2026-09-18T07:25:48Z",
+   "pushed": "2027-01-01T13:31:21Z",
+   "topics": [
+    "arabic",
+    "bilingual",
+    "guides",
+    "help",
+    "troubleshooting"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "tls-cert-expiry-radar",
+   "description": "TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left.",
+   "url": "https://github.com/SiteQ8/tls-cert-expiry-radar",
+   "homepage": "https://siteq8.github.io/tls-cert-expiry-radar/",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-10-19T07:25:18Z",
+   "pushed": "2027-01-01T13:31:19Z",
+   "topics": [
+    "certificate",
+    "radar",
+    "ssl",
+    "ssl-certificate",
+    "ssl-certificates",
+    "tls"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "domain-squatting",
+   "description": "Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how.",
+   "url": "https://github.com/SiteQ8/domain-squatting",
+   "homepage": "https://siteq8.github.io/domain-squatting/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2025-11-25T06:18:30Z",
+   "pushed": "2027-01-01T13:31:19Z",
    "topics": [
     "brand-protection",
-    "certificate-transparency",
     "cybersecurity",
+    "domain-squatting",
+    "phishing-detection",
+    "typosquatting"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "FalconOT",
+   "description": "A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.",
+   "url": "https://github.com/SiteQ8/FalconOT",
+   "homepage": "https://siteq8.github.io/FalconOT/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2025-10-19T12:53:41Z",
+   "pushed": "2027-01-01T13:31:19Z",
+   "topics": [
+    "asset-inventory",
+    "ics",
+    "ics-security",
+    "iot-security",
+    "ot",
+    "ot-security"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KaliMCP",
+   "description": "KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.",
+   "url": "https://github.com/SiteQ8/KaliMCP",
+   "homepage": "https://siteq8.github.io/KaliMCP/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-04-04T21:05:22Z",
+   "pushed": "2027-01-01T13:31:19Z",
+   "topics": [
+    "docker",
+    "kali-linux",
+    "mcp",
+    "mcp-server",
+    "penetration-testing",
+    "security-tools"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Kuwait-Data-Privacy-Regulation",
+   "description": "Readiness toolkit for the Kuwait Data Privacy Protection Regulation, CITRA Decision 26 of 2024, in Arabic and English",
+   "url": "https://github.com/SiteQ8/Kuwait-Data-Privacy-Regulation",
+   "homepage": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T08:01:10Z",
+   "pushed": "2027-01-01T13:31:17Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "HardHat",
+   "description": "HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.",
+   "url": "https://github.com/SiteQ8/HardHat",
+   "homepage": "https://siteq8.github.io/HardHat/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "created": "2026-03-09T08:49:01Z",
+   "pushed": "2027-01-01T13:31:16Z",
+   "topics": [
+    "audit",
+    "bash",
+    "centos",
+    "cis-benchmark",
+    "compliance",
+    "cybersecurity"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Bahrain-Baseline-Controls",
+   "description": "Bahrain Baseline Cybersecurity Controls, bilingual toolkit",
+   "url": "https://github.com/SiteQ8/Bahrain-Baseline-Controls",
+   "homepage": "https://siteq8.github.io/Bahrain-Baseline-Controls/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T08:19:48Z",
+   "pushed": "2027-01-01T13:31:16Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Cybersecurity-in-the-Gulf",
+   "description": "Companion to the book Cybersecurity in the Gulf: Foundations, Regulation, and Practice for the GCC States. Course map, exercise templates, errata and tool links. The book is sold on Amazon; all rights reserved.",
+   "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
+   "homepage": "https://cyberingulf.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "created": "2026-10-03T16:42:52Z",
+   "pushed": "2027-01-01T13:31:14Z",
+   "topics": [
+    "bahrain",
+    "course-materials",
+    "critical-infrastructure",
+    "cybersecurity",
+    "gcc",
+    "gulf"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "CSCC-2-2026",
+   "description": "Saudi Arabia's Critical Systems Cybersecurity Controls (CSCC-2:2026), system by system in Arabic and English, with every deadline on a calendar and an MCP server | ضوابط الأنظمة الحساسة",
+   "url": "https://github.com/SiteQ8/CSCC-2-2026",
+   "homepage": "https://siteq8.github.io/CSCC-2-2026/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-12-31T06:36:34Z",
+   "pushed": "2027-01-01T13:31:14Z",
+   "topics": [],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "GulfCyber",
+   "description": "الموقع والتدريبات والأدوات المرافقة لكتاب المرجع الخليجي الشامل في الأمن السيبراني",
+   "url": "https://github.com/SiteQ8/GulfCyber",
+   "homepage": "https://gulfcyber.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "created": "2026-10-03T15:22:16Z",
+   "pushed": "2027-01-01T13:31:14Z",
+   "topics": [
+    "arabic",
+    "book",
+    "cybersecurity",
+    "cybersecurity-education",
+    "gcc",
+    "kuwait"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "scam-game",
+   "description": "Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away.",
+   "url": "https://github.com/SiteQ8/scam-game",
+   "homepage": "https://siteq8.github.io/scam-game/",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "created": "2026-10-23T12:44:14Z",
+   "pushed": "2027-01-01T13:31:14Z",
+   "topics": [
+    "arabic",
+    "game",
     "kuwait",
     "phishing",
-    "phishing-detection"
+    "scam-detection",
+    "security-awareness"
    ],
    "fork": false,
    "archived": false
@@ -61,7 +290,7 @@
    "forks": 0,
    "language": "Python",
    "created": "2026-10-03T12:18:56Z",
-   "pushed": "2026-12-31T17:03:29Z",
+   "pushed": "2027-01-01T12:04:18Z",
    "topics": [
     "brand-protection",
     "certificate-transparency",
@@ -69,6 +298,48 @@
     "domain-monitoring",
     "javascript",
     "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "KWTCyberWatch",
+   "description": "KWTCyberWatch is a tool for security teams that watches the public certificate logs for domains imitating brands and government services in Kuwait.",
+   "url": "https://github.com/SiteQ8/KWTCyberWatch",
+   "homepage": "https://kwtcyberwatch.3li.info/",
+   "stars": 0,
+   "forks": 1,
+   "language": "Python",
+   "created": "2024-11-06T12:50:11Z",
+   "pushed": "2027-01-01T10:55:52Z",
+   "topics": [
+    "brand-protection",
+    "certificate-transparency",
+    "cybersecurity",
+    "kuwait",
+    "phishing",
+    "phishing-detection"
+   ],
+   "fork": false,
+   "archived": false
+  },
+  {
+   "name": "Asli",
+   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
+   "url": "https://github.com/SiteQ8/Asli",
+   "homepage": "https://asli.3li.info/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "created": "2026-09-23T13:30:26Z",
+   "pushed": "2027-01-01T06:48:56Z",
+   "topics": [
+    "anti-fraud",
+    "arabic",
+    "bilingual",
+    "certificate-transparency",
+    "kuwait",
+    "open-data"
    ],
    "fork": false,
    "archived": false
@@ -82,7 +353,7 @@
    "forks": 0,
    "language": "JavaScript",
    "created": "2025-10-09T05:31:07Z",
-   "pushed": "2026-12-31T15:55:01Z",
+   "pushed": "2026-12-31T18:39:38Z",
    "topics": [
     "arabic",
     "cybersecurity",
@@ -105,48 +376,6 @@
    "created": "2026-12-31T15:46:34Z",
    "pushed": "2026-12-31T15:50:43Z",
    "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Asli",
-   "description": "Asli compares a message with the official channels of Kuwait’s public bodies, so that anyone living in the country can tell whether it came from the name it carries.",
-   "url": "https://github.com/SiteQ8/Asli",
-   "homepage": "https://asli.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-09-23T13:30:26Z",
-   "pushed": "2026-12-31T14:31:36Z",
-   "topics": [
-    "anti-fraud",
-    "arabic",
-    "bilingual",
-    "certificate-transparency",
-    "kuwait",
-    "open-data"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "SC-100",
-   "description": "A study site Ali AlEnezi made for the students of his SC-100 course, with the 14 objectives of the exam, what changed in them in 2026 and where students go wrong.",
-   "url": "https://github.com/SiteQ8/SC-100",
-   "homepage": "https://siteq8.github.io/SC-100/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-08T06:16:42Z",
-   "pushed": "2026-12-31T14:01:21Z",
-   "topics": [
-    "azure-security",
-    "certification",
-    "cybersecurity-architect",
-    "defender",
-    "exam-prep",
-    "mct"
-   ],
    "fork": false,
    "archived": false
   },
@@ -315,20 +544,6 @@
    "archived": false
   },
   {
-   "name": "Bahrain-Baseline-Controls",
-   "description": "Bahrain Baseline Cybersecurity Controls, bilingual toolkit",
-   "url": "https://github.com/SiteQ8/Bahrain-Baseline-Controls",
-   "homepage": "https://siteq8.github.io/Bahrain-Baseline-Controls/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-12-31T08:19:48Z",
-   "pushed": "2026-12-31T09:25:01Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "CBK-Compliance-Toolkit",
    "description": "A dashboard that shows how a bank’s result against the 2020 Cybersecurity Framework of the Central Bank of Kuwait can be put in front of its management, with all 36 subdomains of the framework in its four domains.",
    "url": "https://github.com/SiteQ8/CBK-Compliance-Toolkit",
@@ -392,20 +607,6 @@
    "archived": false
   },
   {
-   "name": "Kuwait-Data-Privacy-Regulation",
-   "description": "Readiness toolkit for the Kuwait Data Privacy Protection Regulation, CITRA Decision 26 of 2024, in Arabic and English",
-   "url": "https://github.com/SiteQ8/Kuwait-Data-Privacy-Regulation",
-   "homepage": "https://siteq8.github.io/Kuwait-Data-Privacy-Regulation/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-12-31T08:01:10Z",
-   "pushed": "2026-12-31T08:01:20Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "Saudi-Private-Sector-Controls",
    "description": "Saudi private sector cybersecurity controls, NCNICC-1:2025, in Arabic and English",
    "url": "https://github.com/SiteQ8/Saudi-Private-Sector-Controls",
@@ -416,62 +617,6 @@
    "created": "2026-12-31T07:08:13Z",
    "pushed": "2026-12-31T07:39:43Z",
    "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "CSCC-2-2026",
-   "description": "Saudi Arabia's Critical Systems Cybersecurity Controls (CSCC-2:2026), system by system in Arabic and English, with every deadline on a calendar and an MCP server | ضوابط الأنظمة الحساسة",
-   "url": "https://github.com/SiteQ8/CSCC-2-2026",
-   "homepage": "https://siteq8.github.io/CSCC-2-2026/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-12-31T06:36:34Z",
-   "pushed": "2026-12-31T06:36:53Z",
-   "topics": [],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Quran_Sunna",
-   "description": "Sunnati is an app for the phone and the browser with the whole Quran, prayer times, adhkar, the qibla and the sunan of the day. It works offline after the first visit.",
-   "url": "https://github.com/SiteQ8/Quran_Sunna",
-   "homepage": "https://sunnati.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2026-03-09T12:03:14Z",
-   "pushed": "2026-12-30T21:30:48Z",
-   "topics": [
-    "arabic",
-    "asma-ul-husna",
-    "azkar",
-    "dhikr",
-    "dua",
-    "hadith"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "scam-game",
-   "description": "Scam Detective is a free game for anyone with a phone. It shows messages and calls like the ones that arrive every day, asks for a verdict on each, and then marks what gave the scam away.",
-   "url": "https://github.com/SiteQ8/scam-game",
-   "homepage": "https://siteq8.github.io/scam-game/",
-   "stars": 0,
-   "forks": 0,
-   "language": "TypeScript",
-   "created": "2026-10-23T12:44:14Z",
-   "pushed": "2026-12-30T14:34:49Z",
-   "topics": [
-    "arabic",
-    "game",
-    "kuwait",
-    "phishing",
-    "scam-detection",
-    "security-awareness"
-   ],
    "fork": false,
    "archived": false
   },
@@ -678,27 +823,6 @@
     "certificate-transparency",
     "newly-registered-domains",
     "phishing-detection"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "GulfCyber",
-   "description": "الموقع والتدريبات والأدوات المرافقة لكتاب المرجع الخليجي الشامل في الأمن السيبراني",
-   "url": "https://github.com/SiteQ8/GulfCyber",
-   "homepage": "https://gulfcyber.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-10-03T15:22:16Z",
-   "pushed": "2026-12-24T10:06:13Z",
-   "topics": [
-    "arabic",
-    "book",
-    "cybersecurity",
-    "cybersecurity-education",
-    "gcc",
-    "kuwait"
    ],
    "fork": false,
    "archived": false
@@ -947,27 +1071,6 @@
    "archived": false
   },
   {
-   "name": "HardHat",
-   "description": "HardHat is for administrators. It checks a Red Hat server against 127 points of the CIS Benchmark, writes a report and, if you allow it, closes what it can.",
-   "url": "https://github.com/SiteQ8/HardHat",
-   "homepage": "https://siteq8.github.io/HardHat/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Shell",
-   "created": "2026-03-09T08:49:01Z",
-   "pushed": "2026-12-23T13:13:42Z",
-   "topics": [
-    "audit",
-    "bash",
-    "centos",
-    "cis-benchmark",
-    "compliance",
-    "cybersecurity"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "KWT5h13ld",
    "description": "KWT5H13LD is a command-line tool that checks a Linux server, its network and its cloud accounts in 30 modules, and reports what needs a look without changing any setting.",
    "url": "https://github.com/SiteQ8/KWT5h13ld",
@@ -1148,27 +1251,6 @@
     "devsecops",
     "hardening",
     "monitoring"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "tls-cert-expiry-radar",
-   "description": "TLS Cert Expiry Radar is a page for whoever looks after the certificates. Paste them, or a list of names and dates, and see which one expires first and how many days each has left.",
-   "url": "https://github.com/SiteQ8/tls-cert-expiry-radar",
-   "homepage": "https://siteq8.github.io/tls-cert-expiry-radar/",
-   "stars": 2,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-10-19T07:25:18Z",
-   "pushed": "2026-12-23T12:28:28Z",
-   "topics": [
-    "certificate",
-    "radar",
-    "ssl",
-    "ssl-certificate",
-    "ssl-certificates",
-    "tls"
    ],
    "fork": false,
    "archived": false
@@ -2072,27 +2154,6 @@
    "archived": false
   },
   {
-   "name": "KaliMCP",
-   "description": "KaliMCP is a small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name. It is for training and for authorised tests.",
-   "url": "https://github.com/SiteQ8/KaliMCP",
-   "homepage": "https://siteq8.github.io/KaliMCP/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2026-04-04T21:05:22Z",
-   "pushed": "2026-12-23T12:22:08Z",
-   "topics": [
-    "docker",
-    "kali-linux",
-    "mcp",
-    "mcp-server",
-    "penetration-testing",
-    "security-tools"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "InfraCode",
    "description": "InfraCode reads a description of infrastructure from a file, checks it, shows what would change and finds the security mistakes in it. It creates nothing in a cloud, so it is a safe place to learn, to teach, or to try a design.",
    "url": "https://github.com/SiteQ8/InfraCode",
@@ -2128,26 +2189,6 @@
     "ics-security",
     "iot",
     "ot"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "help-eworldq8",
-   "description": "A help site for problems with computers, phones and websites, with guides in Arabic and English you can follow yourself and two questions that lead to the likely cause.",
-   "url": "https://github.com/SiteQ8/help-eworldq8",
-   "homepage": "https://help.eworldq8.com/",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "created": "2026-09-18T07:25:48Z",
-   "pushed": "2026-12-23T12:21:48Z",
-   "topics": [
-    "arabic",
-    "bilingual",
-    "guides",
-    "help",
-    "troubleshooting"
    ],
    "fork": false,
    "archived": false
@@ -2237,27 +2278,6 @@
    "archived": false
   },
   {
-   "name": "FalconOT",
-   "description": "A list of a plant’s devices by Purdue level that shows what is weak on each. For the people who secure industrial networks it also writes a slow scan plan, to be read before anyone runs it.",
-   "url": "https://github.com/SiteQ8/FalconOT",
-   "homepage": "https://siteq8.github.io/FalconOT/",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "created": "2025-10-19T12:53:41Z",
-   "pushed": "2026-12-23T12:21:03Z",
-   "topics": [
-    "asset-inventory",
-    "ics",
-    "ics-security",
-    "iot-security",
-    "ot",
-    "ot-security"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
    "name": "duaarepo",
    "description": "Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one.",
    "url": "https://github.com/SiteQ8/duaarepo",
@@ -2274,26 +2294,6 @@
     "bukhari",
     "dark-mode",
     "dhikr"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "domain-squatting",
-   "description": "Phishing Detector is a page where you paste a list of domain names and the brands you protect, and it marks the names that imitate them and says how.",
-   "url": "https://github.com/SiteQ8/domain-squatting",
-   "homepage": "https://siteq8.github.io/domain-squatting/",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "created": "2025-11-25T06:18:30Z",
-   "pushed": "2026-12-23T12:20:54Z",
-   "topics": [
-    "brand-protection",
-    "cybersecurity",
-    "domain-squatting",
-    "phishing-detection",
-    "typosquatting"
    ],
    "fork": false,
    "archived": false
@@ -2357,27 +2357,6 @@
     "leaders",
     "security-strategy",
     "strategy"
-   ],
-   "fork": false,
-   "archived": false
-  },
-  {
-   "name": "Cybersecurity-in-the-Gulf",
-   "description": "Companion to the book Cybersecurity in the Gulf: Foundations, Regulation, and Practice for the GCC States. Course map, exercise templates, errata and tool links. The book is sold on Amazon; all rights reserved.",
-   "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
-   "homepage": "https://cyberingulf.3li.info/",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "created": "2026-10-03T16:42:52Z",
-   "pushed": "2026-12-23T12:20:25Z",
-   "topics": [
-    "bahrain",
-    "course-materials",
-    "critical-infrastructure",
-    "cybersecurity",
-    "gcc",
-    "gulf"
    ],
    "fork": false,
    "archived": false
@@ -3331,33 +3310,58 @@
  ],
  "events": [
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-30T07:22:11Z",
+   "repo": "SiteQ8/cisdash",
+   "at": "2026-12-31T09:35:42Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-30T21:30:49Z",
+   "repo": "SiteQ8/Saudi-Private-Sector-Controls",
+   "at": "2026-12-31T07:39:44Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-30T08:04:16Z",
+   "repo": "SiteQ8/owasp-top10-scanner",
+   "at": "2026-12-31T09:37:40Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-30T07:08:57Z",
+   "repo": "SiteQ8/Sadu",
+   "at": "2026-12-31T09:27:33Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-30T07:37:52Z",
+   "repo": "SiteQ8/kuwait-financial-frameworks",
+   "at": "2026-12-31T09:18:32Z",
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-30T08:02:54Z",
+   "repo": "SiteQ8/CBK-Compliance-Toolkit",
+   "at": "2026-12-31T09:17:52Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/ics-iot-ot-hardening",
+   "at": "2026-12-31T09:17:18Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Sadu",
+   "at": "2026-12-31T09:53:41Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/owasp-top10-scanner",
+   "at": "2026-12-31T09:39:40Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/SiteQ8",
+   "at": "2026-12-31T09:06:55Z",
+   "n": 1
+  },
+  {
+   "repo": "SiteQ8/Markaz",
+   "at": "2026-12-31T09:39:48Z",
    "n": 1
   },
   {
@@ -3366,58 +3370,8 @@
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-28T19:11:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T21:44:17Z",
-   "n": 1
-  },
-  {
    "repo": "SiteQ8/Kuwait-NBCC",
    "at": "2026-12-27T09:12:36Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T21:23:51Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T19:51:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T17:59:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T18:05:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T20:41:15Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T20:58:15Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T19:27:42Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T18:40:07Z",
    "n": 1
   },
   {
@@ -3426,363 +3380,8 @@
    "n": 1
   },
   {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T21:32:51Z",
-   "n": 1
-  },
-  {
    "repo": "SiteQ8/Dir",
    "at": "2026-12-27T11:31:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T20:42:21Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T19:02:18Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T21:06:24Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T20:22:41Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T19:14:08Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T18:51:10Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T18:17:25Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T17:41:33Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T00:02:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T00:12:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T21:45:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T00:14:00Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-26T08:42:14Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T03:19:31Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T14:08:02Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:29:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T16:26:37Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T12:55:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T23:55:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T15:04:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T23:03:09Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T23:01:25Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:18:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T16:28:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T23:35:24Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:18:33Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:17:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:43:04Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:16:11Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T12:20:11Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T05:54:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T16:27:34Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T07:51:20Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T16:25:45Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T14:07:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Kuwait-NBCC",
-   "at": "2026-12-24T08:22:12Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T12:51:21Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Rawshan",
-   "at": "2026-12-24T07:32:11Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T18:46:44Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T13:14:16Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/SiteQ8",
-   "at": "2026-12-24T14:20:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T01:04:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/QACyberWatch",
-   "at": "2026-12-24T14:09:22Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T07:21:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T00:20:30Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T23:11:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T08:30:39Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/phishing",
-   "at": "2026-12-24T15:04:56Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T22:13:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T22:09:29Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T04:32:38Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-24T10:58:58Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T20:51:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T20:26:40Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T05:32:57Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Sadu",
-   "at": "2026-12-24T09:41:22Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T19:37:05Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T21:02:50Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-25T00:45:47Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T22:42:53Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T23:33:52Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-23T17:03:49Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T10:40:31Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Markaz",
-   "at": "2026-12-24T07:32:17Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Miyar",
-   "at": "2026-12-24T07:30:26Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/phishing",
-   "at": "2026-12-23T16:16:58Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/PublicEye",
-   "at": "2026-12-23T16:11:45Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T22:09:43Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/Quran_Sunna",
-   "at": "2026-12-24T21:50:13Z",
-   "n": 1
-  },
-  {
-   "repo": "SiteQ8/KWTCyberWatch",
-   "at": "2026-12-23T17:10:36Z",
    "n": 1
   }
  ]
